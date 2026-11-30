@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T14:11:18.004Z",
+  "updatedAt": "2026-11-30T16:50:44.623Z",
   "sources": [
     {
       "id": "ifixit",
@@ -46,52 +46,68 @@
   ],
   "items": [
     {
-      "id": "fcffe638dee0",
+      "id": "06747b3931f7",
       "source": "hackaday",
-      "title": "3D Printed Pocket Watch For People With Big Pockets",
-      "url": "https://hackaday.com/2026/11/29/3d-printed-pocket-watch-for-people-with-big-pockets/",
-      "date": "2026-11-29T12:00:51.000Z",
-      "excerpt": "In this case, we mean “big pockets” quite literally — it wouldn’t cost much to print all the parts for [Nerd3D]’s 3D-printed pocket watch, but at the size of an …read more"
+      "title": "Giant Tetris Built from LED Strips",
+      "url": "https://hackaday.com/2026/11/30/giant-tetris-built-from-led-strips/",
+      "date": "2026-11-30T16:30:49.000Z",
+      "excerpt": "There’s perhaps no more iconic video game than Tetris. First built for the Soviet Elektronika 60 computer, then ported to the IBM PC and, most famously, the NES and Game …read more"
     },
     {
-      "id": "652bf33fed5d",
-      "source": "hackaday",
-      "title": "Building an Interferometer with a Single Laser Diode",
-      "url": "https://hackaday.com/2026/11/29/building-an-interferometer-with-a-single-laser-diode/",
-      "date": "2026-11-29T09:00:02.000Z",
-      "excerpt": "For measuring extremely small displacements, there’s no substitute for an interferometer: these instruments use interference between two beams of light to track shifts in optical path length, reaching resolutions measured …read more"
+      "id": "e5fb1f090988",
+      "source": "ifixit",
+      "title": "Nintendo Fixed the Switch 2’s Battery. But Not Everywhere",
+      "url": "https://www.youtube.com/watch?v=s8zYIlBc3nw",
+      "date": "2026-11-30T15:12:50.000Z",
+      "excerpt": ""
     },
     {
-      "id": "bbfc96ea9658",
+      "id": "d12988a49070",
       "source": "hackaday",
-      "title": "ESP32 DevKit Becomes Retro-Style Desk Gadget",
-      "url": "https://hackaday.com/2026/11/28/esp32-devkit-becomes-retro-style-desk-gadget/",
-      "date": "2026-11-29T06:00:01.000Z",
-      "excerpt": "Some days you want to break out KiCAD and go an an epic journey of hardware hacking. Other days, you look at the myriad dev kits on the market, and …read more"
+      "title": "Teardown: Audiovox MVX-450",
+      "url": "https://hackaday.com/2026/11/30/teardown-audiovox-mvx-450/",
+      "date": "2026-11-30T15:00:41.000Z",
+      "excerpt": "The modern smartphone is a wonder of engineering — perhaps the ultimate demonstration of not only the incredible economies of scale, but of miniaturization. A computing device capable of going …read more"
     },
     {
-      "id": "3a3de3ccc541",
+      "id": "6f1e990baf9d",
       "source": "hackaday",
-      "title": "Copilot Runs on Raspberry Pi, And This Time It’s Local",
-      "url": "https://hackaday.com/2026/11/28/copilot-runs-on-raspberry-pi-and-this-time-its-local/",
-      "date": "2026-11-29T03:00:34.000Z",
-      "excerpt": "[Martin Woodward] provides a step-by-step tutorial on getting a functional coding AI model running on a Raspberry Pi 5 equipped with an official AI accelerator add-on. This setup involves no …read more"
+      "title": "Rotating String Instrument",
+      "url": "https://hackaday.com/2026/11/30/rotating-string-instrument/",
+      "date": "2026-11-30T12:00:54.000Z",
+      "excerpt": "What do you get when you cross a bicycle wheel with a harp? If you’re lucky, something like [Keizo Ishibashi]’s new, as-yet-unnamed rotating stringed instrument, which you can hear in action …read more"
     },
     {
-      "id": "8c68c61a9aee",
+      "id": "69e3d1c0d6b4",
       "source": "hackaday",
-      "title": "Exploring the Nuts and Bolts of Pinball Machines",
-      "url": "https://hackaday.com/2026/11/28/exploring-the-nuts-and-bolts-of-pinball-machines/",
-      "date": "2026-11-29T00:00:06.000Z",
-      "excerpt": "If you predate the video game craze, you might remember annoying your parents by spending money on pinball machines. These days, you can play on a computer if you like. …read more"
+      "title": "Improving Non-Invasive EEGs by Turning Hair into Electrodes",
+      "url": "https://hackaday.com/2026/11/30/improving-non-invasive-eegs-by-turning-hair-into-electrodes/",
+      "date": "2026-11-30T09:00:27.000Z",
+      "excerpt": "Measuring brain activity via electroencephalography (EEG) is very useful in medical and research settings, but in non-invasive EEG, the average human skull has an unfortunate insulator that prevents good electrical …read more"
     },
     {
-      "id": "90b275c03aef",
+      "id": "d9323abf094e",
       "source": "hackaday",
-      "title": "FARTing Packets Over the Mountains with LinHT SDR",
-      "url": "https://hackaday.com/2026/11/28/farting-packets-over-the-mountains-with-linht-sdr/",
-      "date": "2026-11-28T21:00:51.000Z",
-      "excerpt": "Sometimes, you just have to play Quake over a handheld Linux software-defined radio — the LinHT, in the case of [Vlastimil Slinták]. That SDR isn’t set up for WiFi, so …read more"
+      "title": "Pneumatically-Morphing Display Makes Waves",
+      "url": "https://hackaday.com/2026/11/29/pneumatically-morphing-display-makes-waves/",
+      "date": "2026-11-30T06:00:17.000Z",
+      "excerpt": "[Soiboi soft] has been building unconventional pneumatic systems for some time, and has recently developed a series of pneumatic displays that use evacuated cavities to depress segments of a silicone …read more"
+    },
+    {
+      "id": "67357f351394",
+      "source": "hackaday",
+      "title": "ESP32-Powered Alarm Clock Gets A Comprehensive 2.0 Upgrade",
+      "url": "https://hackaday.com/2026/11/29/esp32-powered-alarm-clock-gets-a-comprehensive-2-0-upgrade/",
+      "date": "2026-11-30T03:00:39.000Z",
+      "excerpt": "[Mike Gassman] had an alarm clock, but his wife didn’t like the brightness or the sound. Thus, he set about building a more suitable replacement to fit his needs. The …read more"
+    },
+    {
+      "id": "1c4112ed9a10",
+      "source": "learnrepair",
+      "title": "I have a few different jobs in today : Typical Electronics Repair Shop Workflow - Easy Or Hard?",
+      "url": "https://www.youtube.com/watch?v=jRSOCFFAP2s",
+      "date": "2026-11-29T18:03:01.000Z",
+      "excerpt": "Here we go - three different repair jobs. What is a good success rate? Let's see AliExpress Black Friday! Until Dec 3rd US codes $3 off on orders over $15: 【LER3BF】 $8 off on orders over $40: 【LER8BF】 $20 off on orders over$99: 【LER20BF】…"
     },
     {
       "id": "bf024fc2853c",
@@ -190,14 +206,6 @@
       "excerpt": "Suite à une plainte déposée par l’association HOP – Halte à l’obsolescence programmée en décembre 2022, le procureur de la République de Paris a décidé de poursuivre l’entreprise californienne Apple en justice pour des faits de délits…"
     },
     {
-      "id": "feb6b62263cc",
-      "source": "learnrepair",
-      "title": "Ultrasonic Cutter Knives - Are These Any Use In Electronics Repair? Awgem KH1 Craft Knife",
-      "url": "https://www.youtube.com/watch?v=FtglBKFKCuE",
-      "date": "2026-11-16T16:49:57.000Z",
-      "excerpt": "On a recent video a subscriber said I should get an ultrasonic knife. Seems I was not the only one who was not aware of these tools - so I got one. But are they any good? Awgem KH1 AliExpress Black Friday! Until Dec 3rd US codes $3 off on…"
-    },
-    {
       "id": "37af61191eda",
       "source": "electrobidouilleur",
       "title": "EB_#727 Électro-Bidouilleur \"En Direct\" - Dimanche 15 Novembre 2026 - Rediffusion",
@@ -236,14 +244,6 @@
       "url": "https://www.framboise314.fr/raspberry-pi-edf-tempo-api-delestage/",
       "date": "2026-11-11T14:57:37.000Z",
       "excerpt": "Avec l’option Tempo, l’année se découpe en jours bleus, blancs et rouges. Un jour rouge, le kilowattheure en heures pleines coûte plus de quatre fois le prix d’un jour bleu (0,7295 € contre 0,1654 € TTC, grille en vigueur depuis le 1er…"
-    },
-    {
-      "id": "8cba53624e62",
-      "source": "ifixit",
-      "title": "We Tore Down the MacBook PROLED XDR and Found the Secret of the Glowing Apple",
-      "url": "https://www.ifixit.com/News/120152/we-tore-down-the-macbook-proled-xdr-and-found-the-secret-of-the-glowing-apple",
-      "date": "2026-11-10T23:19:35.000Z",
-      "excerpt": "“Fancy new display” makes our screwdrivers nervous, and Apple’s latest MacBook has the fanciest display yet. The MacBook Pro with PROLED XDR is the first-ever touchscreen MacBook. It’s got a…"
     },
     {
       "id": "6d447a26414b",
