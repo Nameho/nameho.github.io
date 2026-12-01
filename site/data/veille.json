@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T16:50:44.623Z",
+  "updatedAt": "2026-12-01T23:47:26.142Z",
   "sources": [
     {
       "id": "ifixit",
@@ -46,12 +46,60 @@
   ],
   "items": [
     {
-      "id": "06747b3931f7",
+      "id": "b12c115547bd",
       "source": "hackaday",
-      "title": "Giant Tetris Built from LED Strips",
-      "url": "https://hackaday.com/2026/11/30/giant-tetris-built-from-led-strips/",
-      "date": "2026-11-30T16:30:49.000Z",
-      "excerpt": "There’s perhaps no more iconic video game than Tetris. First built for the Soviet Elektronika 60 computer, then ported to the IBM PC and, most famously, the NES and Game …read more"
+      "title": "A 3D Printed Microscope Stage For Accurate Motion",
+      "url": "https://hackaday.com/2026/12/01/a-3d-printed-microscope-stage-for-accurate-motion/",
+      "date": "2026-12-01T21:00:57.000Z",
+      "excerpt": "Let’s say you’re looking at something through a microscope. You might want to move it to look at a different part of the sample, but it can be tough to …read more"
+    },
+    {
+      "id": "3d315168b279",
+      "source": "hackaday",
+      "title": "Water Monitoring With Edge AI",
+      "url": "https://hackaday.com/2026/12/01/water-monitoring-with-edge-ai/",
+      "date": "2026-12-01T19:30:36.000Z",
+      "excerpt": "Water! If you’re drinking it, bathing in it, or putting it on your crops, you probably want to make sure it is of acceptable quality. WaterLens from [Thomas Vikström] is …read more"
+    },
+    {
+      "id": "14d12be4f7be",
+      "source": "hackaday",
+      "title": "US Air Traffic Control Is Finally Phasing Out The Floppy",
+      "url": "https://hackaday.com/2026/12/01/us-air-traffic-control-is-finally-phasing-out-the-floppy/",
+      "date": "2026-12-01T18:00:21.000Z",
+      "excerpt": "It’s 2026, and somewhere in an American air traffic facility, someone is grabbing a 1.44 MB floppy disk, and slapping it into a drive to hear that familiar mechanical whirring …read more"
+    },
+    {
+      "id": "fac07d317c02",
+      "source": "hackaday",
+      "title": "Ceiling Fan Gets Upgrade We All Always Wanted",
+      "url": "https://hackaday.com/2026/12/01/ceiling-fan-gets-upgrade-we-all-always-wanted/",
+      "date": "2026-12-01T16:30:22.000Z",
+      "excerpt": "Some things in our daily lives can be minor pain points that we all just subconsciously ignore, either because we’ve grown used to them so much we don’t recognize them …read more"
+    },
+    {
+      "id": "7ea16a8e25df",
+      "source": "hackaday",
+      "title": "What Happened to the Cultivated Meat Revolution?",
+      "url": "https://hackaday.com/2026/12/01/what-happened-to-the-cultivated-meat-revolution/",
+      "date": "2026-12-01T15:00:00.000Z",
+      "excerpt": "A quiet war involving meat and dairy products has been raging on store shelves for many years now, as consumers are weighing the moral, ethical and environmental factors of such …read more"
+    },
+    {
+      "id": "e097c7a26b72",
+      "source": "learnrepair",
+      "title": "HK Audio F.A.S.T Active Speaker - Very Distorted Audio - Fixed!",
+      "url": "https://www.youtube.com/watch?v=WMs2FfaPMDg",
+      "date": "2026-12-01T13:55:26.000Z",
+      "excerpt": "This is the amplifier form a HK F.A.S.T Speaker - it sounds horrible. Let's fix it. Schematic is here (watch video on how to download it for free) AliExpress Black Friday! Until Dec 3rd US codes $3 off on orders over $15: 【LER3BF】 $8 off…"
+    },
+    {
+      "id": "50555e300f3d",
+      "source": "hackaday",
+      "title": "Air Quality Monitor Runs For Months On Batteries",
+      "url": "https://hackaday.com/2026/12/01/air-quality-monitor-runs-for-months-on-batteries/",
+      "date": "2026-12-01T12:00:00.000Z",
+      "excerpt": "Air quality can be poor without us even realizing it, particularly when it comes to things like CO2 levels that don’t create any detectable visual change. If you’re interested in …read more"
     },
     {
       "id": "e5fb1f090988",
@@ -60,46 +108,6 @@
       "url": "https://www.youtube.com/watch?v=s8zYIlBc3nw",
       "date": "2026-11-30T15:12:50.000Z",
       "excerpt": ""
-    },
-    {
-      "id": "d12988a49070",
-      "source": "hackaday",
-      "title": "Teardown: Audiovox MVX-450",
-      "url": "https://hackaday.com/2026/11/30/teardown-audiovox-mvx-450/",
-      "date": "2026-11-30T15:00:41.000Z",
-      "excerpt": "The modern smartphone is a wonder of engineering — perhaps the ultimate demonstration of not only the incredible economies of scale, but of miniaturization. A computing device capable of going …read more"
-    },
-    {
-      "id": "6f1e990baf9d",
-      "source": "hackaday",
-      "title": "Rotating String Instrument",
-      "url": "https://hackaday.com/2026/11/30/rotating-string-instrument/",
-      "date": "2026-11-30T12:00:54.000Z",
-      "excerpt": "What do you get when you cross a bicycle wheel with a harp? If you’re lucky, something like [Keizo Ishibashi]’s new, as-yet-unnamed rotating stringed instrument, which you can hear in action …read more"
-    },
-    {
-      "id": "69e3d1c0d6b4",
-      "source": "hackaday",
-      "title": "Improving Non-Invasive EEGs by Turning Hair into Electrodes",
-      "url": "https://hackaday.com/2026/11/30/improving-non-invasive-eegs-by-turning-hair-into-electrodes/",
-      "date": "2026-11-30T09:00:27.000Z",
-      "excerpt": "Measuring brain activity via electroencephalography (EEG) is very useful in medical and research settings, but in non-invasive EEG, the average human skull has an unfortunate insulator that prevents good electrical …read more"
-    },
-    {
-      "id": "d9323abf094e",
-      "source": "hackaday",
-      "title": "Pneumatically-Morphing Display Makes Waves",
-      "url": "https://hackaday.com/2026/11/29/pneumatically-morphing-display-makes-waves/",
-      "date": "2026-11-30T06:00:17.000Z",
-      "excerpt": "[Soiboi soft] has been building unconventional pneumatic systems for some time, and has recently developed a series of pneumatic displays that use evacuated cavities to depress segments of a silicone …read more"
-    },
-    {
-      "id": "67357f351394",
-      "source": "hackaday",
-      "title": "ESP32-Powered Alarm Clock Gets A Comprehensive 2.0 Upgrade",
-      "url": "https://hackaday.com/2026/11/29/esp32-powered-alarm-clock-gets-a-comprehensive-2-0-upgrade/",
-      "date": "2026-11-30T03:00:39.000Z",
-      "excerpt": "[Mike Gassman] had an alarm clock, but his wife didn’t like the brightness or the sound. Thus, he set about building a more suitable replacement to fit his needs. The …read more"
     },
     {
       "id": "1c4112ed9a10",
@@ -180,14 +188,6 @@
       "url": "https://www.framboise314.fr/test-presse-automatique-htvront-a100-h1-mini/",
       "date": "2026-11-19T10:35:46.000Z",
       "excerpt": "Personnaliser T-shirts, casquettes et mugs demande souvent d’encombrer son établi avec plusieurs machines. Pour ce nouveau test, j’ai mis à l’épreuve la presse à chaud automatique multifonction HTVRONT A100. Sa promesse ? Regrouper ces…"
-    },
-    {
-      "id": "8c23ea8d268e",
-      "source": "learnrepair",
-      "title": "How To Repair Amplifier Distortion Part 3 - A Practical Guide LAB 1000 Distorting On One Channel",
-      "url": "https://www.youtube.com/watch?v=kEkdX36nVrc",
-      "date": "2026-11-18T16:24:29.000Z",
-      "excerpt": "I have a Lab Gruppen LAB1000 Amplifier that has badly distorted sound on one channel. Let's use this as a teaching aid - looking at what causes distortion and how we may be able to diagnose the fault Part 1 Part 2 AliExpress Black Friday!…"
     },
     {
       "id": "ffabbc21425d",
