@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T23:47:26.142Z",
+  "updatedAt": "2026-12-03T04:54:58.731Z",
   "sources": [
     {
       "id": "ifixit",
@@ -46,44 +46,52 @@
   ],
   "items": [
     {
-      "id": "b12c115547bd",
+      "id": "21204ede73b3",
       "source": "hackaday",
-      "title": "A 3D Printed Microscope Stage For Accurate Motion",
-      "url": "https://hackaday.com/2026/12/01/a-3d-printed-microscope-stage-for-accurate-motion/",
-      "date": "2026-12-01T21:00:57.000Z",
-      "excerpt": "Let’s say you’re looking at something through a microscope. You might want to move it to look at a different part of the sample, but it can be tough to …read more"
+      "title": "MIDI Glove Makes Gestures Into Music",
+      "url": "https://hackaday.com/2026/12/02/midi-glove-makes-gestures-into-music/",
+      "date": "2026-12-03T03:00:51.000Z",
+      "excerpt": "Musical instruments come in all shapes and sizes but [sneak-thief]’s Sneaky Gestures V2 has got to be one of the most unobtrusive, least imposing and– dare we say it?– sneakiest …read more"
     },
     {
-      "id": "3d315168b279",
+      "id": "def78f9698ec",
       "source": "hackaday",
-      "title": "Water Monitoring With Edge AI",
-      "url": "https://hackaday.com/2026/12/01/water-monitoring-with-edge-ai/",
-      "date": "2026-12-01T19:30:36.000Z",
-      "excerpt": "Water! If you’re drinking it, bathing in it, or putting it on your crops, you probably want to make sure it is of acceptable quality. WaterLens from [Thomas Vikström] is …read more"
+      "title": "Dead VFD replaced by LEDs in Vintage Tuner",
+      "url": "https://hackaday.com/2026/12/02/dead-vfd-replaced-by-leds-in-vintage-tuner/",
+      "date": "2026-12-03T00:00:41.000Z",
+      "excerpt": "Although vacuum fluorescent displays (VFDs) are really pleasant to look at and a welcome feature in vintage equipment, they’re also relatively fragile and essentially impossible to replace. So too for …read more"
     },
     {
-      "id": "14d12be4f7be",
+      "id": "960e1497d155",
       "source": "hackaday",
-      "title": "US Air Traffic Control Is Finally Phasing Out The Floppy",
-      "url": "https://hackaday.com/2026/12/01/us-air-traffic-control-is-finally-phasing-out-the-floppy/",
-      "date": "2026-12-01T18:00:21.000Z",
-      "excerpt": "It’s 2026, and somewhere in an American air traffic facility, someone is grabbing a 1.44 MB floppy disk, and slapping it into a drive to hear that familiar mechanical whirring …read more"
+      "title": "Budget Synth Build Simplifies Sound Theory",
+      "url": "https://hackaday.com/2026/12/02/budget-synth-build-simplifies-sound-theory/",
+      "date": "2026-12-02T21:00:53.000Z",
+      "excerpt": "Many a hacker has picked up a musical instrument, and the crossover between Music and Geekdom is well known. Still, a Peek or a Poke into music theory has the …read more"
     },
     {
-      "id": "fac07d317c02",
+      "id": "4822ee175810",
       "source": "hackaday",
-      "title": "Ceiling Fan Gets Upgrade We All Always Wanted",
-      "url": "https://hackaday.com/2026/12/01/ceiling-fan-gets-upgrade-we-all-always-wanted/",
-      "date": "2026-12-01T16:30:22.000Z",
-      "excerpt": "Some things in our daily lives can be minor pain points that we all just subconsciously ignore, either because we’ve grown used to them so much we don’t recognize them …read more"
+      "title": "Railway Mania As A Cautionary Tale",
+      "url": "https://hackaday.com/2026/12/02/railway-mania-as-a-cautionary-tale/",
+      "date": "2026-12-02T18:00:18.000Z",
+      "excerpt": "Perhaps one of the hottest topics of the moment here in 2026 is the AI data centre boom. AI is going to be the Next Big Thing, and there’s a …read more"
     },
     {
-      "id": "7ea16a8e25df",
+      "id": "8411e0d6fc4e",
       "source": "hackaday",
-      "title": "What Happened to the Cultivated Meat Revolution?",
-      "url": "https://hackaday.com/2026/12/01/what-happened-to-the-cultivated-meat-revolution/",
-      "date": "2026-12-01T15:00:00.000Z",
-      "excerpt": "A quiet war involving meat and dairy products has been raging on store shelves for many years now, as consumers are weighing the moral, ethical and environmental factors of such …read more"
+      "title": "Naughty NAS Nets Noteworthy Noodling",
+      "url": "https://hackaday.com/2026/12/02/naughty-nas-nets-noteworthy-noodling/",
+      "date": "2026-12-02T16:30:50.000Z",
+      "excerpt": "When [Dmytro Artemiev] needed a place to consolidate storage he took a route that many a Hackaday reader knows well, and decided to build his own. After all, how hard …read more"
+    },
+    {
+      "id": "69ea15520a93",
+      "source": "hackaday",
+      "title": "The Underwhelming Supersonic Cargo Service That Died In The 20th Century",
+      "url": "https://hackaday.com/2026/12/02/the-underwhelming-supersonic-cargo-service-died-in-the-20th-century/",
+      "date": "2026-12-02T15:00:02.000Z",
+      "excerpt": "When it comes to supersonic flight, it’s almost solely the preserve of the military these days. In the civilian realm, the Concorde is the plane that immediately comes to mind. …read more"
     },
     {
       "id": "e097c7a26b72",
@@ -92,14 +100,6 @@
       "url": "https://www.youtube.com/watch?v=WMs2FfaPMDg",
       "date": "2026-12-01T13:55:26.000Z",
       "excerpt": "This is the amplifier form a HK F.A.S.T Speaker - it sounds horrible. Let's fix it. Schematic is here (watch video on how to download it for free) AliExpress Black Friday! Until Dec 3rd US codes $3 off on orders over $15: 【LER3BF】 $8 off…"
-    },
-    {
-      "id": "50555e300f3d",
-      "source": "hackaday",
-      "title": "Air Quality Monitor Runs For Months On Batteries",
-      "url": "https://hackaday.com/2026/12/01/air-quality-monitor-runs-for-months-on-batteries/",
-      "date": "2026-12-01T12:00:00.000Z",
-      "excerpt": "Air quality can be poor without us even realizing it, particularly when it comes to things like CO2 levels that don’t create any detectable visual change. If you’re interested in …read more"
     },
     {
       "id": "e5fb1f090988",
