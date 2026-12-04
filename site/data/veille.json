@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T04:54:58.731Z",
+  "updatedAt": "2026-12-04T05:53:48.227Z",
   "sources": [
     {
       "id": "ifixit",
@@ -46,52 +46,68 @@
   ],
   "items": [
     {
-      "id": "21204ede73b3",
+      "id": "60e550f7bb4a",
       "source": "hackaday",
-      "title": "MIDI Glove Makes Gestures Into Music",
-      "url": "https://hackaday.com/2026/12/02/midi-glove-makes-gestures-into-music/",
-      "date": "2026-12-03T03:00:51.000Z",
-      "excerpt": "Musical instruments come in all shapes and sizes but [sneak-thief]’s Sneaky Gestures V2 has got to be one of the most unobtrusive, least imposing and– dare we say it?– sneakiest …read more"
+      "title": "Mainline Linux on a Mac Plus",
+      "url": "https://hackaday.com/2026/12/03/mainline-linux-on-a-mac-plus/",
+      "date": "2026-12-04T03:00:36.000Z",
+      "excerpt": "The first Linux kernels targeted the Intel 386 platform, and while that particular CPU is no longer supported, it’s likely that many of you are using its distant descendant on …read more"
     },
     {
-      "id": "def78f9698ec",
+      "id": "1832dffb09b4",
       "source": "hackaday",
-      "title": "Dead VFD replaced by LEDs in Vintage Tuner",
-      "url": "https://hackaday.com/2026/12/02/dead-vfd-replaced-by-leds-in-vintage-tuner/",
-      "date": "2026-12-03T00:00:41.000Z",
-      "excerpt": "Although vacuum fluorescent displays (VFDs) are really pleasant to look at and a welcome feature in vintage equipment, they’re also relatively fragile and essentially impossible to replace. So too for …read more"
+      "title": "Vintage VFDs Meet Vintage ICs in Modern Clock Build",
+      "url": "https://hackaday.com/2026/12/03/vintage-vfds-meet-vintage-ics-in-modern-clock-build/",
+      "date": "2026-12-04T00:00:36.000Z",
+      "excerpt": "Clocks: The Ultimate Hack? That might be debatable, especially depending on who you ask. But when you add VFDs and vintage silicon to the mix? Then it’s time to check …read more"
     },
     {
-      "id": "960e1497d155",
+      "id": "82f3febcecec",
       "source": "hackaday",
-      "title": "Budget Synth Build Simplifies Sound Theory",
-      "url": "https://hackaday.com/2026/12/02/budget-synth-build-simplifies-sound-theory/",
-      "date": "2026-12-02T21:00:53.000Z",
-      "excerpt": "Many a hacker has picked up a musical instrument, and the crossover between Music and Geekdom is well known. Still, a Peek or a Poke into music theory has the …read more"
+      "title": "A Robot Dog For The Rest Of Us",
+      "url": "https://hackaday.com/2026/12/03/a-robot-dog-for-the-rest-of-us/",
+      "date": "2026-12-03T21:07:18.000Z",
+      "excerpt": "We’ve all seen those robot dogs from the well-known robotics company, the mildly creepy ones that exude surveillance state vibes. But how many of us have built one for ourselves? …read more"
     },
     {
-      "id": "4822ee175810",
+      "id": "a7e63eb7e671",
       "source": "hackaday",
-      "title": "Railway Mania As A Cautionary Tale",
-      "url": "https://hackaday.com/2026/12/02/railway-mania-as-a-cautionary-tale/",
-      "date": "2026-12-02T18:00:18.000Z",
-      "excerpt": "Perhaps one of the hottest topics of the moment here in 2026 is the AI data centre boom. AI is going to be the Next Big Thing, and there’s a …read more"
+      "title": "Linux Fu: The Wayland Submission",
+      "url": "https://hackaday.com/2026/12/03/linux-fu-the-wayland-submission/",
+      "date": "2026-12-03T18:00:00.000Z",
+      "excerpt": "X11 was a brilliant design, though it certainly lacked in some areas that were less important when it was born. However, a funny thing happened. People, for the most part, …read more"
     },
     {
-      "id": "8411e0d6fc4e",
+      "id": "fbab6ba132ce",
       "source": "hackaday",
-      "title": "Naughty NAS Nets Noteworthy Noodling",
-      "url": "https://hackaday.com/2026/12/02/naughty-nas-nets-noteworthy-noodling/",
-      "date": "2026-12-02T16:30:50.000Z",
-      "excerpt": "When [Dmytro Artemiev] needed a place to consolidate storage he took a route that many a Hackaday reader knows well, and decided to build his own. After all, how hard …read more"
+      "title": "Stabilizing Z-Pinch Nuclear Fusion With Sheared Flow",
+      "url": "https://hackaday.com/2026/12/03/stabilizing-z-pinch-nuclear-fusion-with-sheared-flow/",
+      "date": "2026-12-03T16:30:14.000Z",
+      "excerpt": "After the taming of fission in the 1940s, physicists were confident that they were on the verge of doing the same with nuclear fusion during the 1950s. Unfortunately their Z-pinch …read more"
     },
     {
-      "id": "69ea15520a93",
+      "id": "b14b6ca6a66e",
+      "source": "hop",
+      "title": "Quels sont les téléphones concernés par le procès Apple",
+      "url": "https://www.halteobsolescence.org/les-telephones-concernes-proces-apple/",
+      "date": "2026-12-03T15:26:58.000Z",
+      "excerpt": "Apple devra comparaître au tribunal de Paris en 2027 pour des faits de délits associés à de l'obsolescence programmée par entraves à la réparation sur des iPhones. Votre téléphone est-il concerné ? HOP vous répond. L’article Quels sont…"
+    },
+    {
+      "id": "27239a31c546",
       "source": "hackaday",
-      "title": "The Underwhelming Supersonic Cargo Service That Died In The 20th Century",
-      "url": "https://hackaday.com/2026/12/02/the-underwhelming-supersonic-cargo-service-died-in-the-20th-century/",
-      "date": "2026-12-02T15:00:02.000Z",
-      "excerpt": "When it comes to supersonic flight, it’s almost solely the preserve of the military these days. In the civilian realm, the Concorde is the plane that immediately comes to mind. …read more"
+      "title": "Some Renaissance Men Were… Women",
+      "url": "https://hackaday.com/2026/12/03/some-renaissance-men-were-women/",
+      "date": "2026-12-03T15:00:42.000Z",
+      "excerpt": "We live in an age of specialization. Mechanics work only on Brand X cars. One doctor deals exclusively with joint problems. Programmers write in one or two languages. But there …read more"
+    },
+    {
+      "id": "acf46510a6ed",
+      "source": "learnrepair",
+      "title": "ALIENTEK Test & Review C0 USB, C2 USB, SW1 Welder, TB1 Soldering, LT2 Smart Tweezers, MT1 Tester",
+      "url": "https://www.youtube.com/watch?v=ipekfMcAJyg",
+      "date": "2026-12-03T10:33:25.000Z",
+      "excerpt": "A have a whole box full of Alientek gear here today. Let's check it out! Chapters 00:00:00 Intro 00:02:02 C0 and C2 00:20:03 SW1 00:27:27 TB1 00:38:43 LT2 00:51:59 MT1 Preview Buy it here (Alientek Official Store) C0 : C2 : LT2 : TB1…"
     },
     {
       "id": "e097c7a26b72",
@@ -99,7 +115,7 @@
       "title": "HK Audio F.A.S.T Active Speaker - Very Distorted Audio - Fixed!",
       "url": "https://www.youtube.com/watch?v=WMs2FfaPMDg",
       "date": "2026-12-01T13:55:26.000Z",
-      "excerpt": "This is the amplifier form a HK F.A.S.T Speaker - it sounds horrible. Let's fix it. Schematic is here (watch video on how to download it for free) AliExpress Black Friday! Until Dec 3rd US codes $3 off on orders over $15: 【LER3BF】 $8 off…"
+      "excerpt": "This is the amplifier form a HK F.A.S.T Speaker - it sounds horrible. Let's fix it. Schematic is here (watch video on how to download it for free) US ONLY 👉Click or enter the search code [AY43BR] on AliExpress homepage or use the…"
     },
     {
       "id": "e5fb1f090988",
@@ -115,7 +131,7 @@
       "title": "I have a few different jobs in today : Typical Electronics Repair Shop Workflow - Easy Or Hard?",
       "url": "https://www.youtube.com/watch?v=jRSOCFFAP2s",
       "date": "2026-11-29T18:03:01.000Z",
-      "excerpt": "Here we go - three different repair jobs. What is a good success rate? Let's see AliExpress Black Friday! Until Dec 3rd US codes $3 off on orders over $15: 【LER3BF】 $8 off on orders over $40: 【LER8BF】 $20 off on orders over$99: 【LER20BF】…"
+      "excerpt": "Here we go - three different repair jobs. What is a good success rate? Let's see US ONLY 👉Click or enter the search code [AY43BR] on AliExpress homepage or use the exclusive discount codes below. ✨ Save extra with my exclusive code (UP…"
     },
     {
       "id": "bf024fc2853c",
@@ -147,7 +163,7 @@
       "title": "How To Repair Amplifier Distortion Part 4 - A Practical Guide LAB 1000 - Diagnose By Mulitimeter",
       "url": "https://www.youtube.com/watch?v=qXWDbegsuCk",
       "date": "2026-11-23T18:45:57.000Z",
-      "excerpt": "I have a Lab Gruppen LAB1000 Amplifier that has badly distorted sound on one channel. Let's use this as a teaching aid - looking at what causes distortion and how we may be able to diagnose the fault Part 1 Part 2 Part 3 AliExpress Black…"
+      "excerpt": "I have a Lab Gruppen LAB1000 Amplifier that has badly distorted sound on one channel. Let's use this as a teaching aid - looking at what causes distortion and how we may be able to diagnose the fault Part 1 Part 2 Part 3 US ONLY 👉Click…"
     },
     {
       "id": "0bba708083d9",
@@ -164,14 +180,6 @@
       "url": "https://www.framboise314.fr/salon-robotik-2026-orchies-raspberry-pi/",
       "date": "2026-11-21T14:57:43.000Z",
       "excerpt": "Les samedi 28 et dimanche 29 novembre 2026, la Pévèle Carembault Arena d’Orchies (Nord) accueille la 8e édition du Salon ROBOTIK, rendez-vous incontournable des technologies et de l’industrie du futur en Hauts-de-France. Temps fort de la…"
-    },
-    {
-      "id": "72abeccce770",
-      "source": "learnrepair",
-      "title": "Build This Cheap And Safe DIY IC Tester For High Voltage SMPS Cips TNY... TOP... 3BR Series",
-      "url": "https://www.youtube.com/watch?v=mrWKELB-OH0",
-      "date": "2026-11-20T19:10:43.000Z",
-      "excerpt": "An easy to build go-no go IC tester for common SMPS ICs often used in standby supplies and low powered applications - but without the dangerous high voltages! This video is sponsored by PCBway For All Your PCB needs: free $5 discount…"
     },
     {
       "id": "046684f33b55",
@@ -260,14 +268,6 @@
       "url": "https://www.halteobsolescence.org/mac-intel-compatibilite-applications/",
       "date": "2026-10-27T17:06:17.000Z",
       "excerpt": "Les ordinateurs Mac sortis avant 2021 sont progressivement mis de côté. Apple invite les développeur·euses à abandonner la compatibilité de leurs applications avec ces équipements. Cela intervient en parallèle de leur exclusion de la…"
-    },
-    {
-      "id": "511461228e1b",
-      "source": "hop",
-      "title": "Arrêt de serveurs Somfy : des alarmes à plus de 1000 € rendues inutiles",
-      "url": "https://www.halteobsolescence.org/arret-serveurs-somfy/",
-      "date": "2026-10-27T17:05:50.000Z",
-      "excerpt": "Fin mars 2027, la marque Somfy prévoit de mettre fin à certains serveurs nécessaires au fonctionnement de nombreuses alarmes. L’entreprise invoque l’arrêt des réseaux de 2G et 3G, une justification discutable. HOP a reçu de nombreux…"
     },
     {
       "id": "fd76caff910b",
