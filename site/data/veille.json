@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T05:53:48.227Z",
+  "updatedAt": "2026-12-05T14:17:01.425Z",
   "sources": [
     {
       "id": "ifixit",
@@ -46,44 +46,52 @@
   ],
   "items": [
     {
-      "id": "60e550f7bb4a",
+      "id": "75aa105a73b1",
       "source": "hackaday",
-      "title": "Mainline Linux on a Mac Plus",
-      "url": "https://hackaday.com/2026/12/03/mainline-linux-on-a-mac-plus/",
-      "date": "2026-12-04T03:00:36.000Z",
-      "excerpt": "The first Linux kernels targeted the Intel 386 platform, and while that particular CPU is no longer supported, it’s likely that many of you are using its distant descendant on …read more"
+      "title": "FreeBSD Removes i386. Will Anyone Notice?",
+      "url": "https://hackaday.com/2026/12/05/freebsd-removes-i386-will-anyone-notice/",
+      "date": "2026-12-05T12:00:17.000Z",
+      "excerpt": "A little aside which almost passed by unnoticed in a GitHub commit message, support for the i386 is disappearing from FreeBSD. If you’re old enough to remember the days when …read more"
     },
     {
-      "id": "1832dffb09b4",
+      "id": "f89736d4ec84",
       "source": "hackaday",
-      "title": "Vintage VFDs Meet Vintage ICs in Modern Clock Build",
-      "url": "https://hackaday.com/2026/12/03/vintage-vfds-meet-vintage-ics-in-modern-clock-build/",
-      "date": "2026-12-04T00:00:36.000Z",
-      "excerpt": "Clocks: The Ultimate Hack? That might be debatable, especially depending on who you ask. But when you add VFDs and vintage silicon to the mix? Then it’s time to check …read more"
+      "title": "It’s a Loom! It’s a Knitting Machine! It’s a Braider! No, it’s Kneadix!",
+      "url": "https://hackaday.com/2026/12/05/its-a-loom-its-a-knitting-machine-its-a-braider-no-its-kneadix/",
+      "date": "2026-12-05T09:00:20.000Z",
+      "excerpt": "There are a lot of ways you can put thread together to make fabric, but in terms of mechanization it usually comes down to weaving, braiding, or knitting. Weaving, of …read more"
     },
     {
-      "id": "82f3febcecec",
+      "id": "89cae202b973",
       "source": "hackaday",
-      "title": "A Robot Dog For The Rest Of Us",
-      "url": "https://hackaday.com/2026/12/03/a-robot-dog-for-the-rest-of-us/",
-      "date": "2026-12-03T21:07:18.000Z",
-      "excerpt": "We’ve all seen those robot dogs from the well-known robotics company, the mildly creepy ones that exude surveillance state vibes. But how many of us have built one for ourselves? …read more"
+      "title": "Magnetic Core Memory as a USB Drive",
+      "url": "https://hackaday.com/2026/12/04/magnetic-core-memory-as-a-usb-drive/",
+      "date": "2026-12-05T06:00:04.000Z",
+      "excerpt": "Magnetic core memory is one of those fascinating technologies from electronic computing’s first couple of decades which has long ago been superseded by integrated circuits but which continues to exert …read more"
     },
     {
-      "id": "a7e63eb7e671",
+      "id": "9b03b40b2a72",
       "source": "hackaday",
-      "title": "Linux Fu: The Wayland Submission",
-      "url": "https://hackaday.com/2026/12/03/linux-fu-the-wayland-submission/",
-      "date": "2026-12-03T18:00:00.000Z",
-      "excerpt": "X11 was a brilliant design, though it certainly lacked in some areas that were less important when it was born. However, a funny thing happened. People, for the most part, …read more"
+      "title": "Matrix LiDAR Sensor and 6 DoF IMU, on a Single PCB",
+      "url": "https://hackaday.com/2026/12/04/matrix-lidar-sensor-and-6-dof-imu-on-a-single-pcb/",
+      "date": "2026-12-05T03:00:27.000Z",
+      "excerpt": "[Remi De Coster] has an interesting device that combines a LiDAR matrix sensor with a six-axis inertial measurement unit (IMU), integrating both into one low-cost board that presents as a …read more"
     },
     {
-      "id": "fbab6ba132ce",
+      "id": "b7281faf2b13",
       "source": "hackaday",
-      "title": "Stabilizing Z-Pinch Nuclear Fusion With Sheared Flow",
-      "url": "https://hackaday.com/2026/12/03/stabilizing-z-pinch-nuclear-fusion-with-sheared-flow/",
-      "date": "2026-12-03T16:30:14.000Z",
-      "excerpt": "After the taming of fission in the 1940s, physicists were confident that they were on the verge of doing the same with nuclear fusion during the 1950s. Unfortunately their Z-pinch …read more"
+      "title": "A Better Spice",
+      "url": "https://hackaday.com/2026/12/04/a-better-spice/",
+      "date": "2026-12-05T00:00:06.000Z",
+      "excerpt": "The daddy of all circuit analysis software is SPICE, which has its origins in research performed at the University of California, Berkeley, in the early 1970s. If you’re old enough …read more"
+    },
+    {
+      "id": "2db4b2cc104f",
+      "source": "hackaday",
+      "title": "Meshtastic Pager Rebuild Gets Phone Pairing, Product Launch",
+      "url": "https://hackaday.com/2026/12/04/meshtastic-pager-rebuild-gets-phone-paring-product-launch/",
+      "date": "2026-12-04T21:00:03.000Z",
+      "excerpt": "A while back we featured a project that converted a Motorola T900 pager into an ESP32 Meshtastic node, and it’s since turned into a product for people who miss their …read more"
     },
     {
       "id": "b14b6ca6a66e",
@@ -92,14 +100,6 @@
       "url": "https://www.halteobsolescence.org/les-telephones-concernes-proces-apple/",
       "date": "2026-12-03T15:26:58.000Z",
       "excerpt": "Apple devra comparaître au tribunal de Paris en 2027 pour des faits de délits associés à de l'obsolescence programmée par entraves à la réparation sur des iPhones. Votre téléphone est-il concerné ? HOP vous répond. L’article Quels sont…"
-    },
-    {
-      "id": "27239a31c546",
-      "source": "hackaday",
-      "title": "Some Renaissance Men Were… Women",
-      "url": "https://hackaday.com/2026/12/03/some-renaissance-men-were-women/",
-      "date": "2026-12-03T15:00:42.000Z",
-      "excerpt": "We live in an age of specialization. Mechanics work only on Brand X cars. One doctor deals exclusively with joint problems. Programmers write in one or two languages. But there …read more"
     },
     {
       "id": "acf46510a6ed",
