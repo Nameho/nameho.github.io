@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T14:17:01.425Z",
+  "updatedAt": "2026-12-06T14:21:02.127Z",
   "sources": [
     {
       "id": "ifixit",
@@ -46,52 +46,60 @@
   ],
   "items": [
     {
-      "id": "75aa105a73b1",
+      "id": "f28fe3ebc585",
       "source": "hackaday",
-      "title": "FreeBSD Removes i386. Will Anyone Notice?",
-      "url": "https://hackaday.com/2026/12/05/freebsd-removes-i386-will-anyone-notice/",
-      "date": "2026-12-05T12:00:17.000Z",
-      "excerpt": "A little aside which almost passed by unnoticed in a GitHub commit message, support for the i386 is disappearing from FreeBSD. If you’re old enough to remember the days when …read more"
+      "title": "Stop Motion and Modern 3D Printing",
+      "url": "https://hackaday.com/2026/12/06/stop-motion-and-modern-3d-printing/",
+      "date": "2026-12-06T12:00:00.000Z",
+      "excerpt": "Modern CGI and green screens have led most movie studios to abandon traditional filmmaking methods. However, certain mediums persist during the takeover of 3D animation, with some modern touches. Stop …read more"
     },
     {
-      "id": "f89736d4ec84",
+      "id": "0bdf547bad5f",
       "source": "hackaday",
-      "title": "It’s a Loom! It’s a Knitting Machine! It’s a Braider! No, it’s Kneadix!",
-      "url": "https://hackaday.com/2026/12/05/its-a-loom-its-a-knitting-machine-its-a-braider-no-its-kneadix/",
-      "date": "2026-12-05T09:00:20.000Z",
-      "excerpt": "There are a lot of ways you can put thread together to make fabric, but in terms of mechanization it usually comes down to weaving, braiding, or knitting. Weaving, of …read more"
+      "title": "Freaking Metal Bending Lasers",
+      "url": "https://hackaday.com/2026/12/06/freaking-metal-bending-lasers/",
+      "date": "2026-12-06T09:00:39.000Z",
+      "excerpt": "For those familiar with welding, there is a good chance that you have had an unpleasant run-in with thermal warping in your project. But what if you used this warping …read more"
     },
     {
-      "id": "89cae202b973",
+      "id": "65285618ef99",
       "source": "hackaday",
-      "title": "Magnetic Core Memory as a USB Drive",
-      "url": "https://hackaday.com/2026/12/04/magnetic-core-memory-as-a-usb-drive/",
-      "date": "2026-12-05T06:00:04.000Z",
-      "excerpt": "Magnetic core memory is one of those fascinating technologies from electronic computing’s first couple of decades which has long ago been superseded by integrated circuits but which continues to exert …read more"
+      "title": "Fixing a Memory Bug in Linux, for Faster Networking",
+      "url": "https://hackaday.com/2026/12/05/fixing-a-memory-bug-in-linux-for-faster-networking/",
+      "date": "2026-12-06T06:00:00.000Z",
+      "excerpt": "Content delivery networks are notoriously complex and finicky systems. So no one at CDN77 was terribly surprised when customers started complaining about degraded performance on their edge servers. For a …read more"
     },
     {
-      "id": "9b03b40b2a72",
+      "id": "dde800f9179e",
       "source": "hackaday",
-      "title": "Matrix LiDAR Sensor and 6 DoF IMU, on a Single PCB",
-      "url": "https://hackaday.com/2026/12/04/matrix-lidar-sensor-and-6-dof-imu-on-a-single-pcb/",
-      "date": "2026-12-05T03:00:27.000Z",
-      "excerpt": "[Remi De Coster] has an interesting device that combines a LiDAR matrix sensor with a six-axis inertial measurement unit (IMU), integrating both into one low-cost board that presents as a …read more"
+      "title": "Flying an RC Plane Controlled by an Old Smartphone Mainboard",
+      "url": "https://hackaday.com/2026/12/05/flying-an-rc-plane-controlled-by-an-old-smartphone-mainboard/",
+      "date": "2026-12-06T03:00:00.000Z",
+      "excerpt": "Recently [Mountain DS Lab] finally got a chance to fly an RC plane controlled by the old smartphone mainboard that he had previously cobbled together with a regular flight controller …read more"
     },
     {
-      "id": "b7281faf2b13",
+      "id": "4d5e436b47f4",
       "source": "hackaday",
-      "title": "A Better Spice",
-      "url": "https://hackaday.com/2026/12/04/a-better-spice/",
-      "date": "2026-12-05T00:00:06.000Z",
-      "excerpt": "The daddy of all circuit analysis software is SPICE, which has its origins in research performed at the University of California, Berkeley, in the early 1970s. If you’re old enough …read more"
+      "title": "You Need Nitrous Oxide, But All You Have Is Urine",
+      "url": "https://hackaday.com/2026/12/05/you-need-nitrous-oxide-but-all-you-have-is-urine/",
+      "date": "2026-12-06T00:00:00.000Z",
+      "excerpt": "The beautiful part about understanding chemistry is that not only will you have borderline magical skills in a post-apocalyptic era, but you’ll also be able to perform great party tricks …read more"
     },
     {
-      "id": "2db4b2cc104f",
+      "id": "06cf4a1d5231",
       "source": "hackaday",
-      "title": "Meshtastic Pager Rebuild Gets Phone Pairing, Product Launch",
-      "url": "https://hackaday.com/2026/12/04/meshtastic-pager-rebuild-gets-phone-paring-product-launch/",
-      "date": "2026-12-04T21:00:03.000Z",
-      "excerpt": "A while back we featured a project that converted a Motorola T900 pager into an ESP32 Meshtastic node, and it’s since turned into a product for people who miss their …read more"
+      "title": "Homemade Turbopump Keeps Itself from Melting",
+      "url": "https://hackaday.com/2026/12/05/homemade-turbopump-keeps-itself-from-melting/",
+      "date": "2026-12-05T21:00:00.000Z",
+      "excerpt": "Although they get less attention than such components as engines, heat shields, and valves, turbopumps are one of the hardest parts of a rocket to design. A turbopump burns a …read more"
+    },
+    {
+      "id": "5dbca534e84f",
+      "source": "learnrepair",
+      "title": "Car Boot Flea Market Retro Gaming PC Finds December 2026",
+      "url": "https://www.youtube.com/watch?v=4D3WjyPt1Tc",
+      "date": "2026-12-05T17:11:43.000Z",
+      "excerpt": "I found some old retro computers at the flea market... I paid €20 each for these, are they worth more? AliExpress Coupons US ONLY 👉Click or enter the search code [AY43BR] on AliExpress homepage or use the exclusive discount codes below…"
     },
     {
       "id": "b14b6ca6a66e",
@@ -156,14 +164,6 @@
       "url": "https://www.ifixit.com/News/120448/the-ifixit-teams-declassified-holiday-survival-guide",
       "date": "2026-11-25T13:06:48.000Z",
       "excerpt": "Yes, the holiday season is all about spending time and sharing food with those you love, but there’s another stone-cold classic activity for us nerds when we visit family and…"
-    },
-    {
-      "id": "41c89d10913b",
-      "source": "learnrepair",
-      "title": "How To Repair Amplifier Distortion Part 4 - A Practical Guide LAB 1000 - Diagnose By Mulitimeter",
-      "url": "https://www.youtube.com/watch?v=qXWDbegsuCk",
-      "date": "2026-11-23T18:45:57.000Z",
-      "excerpt": "I have a Lab Gruppen LAB1000 Amplifier that has badly distorted sound on one channel. Let's use this as a teaching aid - looking at what causes distortion and how we may be able to diagnose the fault Part 1 Part 2 Part 3 US ONLY 👉Click…"
     },
     {
       "id": "0bba708083d9",
