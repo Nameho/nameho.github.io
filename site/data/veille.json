@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T16:37:33.451Z",
+  "updatedAt": "2026-12-09T18:54:15.888Z",
   "sources": [
     {
       "id": "ifixit",
@@ -46,52 +46,60 @@
   ],
   "items": [
     {
-      "id": "67132413921b",
+      "id": "135a4714b9e2",
       "source": "hackaday",
-      "title": "Making Sense of RP2350 DMA Data Requests",
-      "url": "https://hackaday.com/2026/12/08/making-sense-of-rp2350-dma-data-requests/",
-      "date": "2026-12-08T16:30:00.000Z",
-      "excerpt": "An experience that any advanced embedded developer can likely commiserate with is that of technical manuals and programming guides that are so vague or contradictory that you are left scratching …read more"
+      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+      "url": "https://hackaday.com/2026/12/09/kodak-revives-microfilm-for-long-term-records-preservation/",
+      "date": "2026-12-09T16:30:13.000Z",
+      "excerpt": "One of the best ways to store a lot of archival information is to make it take up as long as possible in a way that will resist the ravages …read more"
     },
     {
-      "id": "c55546dfa25c",
+      "id": "d621dcb482e6",
       "source": "hackaday",
-      "title": "Fictional Moon: Heinlein’s Accidental Moon Base",
-      "url": "https://hackaday.com/2026/12/08/fictional-moon-heinleins-accidental-moon-base/",
-      "date": "2026-12-08T15:00:46.000Z",
-      "excerpt": "While it is pretty clear we are going to get a moon base at some point, we still don’t have one in 2026. That hasn’t stopped people from imagining what …read more"
+      "title": "The Holographic Video Game That Wasn’t",
+      "url": "https://hackaday.com/2026/12/09/the-holographic-video-game-that-wasnt/",
+      "date": "2026-12-09T15:00:39.000Z",
+      "excerpt": "It is almost 2027. If you think science fiction predicts the future, we should all be using holograms every day. We’d be talking to miniature projections of our friends, manipulating …read more"
     },
     {
-      "id": "3400e865c698",
+      "id": "c9bbaa325267",
       "source": "hackaday",
-      "title": "Careful Cuts Hack the SwitchBot Dashboard",
-      "url": "https://hackaday.com/2026/12/08/careful-cuts-hack-the-switchbot-dashboard/",
-      "date": "2026-12-08T12:00:57.000Z",
-      "excerpt": "The SwitchBot Home Dashboard is a simple and relatively affordable way to get pertinent information up on a 7.5 inch electronic paper display. But like so many gadgets these days …read more"
+      "title": "Reverse-Engineering Ribosomes to Answer Fundamental Questions",
+      "url": "https://hackaday.com/2026/12/09/reverse-engineering-ribosomes-to-answer-fundamental-questions/",
+      "date": "2026-12-09T15:00:10.000Z",
+      "excerpt": "If the mitochondria are the powerhouse of the cell, then the ribosomes are the factories that take in build plans to create finished materials that are essential for the health …read more"
     },
     {
-      "id": "2839f73e5210",
-      "source": "hackaday",
-      "title": "Drone Tracks Scents With Silk Moth Antenna Detector",
-      "url": "https://hackaday.com/2026/12/08/drone-tracks-scents-with-silk-moth-antenna-detector/",
-      "date": "2026-12-08T09:00:46.000Z",
-      "excerpt": "Although insects do not have noses, they still possess a sense of smell using their antennae. A good example of this is found with everyone’s favorite flying insect: the humble …read more"
+      "id": "44f6b3de9fa6",
+      "source": "learnrepair",
+      "title": "Learn Electronics Repair Alientek MT1 Review & Christmas Free Prize Draw Five Prizes Up For Grabs!",
+      "url": "https://www.youtube.com/watch?v=LD0yJ7P_Gps",
+      "date": "2026-12-09T13:09:13.000Z",
+      "excerpt": "Guys! Alientek have stepped up to the mark again this year and we have five prizes in the 2026 free Christmas and New Year Draw! Let's also check out the full review of the MT1 as promised, and here is all the news about how to enter this…"
     },
     {
-      "id": "71183600ec76",
+      "id": "d4cf8395cf9b",
       "source": "hackaday",
-      "title": "Inside a Trojan Power Strip",
-      "url": "https://hackaday.com/2026/12/07/inside-a-trojan-power-strip/",
-      "date": "2026-12-08T06:00:32.000Z",
-      "excerpt": "Unauthorized devices on company networks are a constant security concern, as even the most innocuous of gadgets can provide an in for the bad guys. [OffSeq Cybersecurity] were handed a …read more"
+      "title": "Exploring the Intel 8087’s Logarithm Algorithms",
+      "url": "https://hackaday.com/2026/12/09/exploring-the-intel-8087s-logarithm-algorithms/",
+      "date": "2026-12-09T12:16:46.000Z",
+      "excerpt": "Among the instructions provided by Intel’s 8087 FPU the logarithm algorithms were probably the most daunting to implement, requiring a relatively slow approximation approach which [Ken Shirriff] deciphers in a …read more"
     },
     {
-      "id": "2ef2f98381c1",
+      "id": "32789d9a062d",
       "source": "hackaday",
-      "title": "Single Atom Nuclear Magnetic Resonance With a Local Probe",
-      "url": "https://hackaday.com/2026/12/07/single-atom-nuclear-magnetic-resonance-with-a-local-probe/",
-      "date": "2026-12-08T03:00:04.000Z",
-      "excerpt": "Sensing and manipulating the nuclear spins of atoms has been done for decades now, mostly through techniques like nuclear magnetic resonance which underlie the very commonly used (nuclear) magnetic resonance …read more"
+      "title": "USB Password Manager is Offline By Design",
+      "url": "https://hackaday.com/2026/12/09/usb-password-manager-is-offline-by-design/",
+      "date": "2026-12-09T09:00:32.000Z",
+      "excerpt": "We’ve always had good luck storing our credentials on whatever crumpled piece of paper we could find laying around, but we understand some folks might be looking for a slightly …read more"
+    },
+    {
+      "id": "255dc0a112af",
+      "source": "hackaday",
+      "title": "A Proper ESP32 OS From Scratch",
+      "url": "https://hackaday.com/2026/12/08/a-proper-esp32-os-from-scratch/",
+      "date": "2026-12-09T06:00:21.000Z",
+      "excerpt": "As microcontrollers become more powerful it’s inevitable that projects will move from simple firmware into fully-fledged operating systems. We’ve featured a few in our time, and here’s another one. [JorgeGBeltre]’s …read more"
     },
     {
       "id": "54567d9be72b",
@@ -164,14 +172,6 @@
       "url": "https://www.youtube.com/watch?v=s8zYIlBc3nw",
       "date": "2026-11-30T15:12:50.000Z",
       "excerpt": ""
-    },
-    {
-      "id": "1c4112ed9a10",
-      "source": "learnrepair",
-      "title": "I have a few different jobs in today : Typical Electronics Repair Shop Workflow - Easy Or Hard?",
-      "url": "https://www.youtube.com/watch?v=jRSOCFFAP2s",
-      "date": "2026-11-29T18:03:01.000Z",
-      "excerpt": "Here we go - three different repair jobs. What is a good success rate? Let's see US ONLY 👉Click or enter the search code [AY43BR] on AliExpress homepage or use the exclusive discount codes below. ✨ Save extra with my exclusive code (UP…"
     },
     {
       "id": "2cf63122648e",
