@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T18:54:15.888Z",
+  "updatedAt": "2026-12-10T20:48:40.460Z",
   "sources": [
     {
       "id": "ifixit",
@@ -46,28 +46,60 @@
   ],
   "items": [
     {
-      "id": "135a4714b9e2",
+      "id": "266f19deb7d8",
       "source": "hackaday",
-      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
-      "url": "https://hackaday.com/2026/12/09/kodak-revives-microfilm-for-long-term-records-preservation/",
-      "date": "2026-12-09T16:30:13.000Z",
-      "excerpt": "One of the best ways to store a lot of archival information is to make it take up as long as possible in a way that will resist the ravages …read more"
+      "title": "Going Inside a Chinese Military Computer",
+      "url": "https://hackaday.com/2026/12/10/going-inside-a-chinese-military-computer/",
+      "date": "2026-12-10T19:30:51.000Z",
+      "excerpt": "Not content to simply run the Chinese PLA’s open-source Kylin on a Western CPU, [Inkbox] has sourced a surplus (military?) motherboard to match the Shenwei / Sunway CPU that he …read more"
     },
     {
-      "id": "d621dcb482e6",
+      "id": "a4a87eb6c94b",
       "source": "hackaday",
-      "title": "The Holographic Video Game That Wasn’t",
-      "url": "https://hackaday.com/2026/12/09/the-holographic-video-game-that-wasnt/",
-      "date": "2026-12-09T15:00:39.000Z",
-      "excerpt": "It is almost 2027. If you think science fiction predicts the future, we should all be using holograms every day. We’d be talking to miniature projections of our friends, manipulating …read more"
+      "title": "Roman Space Telescope Opens Eyes, Starts New Era",
+      "url": "https://hackaday.com/2026/12/10/roman-space-telescope-opens-eyes-starts-new-era/",
+      "date": "2026-12-10T18:00:13.000Z",
+      "excerpt": "On Monday NASA released the first images taken by the Nancy Grace Roman Space Telescope, the space agency’s latest deep-space observatory. Even though the telescope technically hasn’t finished its commissioning …read more"
     },
     {
-      "id": "c9bbaa325267",
+      "id": "98e05c5f6b4f",
       "source": "hackaday",
-      "title": "Reverse-Engineering Ribosomes to Answer Fundamental Questions",
-      "url": "https://hackaday.com/2026/12/09/reverse-engineering-ribosomes-to-answer-fundamental-questions/",
-      "date": "2026-12-09T15:00:10.000Z",
-      "excerpt": "If the mitochondria are the powerhouse of the cell, then the ribosomes are the factories that take in build plans to create finished materials that are essential for the health …read more"
+      "title": "Understanding the Electrolyte Interphase of Lithium Metal Anodes",
+      "url": "https://hackaday.com/2026/12/10/understanding-the-electrolyte-interphase-of-lithium-metal-anodes/",
+      "date": "2026-12-10T16:30:28.000Z",
+      "excerpt": "Rechargeable lithium metal batteries form a high power density alternative to contemporary lithium-ion battery chemistries, but so far they suffer from limited life cycles. In the case of lithium metal …read more"
+    },
+    {
+      "id": "15e2bb567d58",
+      "source": "hackaday",
+      "title": "Grounded by a router: One Friday afternoon change stopped American aviation",
+      "url": "https://hackaday.com/2026/12/10/grounded-by-a-router-one-friday-afternoon-change-stopped-american-aviation/",
+      "date": "2026-12-10T15:00:10.000Z",
+      "excerpt": "At about 3:30 in the afternoon Eastern time on Friday, November 13, the network that ties together American air traffic control started to come apart. Radar feeds and communications channels …read more"
+    },
+    {
+      "id": "5fa3a7139d03",
+      "source": "ifixit",
+      "title": "Introducing Workbench: Take Better Care of Your Stuff",
+      "url": "https://www.ifixit.com/News/120899/introducing-workbench-take-better-care-of-your-stuff",
+      "date": "2026-12-10T13:30:00.000Z",
+      "excerpt": "My friend Don’s Starbucks Barista used to greet him every morning with a whistle and a shot of espresso. One morning it gave a sad little hiss. Then a click.…"
+    },
+    {
+      "id": "d554682ad885",
+      "source": "hackaday",
+      "title": "Faradaic Printer Extrudes, Electroplates",
+      "url": "https://hackaday.com/2026/12/10/faradaic-printer-extrudes-electroplates/",
+      "date": "2026-12-10T11:19:41.000Z",
+      "excerpt": "[Johnson Che] is working on one of the wildest 3D printers that we’ve seen. Faradaic is a custom tool-changing Voron build that runs a airbrush, an electrolyte dispenser, and an …read more"
+    },
+    {
+      "id": "f66eca39e2f0",
+      "source": "hackaday",
+      "title": "AstroNav Puts RP2350 in the Nose of a Rocket",
+      "url": "https://hackaday.com/2026/12/10/astronav-puts-rp2350-in-the-nose-of-a-rocket/",
+      "date": "2026-12-10T09:00:19.000Z",
+      "excerpt": "Back in the old days of model rocketry, the most advanced piece of tech you might cram into the nosecone of your build would be a camera — and if …read more"
     },
     {
       "id": "44f6b3de9fa6",
@@ -76,30 +108,6 @@
       "url": "https://www.youtube.com/watch?v=LD0yJ7P_Gps",
       "date": "2026-12-09T13:09:13.000Z",
       "excerpt": "Guys! Alientek have stepped up to the mark again this year and we have five prizes in the 2026 free Christmas and New Year Draw! Let's also check out the full review of the MT1 as promised, and here is all the news about how to enter this…"
-    },
-    {
-      "id": "d4cf8395cf9b",
-      "source": "hackaday",
-      "title": "Exploring the Intel 8087’s Logarithm Algorithms",
-      "url": "https://hackaday.com/2026/12/09/exploring-the-intel-8087s-logarithm-algorithms/",
-      "date": "2026-12-09T12:16:46.000Z",
-      "excerpt": "Among the instructions provided by Intel’s 8087 FPU the logarithm algorithms were probably the most daunting to implement, requiring a relatively slow approximation approach which [Ken Shirriff] deciphers in a …read more"
-    },
-    {
-      "id": "32789d9a062d",
-      "source": "hackaday",
-      "title": "USB Password Manager is Offline By Design",
-      "url": "https://hackaday.com/2026/12/09/usb-password-manager-is-offline-by-design/",
-      "date": "2026-12-09T09:00:32.000Z",
-      "excerpt": "We’ve always had good luck storing our credentials on whatever crumpled piece of paper we could find laying around, but we understand some folks might be looking for a slightly …read more"
-    },
-    {
-      "id": "255dc0a112af",
-      "source": "hackaday",
-      "title": "A Proper ESP32 OS From Scratch",
-      "url": "https://hackaday.com/2026/12/08/a-proper-esp32-os-from-scratch/",
-      "date": "2026-12-09T06:00:21.000Z",
-      "excerpt": "As microcontrollers become more powerful it’s inevitable that projects will move from simple firmware into fully-fledged operating systems. We’ve featured a few in our time, and here’s another one. [JorgeGBeltre]’s …read more"
     },
     {
       "id": "54567d9be72b",
@@ -252,14 +260,6 @@
       "url": "https://www.youtube.com/watch?v=GKzWMPtP9XY",
       "date": "2026-11-12T14:28:13.000Z",
       "excerpt": "Ces mini-plaquettes de filtrage d'alimentation CC sont peu chères et pourraient permettre d'éliminer le bruit de découpage. Mais en valent-t'elle la peine? Pour le savoir, j'en fais une simulation et des mesures pour en estimer…"
-    },
-    {
-      "id": "2ed0ddd40f89",
-      "source": "ifixit",
-      "title": "What Gets People Fixing?",
-      "url": "https://www.ifixit.com/News/120266/what-gets-people-fixing",
-      "date": "2026-11-12T12:37:09.000Z",
-      "excerpt": "From reluctant gamers to first-time solderers, here’s what we learned about overcoming the barriers to repair at events across Europe. At a gaming convention in Strasbourg, iFixit Street Team member…"
     },
     {
       "id": "5955bf640341",
