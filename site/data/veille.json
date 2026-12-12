@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T20:48:40.460Z",
+  "updatedAt": "2026-12-12T20:40:57.775Z",
   "sources": [
     {
       "id": "ifixit",
@@ -46,36 +46,76 @@
   ],
   "items": [
     {
-      "id": "266f19deb7d8",
+      "id": "6c6ce57d157d",
       "source": "hackaday",
-      "title": "Going Inside a Chinese Military Computer",
-      "url": "https://hackaday.com/2026/12/10/going-inside-a-chinese-military-computer/",
-      "date": "2026-12-10T19:30:51.000Z",
-      "excerpt": "Not content to simply run the Chinese PLA’s open-source Kylin on a Western CPU, [Inkbox] has sourced a surplus (military?) motherboard to match the Shenwei / Sunway CPU that he …read more"
+      "title": "Building an RC 1:12 Scale SR.N4 Hovercraft to Carry RC Cars",
+      "url": "https://hackaday.com/2026/12/12/building-an-rc-112-scale-sr-n4-hovercraft-to-carry-rc-cars/",
+      "date": "2026-12-12T18:00:32.000Z",
+      "excerpt": "The Saunders-Roe Nautical 4 (SR.N4) hovercraft was an absolute behemoth of a hovercraft, which regularly crossed the English Channel at a blistering pace of up to 130 km/h (81 mph) …read more"
     },
     {
-      "id": "a4a87eb6c94b",
+      "id": "f19f7c193a47",
       "source": "hackaday",
-      "title": "Roman Space Telescope Opens Eyes, Starts New Era",
-      "url": "https://hackaday.com/2026/12/10/roman-space-telescope-opens-eyes-starts-new-era/",
-      "date": "2026-12-10T18:00:13.000Z",
-      "excerpt": "On Monday NASA released the first images taken by the Nancy Grace Roman Space Telescope, the space agency’s latest deep-space observatory. Even though the telescope technically hasn’t finished its commissioning …read more"
+      "title": "Raspberry Pi Zero W Now Speaks ESPNow",
+      "url": "https://hackaday.com/2026/12/12/raspberry-pi-zero-w-now-speaks-espnow/",
+      "date": "2026-12-12T15:00:13.000Z",
+      "excerpt": "While we have enjoyed using Espressif’s ESPNow protocol among and between their ESP32-based devices, that’s kind of limiting, isn’t it? What if we told you that it was just packets, …read more"
     },
     {
-      "id": "98e05c5f6b4f",
+      "id": "d02f6c3fdc2e",
       "source": "hackaday",
-      "title": "Understanding the Electrolyte Interphase of Lithium Metal Anodes",
-      "url": "https://hackaday.com/2026/12/10/understanding-the-electrolyte-interphase-of-lithium-metal-anodes/",
-      "date": "2026-12-10T16:30:28.000Z",
-      "excerpt": "Rechargeable lithium metal batteries form a high power density alternative to contemporary lithium-ion battery chemistries, but so far they suffer from limited life cycles. In the case of lithium metal …read more"
+      "title": "A Dreamy Underwater World, in a 97 kB HTML File",
+      "url": "https://hackaday.com/2026/12/12/a-dreamy-underwater-world-in-a-97-kb-html-file/",
+      "date": "2026-12-12T12:00:00.000Z",
+      "excerpt": "[Noniv]’s Abyssal Garden is a fascinating demonstration of what is possible to pull off in a single, relatively small HTML file that doesn’t need any sort of installation and runs …read more"
     },
     {
-      "id": "15e2bb567d58",
+      "id": "836db997bcbc",
       "source": "hackaday",
-      "title": "Grounded by a router: One Friday afternoon change stopped American aviation",
-      "url": "https://hackaday.com/2026/12/10/grounded-by-a-router-one-friday-afternoon-change-stopped-american-aviation/",
-      "date": "2026-12-10T15:00:10.000Z",
-      "excerpt": "At about 3:30 in the afternoon Eastern time on Friday, November 13, the network that ties together American air traffic control started to come apart. Radar feeds and communications channels …read more"
+      "title": "Scanning Film Negatives Starts With Tight Color Control",
+      "url": "https://hackaday.com/2026/12/12/scanning-film-negatives-starts-with-tight-color-control/",
+      "date": "2026-12-12T09:00:21.000Z",
+      "excerpt": "In theory, digitizing film negatives is simple: just snap a high-resolution digital picture. In practice it’s a lot more complex, as evidenced by the high cost of commercial film scanners. …read more"
+    },
+    {
+      "id": "0a624fa23086",
+      "source": "hackaday",
+      "title": "Baofeng DM-32 Radio Hacked Over-the-Air",
+      "url": "https://hackaday.com/2026/12/11/baofeng-dm-32-radio-hacked-over-the-air/",
+      "date": "2026-12-12T06:00:08.000Z",
+      "excerpt": "Your Baofeng DM-32 radio is just sitting there listening, when all of a sudden its LEDs start blinking, the screen displays “PWND” and it keys up the transmitter and leaves …read more"
+    },
+    {
+      "id": "a1aa3ac8b812",
+      "source": "hackaday",
+      "title": "An App Store for a Phone that Doesn’t Exist",
+      "url": "https://hackaday.com/2026/12/11/an-app-store-for-a-phone-that-doesnt-exist/",
+      "date": "2026-12-12T03:00:38.000Z",
+      "excerpt": "For the past few weeks, it seems everyone has been talking about Grand Theft Auto 6, the latest installment of the long-running crime sim game. It’s set in a place …read more"
+    },
+    {
+      "id": "c7c1ae34228d",
+      "source": "learnrepair",
+      "title": "LED Christmas Lights Repair : A Few Easy Techniques.",
+      "url": "https://www.youtube.com/watch?v=-92P7wvFpE0",
+      "date": "2026-12-11T12:55:47.000Z",
+      "excerpt": "Oh here we go again, Christmas is nearly upon us and like every year some of my LED Christmas lights no longer work. In fact this year is worse than usual... time to get fixing! Aliexpress coupons US ONLY 👉Click or enter the search code…"
+    },
+    {
+      "id": "b9134ac08570",
+      "source": "ifixit",
+      "title": "Philips Wants This Ultrasound Manual Off iFixit. We’re Keeping It Up.",
+      "url": "https://www.ifixit.com/News/121204/philips-wants-this-ultrasound-manual-off-ifixit-were-keeping-it-up",
+      "date": "2026-12-10T22:43:59.000Z",
+      "excerpt": "How do you move the cursor on a machine that lets a cardiologist see inside an artery? With a trackball. And if the one on the Philips Volcano s5i starts…"
+    },
+    {
+      "id": "a8709a89c1cb",
+      "source": "ifixit",
+      "title": "Pimax Dream Air vs. Bigscreen Beyond: Inside the Headsets",
+      "url": "https://www.youtube.com/watch?v=p6FGqIQe8BI",
+      "date": "2026-12-10T21:44:56.000Z",
+      "excerpt": ""
     },
     {
       "id": "5fa3a7139d03",
@@ -84,22 +124,6 @@
       "url": "https://www.ifixit.com/News/120899/introducing-workbench-take-better-care-of-your-stuff",
       "date": "2026-12-10T13:30:00.000Z",
       "excerpt": "My friend Don’s Starbucks Barista used to greet him every morning with a whistle and a shot of espresso. One morning it gave a sad little hiss. Then a click.…"
-    },
-    {
-      "id": "d554682ad885",
-      "source": "hackaday",
-      "title": "Faradaic Printer Extrudes, Electroplates",
-      "url": "https://hackaday.com/2026/12/10/faradaic-printer-extrudes-electroplates/",
-      "date": "2026-12-10T11:19:41.000Z",
-      "excerpt": "[Johnson Che] is working on one of the wildest 3D printers that we’ve seen. Faradaic is a custom tool-changing Voron build that runs a airbrush, an electrolyte dispenser, and an …read more"
-    },
-    {
-      "id": "f66eca39e2f0",
-      "source": "hackaday",
-      "title": "AstroNav Puts RP2350 in the Nose of a Rocket",
-      "url": "https://hackaday.com/2026/12/10/astronav-puts-rp2350-in-the-nose-of-a-rocket/",
-      "date": "2026-12-10T09:00:19.000Z",
-      "excerpt": "Back in the old days of model rocketry, the most advanced piece of tech you might cram into the nosecone of your build would be a camera — and if …read more"
     },
     {
       "id": "44f6b3de9fa6",
@@ -166,14 +190,6 @@
       "excerpt": "A have a whole box full of Alientek gear here today. Let's check it out! Chapters 00:00:00 Intro 00:02:02 C0 and C2 00:20:03 SW1 00:27:27 TB1 00:38:43 LT2 00:51:59 MT1 Preview Buy it here (Alientek Official Store) C0 : C2 : LT2 : TB1…"
     },
     {
-      "id": "e097c7a26b72",
-      "source": "learnrepair",
-      "title": "HK Audio F.A.S.T Active Speaker - Very Distorted Audio - Fixed!",
-      "url": "https://www.youtube.com/watch?v=WMs2FfaPMDg",
-      "date": "2026-12-01T13:55:26.000Z",
-      "excerpt": "This is the amplifier form a HK F.A.S.T Speaker - it sounds horrible. Let's fix it. Schematic is here (watch video on how to download it for free) US ONLY 👉Click or enter the search code [AY43BR] on AliExpress homepage or use the…"
-    },
-    {
       "id": "e5fb1f090988",
       "source": "ifixit",
       "title": "Nintendo Fixed the Switch 2’s Battery. But Not Everywhere",
@@ -214,28 +230,12 @@
       "excerpt": "Les samedi 28 et dimanche 29 novembre 2026, la Pévèle Carembault Arena d’Orchies (Nord) accueille la 8e édition du Salon ROBOTIK, rendez-vous incontournable des technologies et de l’industrie du futur en Hauts-de-France. Temps fort de la…"
     },
     {
-      "id": "046684f33b55",
-      "source": "ifixit",
-      "title": "It’s Time We Demand the Right to Repair our Cars",
-      "url": "https://www.ifixit.com/News/120368/its-time-we-demand-the-right-to-repair-our-cars",
-      "date": "2026-11-19T17:04:39.000Z",
-      "excerpt": "A few years ago, the check-engine light came on in my Toyota Highlander Hybrid. I plugged in a $30 code reader, looked up the fault (a misfire in cylinder two),…"
-    },
-    {
       "id": "e28682a4c4d5",
       "source": "framboise314",
       "title": "Test de la presse à chaud automatique HTVRONT A100",
       "url": "https://www.framboise314.fr/test-presse-automatique-htvront-a100-h1-mini/",
       "date": "2026-11-19T10:35:46.000Z",
       "excerpt": "Personnaliser T-shirts, casquettes et mugs demande souvent d’encombrer son établi avec plusieurs machines. Pour ce nouveau test, j’ai mis à l’épreuve la presse à chaud automatique multifonction HTVRONT A100. Sa promesse ? Regrouper ces…"
-    },
-    {
-      "id": "ffabbc21425d",
-      "source": "ifixit",
-      "title": "HomeView Teardown: A Surprising Step Backward",
-      "url": "https://www.ifixit.com/News/120317/homeview-teardown-a-surprising-step-backward",
-      "date": "2026-11-17T20:37:32.000Z",
-      "excerpt": "Apple’s first iPad-stuck-to-a-HomePod smarthome hub landed on our teardown table this week, and we figured we knew what we were getting into. We’ve taken apart plenty of iPads and HomePods.…"
     },
     {
       "id": "f6561605d177",
