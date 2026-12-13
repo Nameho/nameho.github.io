@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T20:40:57.775Z",
+  "updatedAt": "2026-12-13T19:52:45.734Z",
   "sources": [
     {
       "id": "ifixit",
@@ -46,52 +46,60 @@
   ],
   "items": [
     {
-      "id": "6c6ce57d157d",
-      "source": "hackaday",
-      "title": "Building an RC 1:12 Scale SR.N4 Hovercraft to Carry RC Cars",
-      "url": "https://hackaday.com/2026/12/12/building-an-rc-112-scale-sr-n4-hovercraft-to-carry-rc-cars/",
-      "date": "2026-12-12T18:00:32.000Z",
-      "excerpt": "The Saunders-Roe Nautical 4 (SR.N4) hovercraft was an absolute behemoth of a hovercraft, which regularly crossed the English Channel at a blistering pace of up to 130 km/h (81 mph) …read more"
+      "id": "2fd3438c3fe4",
+      "source": "learnrepair",
+      "title": "TEC 26-12-13",
+      "url": "https://www.youtube.com/watch?v=F3MzS-R6aiM",
+      "date": "2026-12-13T19:07:00.000Z",
+      "excerpt": "LER And Friends - 13th of December 2026. We'll stream on the first sunday every month, starting at 17:00 GMT."
     },
     {
-      "id": "f19f7c193a47",
+      "id": "c40bc727fca2",
       "source": "hackaday",
-      "title": "Raspberry Pi Zero W Now Speaks ESPNow",
-      "url": "https://hackaday.com/2026/12/12/raspberry-pi-zero-w-now-speaks-espnow/",
-      "date": "2026-12-12T15:00:13.000Z",
-      "excerpt": "While we have enjoyed using Espressif’s ESPNow protocol among and between their ESP32-based devices, that’s kind of limiting, isn’t it? What if we told you that it was just packets, …read more"
+      "title": "OpenSCAD Generates a Printable Pet Palace",
+      "url": "https://hackaday.com/2026/12/13/openscad-generates-a-printable-pet-palace/",
+      "date": "2026-12-13T18:00:37.000Z",
+      "excerpt": "We know OpenSCAD isn’t for everyone. Expressing complex 3D designs with code is an acquired taste, to say the least. But if it clicks for you, OpenSCAD is an incredibly …read more"
     },
     {
-      "id": "d02f6c3fdc2e",
+      "id": "2c069aa3721f",
       "source": "hackaday",
-      "title": "A Dreamy Underwater World, in a 97 kB HTML File",
-      "url": "https://hackaday.com/2026/12/12/a-dreamy-underwater-world-in-a-97-kb-html-file/",
-      "date": "2026-12-12T12:00:00.000Z",
-      "excerpt": "[Noniv]’s Abyssal Garden is a fascinating demonstration of what is possible to pull off in a single, relatively small HTML file that doesn’t need any sort of installation and runs …read more"
+      "title": "Radio Direction Finding with RTL-SDR and GPS Timing",
+      "url": "https://hackaday.com/2026/12/13/radio-direction-finding-with-rtl-sdr-and-gps-timing/",
+      "date": "2026-12-13T15:00:17.000Z",
+      "excerpt": "Time-delay-of-arrival direction finding is conceptually simple: determine the delay in a signal’s arrival between two or more antennas, use this with its speed of propagation to find the difference in …read more"
     },
     {
-      "id": "836db997bcbc",
+      "id": "36f4cb05d9fc",
       "source": "hackaday",
-      "title": "Scanning Film Negatives Starts With Tight Color Control",
-      "url": "https://hackaday.com/2026/12/12/scanning-film-negatives-starts-with-tight-color-control/",
-      "date": "2026-12-12T09:00:21.000Z",
-      "excerpt": "In theory, digitizing film negatives is simple: just snap a high-resolution digital picture. In practice it’s a lot more complex, as evidenced by the high cost of commercial film scanners. …read more"
+      "title": "Commodore 128 Ship Tracker Learns ADS-B",
+      "url": "https://hackaday.com/2026/12/13/commodore-128-ship-tracker-learns-ads-b/",
+      "date": "2026-12-13T12:00:28.000Z",
+      "excerpt": "A couple of months ago we first brought you word of AIS4CBM, a project to display real-time Automatic Identification System (AIS) data on the Commodore 128. But as impressive as …read more"
     },
     {
-      "id": "0a624fa23086",
+      "id": "227e7caadf31",
       "source": "hackaday",
-      "title": "Baofeng DM-32 Radio Hacked Over-the-Air",
-      "url": "https://hackaday.com/2026/12/11/baofeng-dm-32-radio-hacked-over-the-air/",
-      "date": "2026-12-12T06:00:08.000Z",
-      "excerpt": "Your Baofeng DM-32 radio is just sitting there listening, when all of a sudden its LEDs start blinking, the screen displays “PWND” and it keys up the transmitter and leaves …read more"
+      "title": "Reviving a Mini Laptop with a Custom SSD",
+      "url": "https://hackaday.com/2026/12/13/reviving-a-mini-laptop-with-a-custom-ssd/",
+      "date": "2026-12-13T09:00:18.000Z",
+      "excerpt": "The Sony Vaio P-series mini laptops were impressive computers for their time: lightweight, small enough to fit in a pocket, with a high-resolution display and a sturdier build than most …read more"
     },
     {
-      "id": "a1aa3ac8b812",
+      "id": "2627da650fc8",
       "source": "hackaday",
-      "title": "An App Store for a Phone that Doesn’t Exist",
-      "url": "https://hackaday.com/2026/12/11/an-app-store-for-a-phone-that-doesnt-exist/",
-      "date": "2026-12-12T03:00:38.000Z",
-      "excerpt": "For the past few weeks, it seems everyone has been talking about Grand Theft Auto 6, the latest installment of the long-running crime sim game. It’s set in a place …read more"
+      "title": "Solid State Pump can Pump Air and Some Iron",
+      "url": "https://hackaday.com/2026/12/12/solid-state-pump-can-pump-air-and-some-iron/",
+      "date": "2026-12-13T06:00:39.000Z",
+      "excerpt": "Compressors for workshops, aquariums, and everyday refrigeration are things we are very familiar with and use for a variety of tasks. However, they all share certain traits: loud, inefficient, but …read more"
+    },
+    {
+      "id": "e6b76b44b14f",
+      "source": "hackaday",
+      "title": "Flipper Zero as a GPU Status Display",
+      "url": "https://hackaday.com/2026/12/12/flipper-zero-as-a-gpu-status-display/",
+      "date": "2026-12-13T03:00:34.000Z",
+      "excerpt": "Thanks to the active community that’s developed around the handheld gadget, the Flipper Zero can be used for all sorts of tasks that are somewhat outside its original design. [Juan …read more"
     },
     {
       "id": "c7c1ae34228d",
@@ -180,14 +188,6 @@
       "url": "https://www.halteobsolescence.org/les-telephones-concernes-proces-apple/",
       "date": "2026-12-03T15:26:58.000Z",
       "excerpt": "Apple devra comparaître au tribunal de Paris en 2027 pour des faits de délits associés à de l'obsolescence programmée par entraves à la réparation sur des iPhones. Votre téléphone est-il concerné ? HOP vous répond. L’article Quels sont…"
-    },
-    {
-      "id": "acf46510a6ed",
-      "source": "learnrepair",
-      "title": "ALIENTEK Test & Review C0 USB, C2 USB, SW1 Welder, TB1 Soldering, LT2 Smart Tweezers, MT1 Tester",
-      "url": "https://www.youtube.com/watch?v=ipekfMcAJyg",
-      "date": "2026-12-03T10:33:25.000Z",
-      "excerpt": "A have a whole box full of Alientek gear here today. Let's check it out! Chapters 00:00:00 Intro 00:02:02 C0 and C2 00:20:03 SW1 00:27:27 TB1 00:38:43 LT2 00:51:59 MT1 Preview Buy it here (Alientek Official Store) C0 : C2 : LT2 : TB1…"
     },
     {
       "id": "e5fb1f090988",
