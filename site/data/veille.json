@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T19:52:45.734Z",
+  "updatedAt": "2026-12-14T22:26:33.774Z",
   "sources": [
     {
       "id": "ifixit",
@@ -46,60 +46,76 @@
   ],
   "items": [
     {
+      "id": "979dc7ec1cff",
+      "source": "hackaday",
+      "title": "Your Atari ST Can Now Speak MeshCore",
+      "url": "https://hackaday.com/2026/12/14/your-atari-st-can-now-speak-meshcore/",
+      "date": "2026-12-14T21:00:57.000Z",
+      "excerpt": "As far as LoRa mesh protocols go, MeshCore is quietly establishing itself as a solid competitor to its Meshtastic rival. All you need is a companion device, usually a small …read more"
+    },
+    {
+      "id": "ace8f0c5dd90",
+      "source": "hackaday",
+      "title": "An RCA DR2010 Numitron Clock",
+      "url": "https://hackaday.com/2026/12/14/an-rca-dr2010-numitron-clock/",
+      "date": "2026-12-14T18:15:43.000Z",
+      "excerpt": "While Nixie tubes get most of the attention, the seven-segment Numitron is in many ways a much more elegant design that uses incandescent filaments requiring a lower voltage and doesn’t …read more"
+    },
+    {
+      "id": "81ff635bd4b7",
+      "source": "hackaday",
+      "title": "You Can Now Play Grand Theft Auto III on the Nokia N-Gage",
+      "url": "https://hackaday.com/2026/12/14/you-can-now-play-grand-theft-auto-iii-on-the-nokia-n-gage/",
+      "date": "2026-12-14T15:00:52.000Z",
+      "excerpt": "It seems fair to call Nokia’s 2003-era N-Gage cellphone a bit of a flop, as this hybrid cellphone-gaming system didn’t make much of a splash. Over its two-year lifespan it …read more"
+    },
+    {
+      "id": "bf530c069cca",
+      "source": "hackaday",
+      "title": "Cheap Hotplate Gets Brain Transplant, New Enclosure",
+      "url": "https://hackaday.com/2026/12/14/cheap-hotplate-gets-brain-transplant-new-enclosure/",
+      "date": "2026-12-14T12:00:58.000Z",
+      "excerpt": "There’s no shortage of cheap hot plates on Amazon and AliExpress, and for the price, they’re handy enough tools to have around for basic reflowing tasks or to quickly strip …read more"
+    },
+    {
+      "id": "80cb463ee58b",
+      "source": "hop",
+      "title": "Vélos électriques : pourquoi jeter une batterie qui pourrait encore fonctionner ?",
+      "url": "https://www.halteobsolescence.org/velo-batterie-irreparable/",
+      "date": "2026-12-14T10:53:49.000Z",
+      "excerpt": "Et si votre vélo électrique devenait inutilisable à cause d'une simple carte électronique, alors même que les cellules de sa batterie sont encore en bon état ? L’article Vélos électriques : pourquoi jeter une batterie qui pourrait encore…"
+    },
+    {
+      "id": "3e18630ffd53",
+      "source": "hop",
+      "title": "Les freins à la réparation : état des lieux en 2026",
+      "url": "https://www.halteobsolescence.org/freins-reparabilite/",
+      "date": "2026-12-14T10:24:30.000Z",
+      "excerpt": "Alors que plus de 90 % des Français·es ont une bonne image de la réparation, seul un tiers déclare y avoir spontanément recours. Quels sont les freins à la réparation ? HOP décrypte. L’article Les freins à la réparation : état des lieux…"
+    },
+    {
+      "id": "d083807bd8fb",
+      "source": "hackaday",
+      "title": "RP2040 Fills in For Webcam",
+      "url": "https://hackaday.com/2026/12/14/rp2040-fills-in-for-webcam/",
+      "date": "2026-12-14T09:00:49.000Z",
+      "excerpt": "Video calls and meetings have become commonplace these days for many of us. But unless you’re the one leading the discussion or presenting something, your visual representation is usually limited …read more"
+    },
+    {
+      "id": "6b3bd8d283dd",
+      "source": "hackaday",
+      "title": "ESP32 Helps Keep IKEA Air Quality Monitor on Track",
+      "url": "https://hackaday.com/2026/12/13/esp32-helps-keep-ikea-air-quality-monitor-on-track/",
+      "date": "2026-12-14T06:00:11.000Z",
+      "excerpt": "The IKEA ALPSTUGA is an affordable environmental monitor that can detect the current temperature, humidity, and carbon dioxide levels in the room. It can even count particles in the air, …read more"
+    },
+    {
       "id": "2fd3438c3fe4",
       "source": "learnrepair",
       "title": "TEC 26-12-13",
       "url": "https://www.youtube.com/watch?v=F3MzS-R6aiM",
       "date": "2026-12-13T19:07:00.000Z",
       "excerpt": "LER And Friends - 13th of December 2026. We'll stream on the first sunday every month, starting at 17:00 GMT."
-    },
-    {
-      "id": "c40bc727fca2",
-      "source": "hackaday",
-      "title": "OpenSCAD Generates a Printable Pet Palace",
-      "url": "https://hackaday.com/2026/12/13/openscad-generates-a-printable-pet-palace/",
-      "date": "2026-12-13T18:00:37.000Z",
-      "excerpt": "We know OpenSCAD isn’t for everyone. Expressing complex 3D designs with code is an acquired taste, to say the least. But if it clicks for you, OpenSCAD is an incredibly …read more"
-    },
-    {
-      "id": "2c069aa3721f",
-      "source": "hackaday",
-      "title": "Radio Direction Finding with RTL-SDR and GPS Timing",
-      "url": "https://hackaday.com/2026/12/13/radio-direction-finding-with-rtl-sdr-and-gps-timing/",
-      "date": "2026-12-13T15:00:17.000Z",
-      "excerpt": "Time-delay-of-arrival direction finding is conceptually simple: determine the delay in a signal’s arrival between two or more antennas, use this with its speed of propagation to find the difference in …read more"
-    },
-    {
-      "id": "36f4cb05d9fc",
-      "source": "hackaday",
-      "title": "Commodore 128 Ship Tracker Learns ADS-B",
-      "url": "https://hackaday.com/2026/12/13/commodore-128-ship-tracker-learns-ads-b/",
-      "date": "2026-12-13T12:00:28.000Z",
-      "excerpt": "A couple of months ago we first brought you word of AIS4CBM, a project to display real-time Automatic Identification System (AIS) data on the Commodore 128. But as impressive as …read more"
-    },
-    {
-      "id": "227e7caadf31",
-      "source": "hackaday",
-      "title": "Reviving a Mini Laptop with a Custom SSD",
-      "url": "https://hackaday.com/2026/12/13/reviving-a-mini-laptop-with-a-custom-ssd/",
-      "date": "2026-12-13T09:00:18.000Z",
-      "excerpt": "The Sony Vaio P-series mini laptops were impressive computers for their time: lightweight, small enough to fit in a pocket, with a high-resolution display and a sturdier build than most …read more"
-    },
-    {
-      "id": "2627da650fc8",
-      "source": "hackaday",
-      "title": "Solid State Pump can Pump Air and Some Iron",
-      "url": "https://hackaday.com/2026/12/12/solid-state-pump-can-pump-air-and-some-iron/",
-      "date": "2026-12-13T06:00:39.000Z",
-      "excerpt": "Compressors for workshops, aquariums, and everyday refrigeration are things we are very familiar with and use for a variety of tasks. However, they all share certain traits: loud, inefficient, but …read more"
-    },
-    {
-      "id": "e6b76b44b14f",
-      "source": "hackaday",
-      "title": "Flipper Zero as a GPU Status Display",
-      "url": "https://hackaday.com/2026/12/12/flipper-zero-as-a-gpu-status-display/",
-      "date": "2026-12-13T03:00:34.000Z",
-      "excerpt": "Thanks to the active community that’s developed around the handheld gadget, the Flipper Zero can be used for all sorts of tasks that are somewhat outside its original design. [Juan …read more"
     },
     {
       "id": "c7c1ae34228d",
@@ -198,14 +214,6 @@
       "excerpt": ""
     },
     {
-      "id": "2cf63122648e",
-      "source": "hop",
-      "title": "Rendre la durabilité économiquement viable",
-      "url": "https://www.halteobsolescence.org/rendre-la-durabilite-economiquement-viable/",
-      "date": "2026-11-25T15:04:30.000Z",
-      "excerpt": "Le Club de la Durabilité, inspiré par HOP, sort son nouveau guide : Rendre la durabilité économiquement viable. L’article Rendre la durabilité économiquement viable est apparu en premier sur HOP ."
-    },
-    {
       "id": "ab1c35cd7bf2",
       "source": "ifixit",
       "title": "The iFixit Team’s Declassified Holiday Survival Guide",
@@ -236,14 +244,6 @@
       "url": "https://www.framboise314.fr/test-presse-automatique-htvront-a100-h1-mini/",
       "date": "2026-11-19T10:35:46.000Z",
       "excerpt": "Personnaliser T-shirts, casquettes et mugs demande souvent d’encombrer son établi avec plusieurs machines. Pour ce nouveau test, j’ai mis à l’épreuve la presse à chaud automatique multifonction HTVRONT A100. Sa promesse ? Regrouper ces…"
-    },
-    {
-      "id": "f6561605d177",
-      "source": "hop",
-      "title": "Le procès en obsolescence programmée contre Apple aura lieu en juin 2027",
-      "url": "https://www.halteobsolescence.org/annonce-proces-apple-2027/",
-      "date": "2026-11-16T23:29:00.000Z",
-      "excerpt": "Suite à une plainte déposée par l’association HOP – Halte à l’obsolescence programmée en décembre 2022, le procureur de la République de Paris a décidé de poursuivre l’entreprise californienne Apple en justice pour des faits de délits…"
     },
     {
       "id": "37af61191eda",
