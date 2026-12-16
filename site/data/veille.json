@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T01:05:45.597Z",
+  "updatedAt": "2026-12-16T15:56:11.350Z",
   "sources": [
     {
       "id": "ifixit",
@@ -46,6 +46,46 @@
   ],
   "items": [
     {
+      "id": "506da2ba0293",
+      "source": "hackaday",
+      "title": "USB-C Joins The Military",
+      "url": "https://hackaday.com/2026/12/16/usb-c-joins-the-military/",
+      "date": "2026-12-16T15:00:24.000Z",
+      "excerpt": "USB-C has won many fans since it arrived on the scene just over a decade ago. It’s sturdier and less failure-prone than micro-USB Type-B, can support high speed transfers, and …read more"
+    },
+    {
+      "id": "c0ba64707094",
+      "source": "hackaday",
+      "title": "A Modern Alternative to RTL-SDR",
+      "url": "https://hackaday.com/2026/12/16/a-modern-alternative-to-rtl-sdr/",
+      "date": "2026-12-16T12:00:27.000Z",
+      "excerpt": "Some time over a decade and a half ago it was discovered that a digital TV chipset using an RTL2832U demodulator could be persuaded to act as software-defined radio (SDR) …read more"
+    },
+    {
+      "id": "dff6189a9a41",
+      "source": "hackaday",
+      "title": "Pull The Chain, Stop the Train? Not So Fast",
+      "url": "https://hackaday.com/2026/12/16/pull-the-chain-stop-the-train-not-so-fast/",
+      "date": "2026-12-16T09:00:28.000Z",
+      "excerpt": "If you were on British Rail during the right era, you may remember the slogan “Pull the Chain, Stop the Train” as it pertained to the passenger alarm system. The …read more"
+    },
+    {
+      "id": "2fa5d9e2b21a",
+      "source": "hackaday",
+      "title": "Take a Sip Coaster Gently Reminds You to Hydrate",
+      "url": "https://hackaday.com/2026/12/15/take-a-sip-coaster-gently-reminds-you-to-hydrate/",
+      "date": "2026-12-16T06:00:42.000Z",
+      "excerpt": "One of the fun things about great hardware and components being available is the ability to solve specific problems for oneself, while building something enjoyable in the process. In that …read more"
+    },
+    {
+      "id": "869949e9f88d",
+      "source": "hackaday",
+      "title": "RNGesus Takes The Wheel In A Surprising Number of Papers",
+      "url": "https://hackaday.com/2026/12/15/rngesus-takes-the-wheel-in-a-surprising-number-of-papers/",
+      "date": "2026-12-16T03:00:59.000Z",
+      "excerpt": "The vast majority of random number generators, or RNGs, are not truly random– whatever version of rand() you’re calling, it’s guaranteed you’re going to get a pseudorandom output with a …read more"
+    },
+    {
       "id": "589a549e38d9",
       "source": "hackaday",
       "title": "Tiny BASIC For Arduino Goes To ‘Hello World’ in a Flash",
@@ -54,27 +94,11 @@
       "excerpt": "[Dilshan] had a vision of letting students and hobbyists have a taste of what it felt like to sit at a vintage personal computer by making it as simple as …read more"
     },
     {
-      "id": "6798f027e3aa",
-      "source": "hackaday",
-      "title": "Better Firmware For Your Chinese Scopemeter",
-      "url": "https://hackaday.com/2026/12/15/better-firmware-for-your-chinese-scopemeter/",
-      "date": "2026-12-15T21:00:45.000Z",
-      "excerpt": "The appeal of Chinese instruments generally lies in their price, but it’s fair to say that sometimes the experience can be a little compromised by a lack of refinement. The …read more"
-    },
-    {
-      "id": "1dad536766e4",
-      "source": "hackaday",
-      "title": "How TV Manufacturers are Detecting TV Reviewers",
-      "url": "https://hackaday.com/2026/12/15/how-tv-manufacturers-are-detecting-tv-reviewers/",
-      "date": "2026-12-15T18:00:00.000Z",
-      "excerpt": "It’s no surprise that manufacturers love to have their product shine in a review, but to go a step beyond merely sending so-called ‘golden samples’ and actively cheating on the …read more"
-    },
-    {
       "id": "ea3551b841c8",
       "source": "hop",
       "title": "Pour un autre Circular Economy Act : la réparation avant le recyclage",
       "url": "https://www.halteobsolescence.org/economie-circulaire-hop-euro/",
-      "date": "2026-12-15T17:38:20.000Z",
+      "date": "2026-12-15T17:40:20.000Z",
       "excerpt": "La Commission européenne a fait paraître aujourd'hui sa proposition de texte sur l’économie circulaire, le “Circular Economy Act”. L’association HOP – Halte à l'Obsolescence Programmée formule un avis mitigé, et alerte quant au risque de…"
     },
     {
@@ -84,30 +108,6 @@
       "url": "https://www.youtube.com/watch?v=ARyYSu4DDrM",
       "date": "2026-12-15T16:41:26.000Z",
       "excerpt": "I have two identical amplifiers, but both have different faults. Can I fix either of them? Schematic is here AliExpress coupons US ONLY 👉Click or enter the search code [AY43BR] on AliExpress homepage or use the exclusive discount codes…"
-    },
-    {
-      "id": "afec8c2e4887",
-      "source": "hackaday",
-      "title": "Engine Tuning and Digital Dash on the Game Boy",
-      "url": "https://hackaday.com/2026/12/15/engine-tuning-and-digital-dash-on-the-game-boy/",
-      "date": "2026-12-15T16:30:00.000Z",
-      "excerpt": "The original Game Boy didn’t offer much in the way of racing games. Super R.C. Pro-Am and Ferrari Grand Prix Challenge were pretty much the best the system had to …read more"
-    },
-    {
-      "id": "df49a2f59d3a",
-      "source": "hackaday",
-      "title": "Farewell Christopher Curry, Who Planted The Acorn",
-      "url": "https://hackaday.com/2026/12/15/farewell-christopher-curry-who-planted-the-acorn/",
-      "date": "2026-12-15T15:00:50.000Z",
-      "excerpt": "It’s with sadness we note the death of Christopher Curry on the 10th of December, at the age of 80. His may not be a name that many of you …read more"
-    },
-    {
-      "id": "d1fc53e5f82d",
-      "source": "hackaday",
-      "title": "Skip Waiting for Toasted Bread with a 12 kW Toaster",
-      "url": "https://hackaday.com/2026/12/15/skip-waiting-for-toasted-bread-with-a-12-kw-toaster/",
-      "date": "2026-12-15T12:00:42.000Z",
-      "excerpt": "As useful as toasters are to quickly thaw out frozen bread and to get nicely crispy brown warm toast at the breakfast table, they can take quite some time to …read more"
     },
     {
       "id": "b85b32de278f",
@@ -130,7 +130,7 @@
       "source": "hop",
       "title": "Vélos électriques : pourquoi jeter une batterie qui pourrait encore fonctionner ?",
       "url": "https://www.halteobsolescence.org/velo-batterie-irreparable/",
-      "date": "2026-12-14T10:53:49.000Z",
+      "date": "2026-12-14T10:58:49.000Z",
       "excerpt": "Et si votre vélo électrique devenait inutilisable à cause d'une simple carte électronique, alors même que les cellules de sa batterie sont encore en bon état ? L’article Vélos électriques : pourquoi jeter une batterie qui pourrait encore…"
     },
     {
@@ -138,7 +138,7 @@
       "source": "hop",
       "title": "Les freins à la réparation : état des lieux en 2026",
       "url": "https://www.halteobsolescence.org/freins-reparabilite/",
-      "date": "2026-12-14T10:24:30.000Z",
+      "date": "2026-12-14T10:30:30.000Z",
       "excerpt": "Alors que plus de 90 % des Français·es ont une bonne image de la réparation, seul un tiers déclare y avoir spontanément recours. Quels sont les freins à la réparation ? HOP décrypte. L’article Les freins à la réparation : état des lieux…"
     },
     {
