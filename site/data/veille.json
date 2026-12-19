@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T11:14:44.265Z",
+  "updatedAt": "2026-12-19T10:43:34.464Z",
   "sources": [
     {
       "id": "ifixit",
@@ -46,28 +46,60 @@
   ],
   "items": [
     {
-      "id": "cdc78bef3974",
+      "id": "c4296a05b8d7",
       "source": "hackaday",
-      "title": "Fresh Baked Apple Pi Brings Back Hackintosh",
-      "url": "https://hackaday.com/2026/12/18/fresh-baked-apple-pi-brings-back-hackintosh/",
-      "date": "2026-12-18T09:00:01.000Z",
-      "excerpt": "Not so long ago, back when Macs ran on Intel x86 CPUs, there was a thriving community of “Hackintosh” enthusiasts trying to run Curputino’s operating system on PC hardware. That’s …read more"
+      "title": "A Festive Ring Accelerator for the Holidays",
+      "url": "https://hackaday.com/2026/12/19/a-festive-ring-accelerator-for-the-holidays/",
+      "date": "2026-12-19T09:00:50.000Z",
+      "excerpt": "The holidays are nearly upon us, and you know what that means — spending time with family and friends, overindulging in your favorite foods, and firing up the yuletide electromagnetic …read more"
     },
     {
-      "id": "df16a9c171d0",
+      "id": "ab94c558102e",
       "source": "hackaday",
-      "title": "Tearing Down Defunct Mining Hardware",
-      "url": "https://hackaday.com/2026/12/17/tearing-down-defunct-mining-hardware/",
-      "date": "2026-12-18T06:00:14.000Z",
-      "excerpt": "Rowan Energy was a startup with an oddball pitch—it would measure the solar output of individual houses, and reward the owners with cryptocurrency in turn. The company is now defunct, …read more"
+      "title": "Trilithon Magi Cluster Is The Adoration of the Raspberry",
+      "url": "https://hackaday.com/2026/12/18/trilithon-magi-cluster-is-the-adoration-of-the-raspberry/",
+      "date": "2026-12-19T06:00:51.000Z",
+      "excerpt": "A trilithon is a megalithic structure of three stones– two posts and a lintel, like at Stonehenge. We’re not sure what, exactly that has to do with compute clusters, but …read more"
     },
     {
-      "id": "99fed6cf016c",
+      "id": "108b6dcb0dfd",
       "source": "hackaday",
-      "title": "An Automated Wildfire Defense System",
-      "url": "https://hackaday.com/2026/12/17/an-automated-wildfire-defense-system/",
-      "date": "2026-12-18T03:00:40.000Z",
-      "excerpt": "Wildfires are a difficult problem for homeowners in certain areas, particularly in the hotter, drier parts of Australia. Often, it’s desirable to try and defend a home to some degree, …read more"
+      "title": "Using Crystallography to See How Light-Sensitive Proteins Work",
+      "url": "https://hackaday.com/2026/12/18/using-crystallography-to-see-how-light-sensitive-proteins-work/",
+      "date": "2026-12-19T03:00:00.000Z",
+      "excerpt": "Light-sensitive proteins like cryptochromes are found throughout plants and animals where they play a role in such fundamental functions like determining when to start flowering and the circadian rhythm. When …read more"
+    },
+    {
+      "id": "2f5ad390e756",
+      "source": "hackaday",
+      "title": "Controlling a Toy Jeep With a Real Car Can Be Educational, If You Let It",
+      "url": "https://hackaday.com/2026/12/18/controlling-a-toy-jeep-with-a-real-car-can-be-educational-if-you-let-it/",
+      "date": "2026-12-19T00:00:54.000Z",
+      "excerpt": "[RickOOOOOO] dropped us a tip about a fantastic project that ended up being a huge learning experience: remote controlling a PowerWheels Jeep by using his Honda CRV as the controller. …read more"
+    },
+    {
+      "id": "ac52565dd353",
+      "source": "hackaday",
+      "title": "Which Is Faster, Z80 Or 6502? Answering The Ultimate 1980s Playground Question",
+      "url": "https://hackaday.com/2026/12/18/which-is-faster-z80-or-6502-answering-the-ultimate-1980s-playground-question/",
+      "date": "2026-12-18T21:00:43.000Z",
+      "excerpt": "In the height of the 1980s home computer revolution, probably 95% or so of schoolkids would spend their time playing Elite, or Jet Set Willy. The other 5% would take their computers …read more"
+    },
+    {
+      "id": "ebdebe1d5772",
+      "source": "hackaday",
+      "title": "Flippin’ Awesome 50×9 Display Only Needs 9 Solenoids and a Motor",
+      "url": "https://hackaday.com/2026/12/18/flippin-awesome-50x9-display-only-needs-9-solenoids-and-a-motor/",
+      "date": "2026-12-18T19:30:00.000Z",
+      "excerpt": "Flip dot displays are great, but wiring up all those flip dots is a major PITA. What if you didn’t have to? [griffotron] flips the whole idea of the electromechanical …read more"
+    },
+    {
+      "id": "356298235d90",
+      "source": "electrobidouilleur",
+      "title": "Électro-Bidouilleur \"Live des Fêtes\" - Dimanche 20 Décembre 2026 @ 18h UTC",
+      "url": "https://www.youtube.com/watch?v=MW3AwPTs7WM",
+      "date": "2026-12-18T13:47:43.000Z",
+      "excerpt": "Session \"En Direct\" de la chaîne Électro-Bidouilleur du Dimanche 20 Décembre 2026 à 18h00 UTC (19h00 en France, 13h00 au Québec). Pour l'occasion, mon fils Vincent et moi répondrons à vos questions! Les fichiers pertinents aux vidéos…"
     },
     {
       "id": "2f4849dce6a1",
@@ -76,30 +108,6 @@
       "url": "https://www.youtube.com/watch?v=MDp3X5CyMkM",
       "date": "2026-12-18T01:40:13.000Z",
       "excerpt": ""
-    },
-    {
-      "id": "8fe3e966ca23",
-      "source": "hackaday",
-      "title": "A Versatile Keyboard Firmware Written In Rust",
-      "url": "https://hackaday.com/2026/12/17/a-versatile-keyboard-firmware-written-in-rust/",
-      "date": "2026-12-18T00:00:32.000Z",
-      "excerpt": "A keyboard isn’t too hard to build from the ground up. With that said, there is a certain degree of reinventing the wheel when it comes to things like the firmware. …read more"
-    },
-    {
-      "id": "a5718eeee8ca",
-      "source": "hackaday",
-      "title": "ESP32 SDR Breaks Into LTE — Just Beware the FCC",
-      "url": "https://hackaday.com/2026/12/17/esp32-sdr-breaks-into-lte-just-beware-the-fcc/",
-      "date": "2026-12-17T21:00:32.000Z",
-      "excerpt": "Now that the ESP32 has given up its radio secrets and become a viable software defined radio (SDR) module, we’ve been watching with great interest the projects it enables. This …read more"
-    },
-    {
-      "id": "c2a3cbbdacca",
-      "source": "hackaday",
-      "title": "Useful USB Knob Built In Old Industrial Housing",
-      "url": "https://hackaday.com/2026/12/17/useful-usb-knob-built-in-old-industrial-housing/",
-      "date": "2026-12-17T18:00:53.000Z",
-      "excerpt": "These days, our computers have mice and keyboards as interface devices, but they seldom have any knobs. [Bas op ten Berg] decided to build just such a device for his computer, using …read more"
     },
     {
       "id": "959955b3c649",
@@ -284,14 +292,6 @@
       "url": "https://www.youtube.com/watch?v=FCglsffP8bc",
       "date": "2026-10-19T21:41:46.000Z",
       "excerpt": "J'ai décidé de remettre en marche ce gradateur de secteur des années 70, que mon père utilisait dans un labo de chimie au travail. Que les normes ont évolué! Je lui fais donc une bonne mise à niveau! Chapitres de la vidéo: 0:00 Début de…"
-    },
-    {
-      "id": "90bc4a89f7b6",
-      "source": "electrobidouilleur",
-      "title": "EB_#724 Électro-Bidouilleur \"En Direct\" - Dimanche 11 Octobre 2026 - Rediffusion",
-      "url": "https://www.youtube.com/watch?v=jnwDWUVpUYg",
-      "date": "2026-10-12T07:19:45.000Z",
-      "excerpt": "Rediffusion de la Session \"En Direct\" de la chaîne Électro-Bidouilleur du Dimanche 11 Octobre 2026. Merci à tous les participants! Les fichiers pertinents aux vidéos (code source, schémas, etc.) sont placés ici sous format .ZIP: La chaîne…"
     }
   ]
 }
