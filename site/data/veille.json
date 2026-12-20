@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T10:43:34.464Z",
+  "updatedAt": "2026-12-20T10:46:05.267Z",
   "sources": [
     {
       "id": "ifixit",
@@ -46,52 +46,60 @@
   ],
   "items": [
     {
-      "id": "c4296a05b8d7",
+      "id": "058b3c52ec24",
       "source": "hackaday",
-      "title": "A Festive Ring Accelerator for the Holidays",
-      "url": "https://hackaday.com/2026/12/19/a-festive-ring-accelerator-for-the-holidays/",
-      "date": "2026-12-19T09:00:50.000Z",
-      "excerpt": "The holidays are nearly upon us, and you know what that means — spending time with family and friends, overindulging in your favorite foods, and firing up the yuletide electromagnetic …read more"
+      "title": "Nothing Jingles Like Bells You Make Yourself",
+      "url": "https://hackaday.com/2026/12/20/nothing-jingles-like-bells-you-make-yourself/",
+      "date": "2026-12-20T09:00:26.000Z",
+      "excerpt": "Here’s a simple, totally analog holiday project to get your hands dirty with: making your own sleigh bells out of brass sheet, with hand tools. It’s easier than it looks …read more"
     },
     {
-      "id": "ab94c558102e",
+      "id": "dee40103dffa",
       "source": "hackaday",
-      "title": "Trilithon Magi Cluster Is The Adoration of the Raspberry",
-      "url": "https://hackaday.com/2026/12/18/trilithon-magi-cluster-is-the-adoration-of-the-raspberry/",
-      "date": "2026-12-19T06:00:51.000Z",
-      "excerpt": "A trilithon is a megalithic structure of three stones– two posts and a lintel, like at Stonehenge. We’re not sure what, exactly that has to do with compute clusters, but …read more"
+      "title": "Reviving the N-Gage Online Experience",
+      "url": "https://hackaday.com/2026/12/19/reviving-the-n-gage-online-experience/",
+      "date": "2026-12-20T06:00:33.000Z",
+      "excerpt": "For around two decades, Sega was a key competitor in the video game console wars. They competed by attempting to place technological capability at the forefront of their consoles, often …read more"
     },
     {
-      "id": "108b6dcb0dfd",
+      "id": "88727db0851a",
       "source": "hackaday",
-      "title": "Using Crystallography to See How Light-Sensitive Proteins Work",
-      "url": "https://hackaday.com/2026/12/18/using-crystallography-to-see-how-light-sensitive-proteins-work/",
-      "date": "2026-12-19T03:00:00.000Z",
-      "excerpt": "Light-sensitive proteins like cryptochromes are found throughout plants and animals where they play a role in such fundamental functions like determining when to start flowering and the circadian rhythm. When …read more"
+      "title": "Useless Box Finds Its Purpose as Xmas Decor",
+      "url": "https://hackaday.com/2026/12/19/useless-box-finds-its-purpose-as-xmas-decor/",
+      "date": "2026-12-20T03:00:33.000Z",
+      "excerpt": "The useless box is a fun little staple of the electronics hobby. In case you somehow missed decades of people building these things, there’s a box with a switch, which …read more"
     },
     {
-      "id": "2f5ad390e756",
+      "id": "cf18782be973",
       "source": "hackaday",
-      "title": "Controlling a Toy Jeep With a Real Car Can Be Educational, If You Let It",
-      "url": "https://hackaday.com/2026/12/18/controlling-a-toy-jeep-with-a-real-car-can-be-educational-if-you-let-it/",
-      "date": "2026-12-19T00:00:54.000Z",
-      "excerpt": "[RickOOOOOO] dropped us a tip about a fantastic project that ended up being a huge learning experience: remote controlling a PowerWheels Jeep by using his Honda CRV as the controller. …read more"
+      "title": "A Private, Self-Hosted 5G Network On Consumer Hardware",
+      "url": "https://hackaday.com/2026/12/19/a-private-self-hosted-5g-network-on-consumer-hardware/",
+      "date": "2026-12-20T00:00:30.000Z",
+      "excerpt": "Over the last few decades, cellular networks have allowed a large percentage of humanity to have always-on access to the world’s information. Generally, these networks are built and run by …read more"
     },
     {
-      "id": "ac52565dd353",
+      "id": "e6f08da67cbf",
       "source": "hackaday",
-      "title": "Which Is Faster, Z80 Or 6502? Answering The Ultimate 1980s Playground Question",
-      "url": "https://hackaday.com/2026/12/18/which-is-faster-z80-or-6502-answering-the-ultimate-1980s-playground-question/",
-      "date": "2026-12-18T21:00:43.000Z",
-      "excerpt": "In the height of the 1980s home computer revolution, probably 95% or so of schoolkids would spend their time playing Elite, or Jet Set Willy. The other 5% would take their computers …read more"
+      "title": "Neural Net Gives Plotter Personalized Penmanship",
+      "url": "https://hackaday.com/2026/12/19/neural-net-gives-plotter-personalized-penmanship/",
+      "date": "2026-12-19T21:00:09.000Z",
+      "excerpt": "Tired of having to move a pen with his hand like it’s still the 20th century, [Daniel Yordanov], decided to build a robot named Dactus to do it for him, …read more"
     },
     {
-      "id": "ebdebe1d5772",
+      "id": "acdf3e85f029",
+      "source": "learnrepair",
+      "title": "DAS Action 12A Active Speaker Clipping / Audio cuts off at high power",
+      "url": "https://www.youtube.com/watch?v=TFLCh-63oJY",
+      "date": "2026-12-19T19:22:25.000Z",
+      "excerpt": "This active speaker works well, until you turn it up loud AliExpress Discount coupons US ONLY 👉Click or enter the search code [AY43BR] on AliExpress homepage or use the exclusive discount codes below. ✨ Save extra with my exclusive code…"
+    },
+    {
+      "id": "f5d6d6ce17a8",
       "source": "hackaday",
-      "title": "Flippin’ Awesome 50×9 Display Only Needs 9 Solenoids and a Motor",
-      "url": "https://hackaday.com/2026/12/18/flippin-awesome-50x9-display-only-needs-9-solenoids-and-a-motor/",
-      "date": "2026-12-18T19:30:00.000Z",
-      "excerpt": "Flip dot displays are great, but wiring up all those flip dots is a major PITA. What if you didn’t have to? [griffotron] flips the whole idea of the electromechanical …read more"
+      "title": "Your First Animatronics",
+      "url": "https://hackaday.com/2026/12/19/your-first-animatronics/",
+      "date": "2026-12-19T18:00:05.000Z",
+      "excerpt": "People like to anthropomorphize, it’s hard-wired pretty deep down in our brains. There’s not much else to which we can ascribe the uncanny success of [Ben Eagan]’s JeffBot and further …read more"
     },
     {
       "id": "356298235d90",
@@ -204,14 +212,6 @@
       "url": "https://www.ifixit.com/News/120899/introducing-workbench-take-better-care-of-your-stuff",
       "date": "2026-12-10T13:30:00.000Z",
       "excerpt": "My friend Don’s Starbucks Barista used to greet him every morning with a whistle and a shot of espresso. One morning it gave a sad little hiss. Then a click.…"
-    },
-    {
-      "id": "44f6b3de9fa6",
-      "source": "learnrepair",
-      "title": "Learn Electronics Repair Alientek MT1 Review & Christmas Free Prize Draw Five Prizes Up For Grabs!",
-      "url": "https://www.youtube.com/watch?v=LD0yJ7P_Gps",
-      "date": "2026-12-09T13:09:13.000Z",
-      "excerpt": "Guys! Alientek have stepped up to the mark again this year and we have five prizes in the 2026 free Christmas and New Year Draw! Let's also check out the full review of the MT1 as promised, and here is all the news about how to enter this…"
     },
     {
       "id": "54567d9be72b",
