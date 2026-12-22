@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T12:54:52.326Z",
+  "updatedAt": "2026-12-22T12:38:34.307Z",
   "sources": [
     {
       "id": "ifixit",
@@ -46,20 +46,68 @@
   ],
   "items": [
     {
-      "id": "4c5eeeb82c9d",
+      "id": "f739a08a9486",
       "source": "hackaday",
-      "title": "Building the Smallest 3D-Printed Seven-Segment Display",
-      "url": "https://hackaday.com/2026/12/21/building-the-smallest-3d-printed-seven-segment-display/",
-      "date": "2026-12-21T12:00:24.000Z",
-      "excerpt": "A seven-segment LED display is one of the simplest ways to add a numerical display to a project. Still, it has a few disadvantages, a constant power draw and limited …read more"
+      "title": "Making a 100 year old Airplane with 21st Century Technology",
+      "url": "https://hackaday.com/2026/12/22/making-a-100-year-old-airplane-with-21st-century-technology/",
+      "date": "2026-12-22T12:00:13.000Z",
+      "excerpt": "The years between World War One and World War Two saw some of the greatest advances in aviation. This Golden Age of Aviation saw airships, the beginnings of commercial aviation, …read more"
     },
     {
-      "id": "b440224daeea",
+      "id": "7f23f916c9f2",
+      "source": "hop",
+      "title": "Nos appareils durent-ils plus longtemps ? 10 ans de combat, les premiers résultats",
+      "url": "https://www.halteobsolescence.org/durabilite-appareils-obsolescence/",
+      "date": "2026-12-22T10:01:24.000Z",
+      "excerpt": "10 ans après la création du délit d'obsolescence programmée, nos appareils vivent-ils enfin plus vieux ? C'est la question à laquelle répond notre toute première étude d'évaluation d'impact réalisée en 2026. Réalisée par le cabinet…"
+    },
+    {
+      "id": "e3405a01ee82",
       "source": "hackaday",
-      "title": "Sharing Your Music With the World Silently",
-      "url": "https://hackaday.com/2026/12/21/sharing-your-music-with-the-world-silently/",
-      "date": "2026-12-21T09:00:40.000Z",
-      "excerpt": "We get it. You like your music. You want everyone to hear how awesome it is. But walking around with your boombox blaring on a train or in an airport …read more"
+      "title": "Bicycle Provides Power for Thresher",
+      "url": "https://hackaday.com/2026/12/22/bicycle-provides-power-for-thresher/",
+      "date": "2026-12-22T09:00:32.000Z",
+      "excerpt": "For the bulk of human history, most people spent a large portion of their time finding and preparing food or producing textiles from plants. Even after the agricultural revolution, a …read more"
+    },
+    {
+      "id": "47bd1f375972",
+      "source": "hackaday",
+      "title": "Used Motor Oil Is not an Ideal Fuel, But It Works",
+      "url": "https://hackaday.com/2026/12/21/used-motor-oil-is-not-an-ideal-fuel-but-it-works/",
+      "date": "2026-12-22T06:00:01.000Z",
+      "excerpt": "Diesel fuel is made of oil. Motor oil is oil. Can you run a diesel car on motor oil? That seems like one of those silly questions you get from …read more"
+    },
+    {
+      "id": "9abb57d564ee",
+      "source": "hackaday",
+      "title": "Making a Sub-250 Gram Long-Range Flying Wing Drone",
+      "url": "https://hackaday.com/2026/12/21/making-a-sub-250-gram-long-range-flying-wing-drone/",
+      "date": "2026-12-22T03:00:33.000Z",
+      "excerpt": "There are many ways to build flying drones, each with its own advantages and limitations. For [Adam Hajek] the goal was to make a light-weight, long-range and ideally very cheap …read more"
+    },
+    {
+      "id": "89e4e47c442e",
+      "source": "hackaday",
+      "title": "Sony Camera’s Security Features Lacking",
+      "url": "https://hackaday.com/2026/12/21/sony-cameras-security-features-lacking/",
+      "date": "2026-12-22T00:00:47.000Z",
+      "excerpt": "The Coalition for Content Provenance and Authenticity (C2PA) is a recent industry initiative c. 2021 that has the aim of allowing the consumers of various types of media to verify …read more"
+    },
+    {
+      "id": "29adf8b5c085",
+      "source": "hackaday",
+      "title": "3D Printing the FDM Version of Wax Audio Cylinders",
+      "url": "https://hackaday.com/2026/12/21/3d-printing-the-fdm-version-of-wax-audio-cylinders/",
+      "date": "2026-12-21T21:00:20.000Z",
+      "excerpt": "Before the era of flat disc shellac and vinyl records, the go-to format for audio recording and playback involved phonograph cylinders, as invented by [Thomas Edison] in the late 19th …read more"
+    },
+    {
+      "id": "854db63cad47",
+      "source": "learnrepair",
+      "title": "My Friend Bought A Vintage 1980s Roland D70 Synthesizer For €10 : But Was This A Bargain?",
+      "url": "https://www.youtube.com/watch?v=tWuGbzigIf0",
+      "date": "2026-12-21T19:11:16.000Z",
+      "excerpt": "Detlef and myself were are the flea market and he found a Roland D70 keyboard for €10 and he didn't even have to haggle! But he did not expect what he found inside. Is this even repairable? AliExpress Coupons US ONLY 👉Click or enter the…"
     },
     {
       "id": "356298235d90",
@@ -68,38 +116,6 @@
       "url": "https://www.youtube.com/watch?v=MW3AwPTs7WM",
       "date": "2026-12-21T07:52:06.000Z",
       "excerpt": "Rediffusion de la Session \"En Direct\" de la chaîne Électro-Bidouilleur du Dimanche 20 Décembre 2026. Merci à tous les participants, et meilleurs voeux pour la période des Fêtes! Les fichiers pertinents aux vidéos (code source, schémas…"
-    },
-    {
-      "id": "a3c43b5b178f",
-      "source": "hackaday",
-      "title": "Teardown of a TDS Water Quality Meter",
-      "url": "https://hackaday.com/2026/12/20/teardown-of-a-tds-water-quality-meter/",
-      "date": "2026-12-21T06:00:30.000Z",
-      "excerpt": "Recently [electronupdate] came across a delightfully cheap water quality meter on a popular online retailer’s website and figured that it’d make for a nice teardown and analysis video. Total Dissolved …read more"
-    },
-    {
-      "id": "08db5f2adea7",
-      "source": "hackaday",
-      "title": "Mac Classic Spends Two Years on a Hot Canadian Roof",
-      "url": "https://hackaday.com/2026/12/20/mac-classic-spends-two-years-on-a-hot-canadian-roof/",
-      "date": "2026-12-21T03:00:17.000Z",
-      "excerpt": "[John] over at CelGenStudios wanted to test just how well a vintage Macintosh could withstand the elements. So he put one on his roof for two years. The early Compact …read more"
-    },
-    {
-      "id": "47b81cbf767c",
-      "source": "hackaday",
-      "title": "Hackaday Links: December 20, 2026",
-      "url": "https://hackaday.com/2026/12/20/hackaday-links-december-20-2026/",
-      "date": "2026-12-21T00:00:00.000Z",
-      "excerpt": "While not a fun way to start off this week’s roundup post, it does seem important enough to lead with the news that Black & Decker has announced a recall …read more"
-    },
-    {
-      "id": "af3f23f6394e",
-      "source": "hackaday",
-      "title": "Camera Lens Changes Shape to Adjust Focus",
-      "url": "https://hackaday.com/2026/12/20/camera-lens-changes-shape-to-adjust-focus/",
-      "date": "2026-12-20T21:00:56.000Z",
-      "excerpt": "The human eye is a remarkable piece of optical equipment, accomplishing with two organic lenses what generally takes a camera lens four or more precision-made elements to achieve. A healthy …read more"
     },
     {
       "id": "acdf3e85f029",
@@ -182,14 +198,6 @@
       "excerpt": "LER And Friends - 13th of December 2026. We'll stream on the first sunday every month, starting at 17:00 GMT."
     },
     {
-      "id": "c7c1ae34228d",
-      "source": "learnrepair",
-      "title": "LED Christmas Lights Repair : A Few Easy Techniques.",
-      "url": "https://www.youtube.com/watch?v=-92P7wvFpE0",
-      "date": "2026-12-11T12:55:47.000Z",
-      "excerpt": "Oh here we go again, Christmas is nearly upon us and like every year some of my LED Christmas lights no longer work. In fact this year is worse than usual... time to get fixing! Aliexpress coupons US ONLY 👉Click or enter the search code…"
-    },
-    {
       "id": "b9134ac08570",
       "source": "ifixit",
       "title": "Philips Wants This Ultrasound Manual Off iFixit. We’re Keeping It Up.",
@@ -212,14 +220,6 @@
       "url": "https://www.ifixit.com/News/120899/introducing-workbench-take-better-care-of-your-stuff",
       "date": "2026-12-10T13:30:00.000Z",
       "excerpt": "My friend Don’s Starbucks Barista used to greet him every morning with a whistle and a shot of espresso. One morning it gave a sad little hiss. Then a click.…"
-    },
-    {
-      "id": "54567d9be72b",
-      "source": "hop",
-      "title": "Comment favoriser le passage à l’échelle de la réparation ?",
-      "url": "https://www.halteobsolescence.org/table-ronde-colloque-jnr/",
-      "date": "2026-12-07T16:58:07.000Z",
-      "excerpt": "À l’occasion du colloque de lancement de l’édition 2026 des Journées nationales de la réparation le 15 octobre, HOP a réuni des expert·es autour d’une première table ronde sur le thème du passage à l’échelle de la réparation et de la…"
     },
     {
       "id": "3194ab93c1b9",
