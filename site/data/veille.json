@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T12:38:34.307Z",
+  "updatedAt": "2026-12-23T12:14:30.446Z",
   "sources": [
     {
       "id": "ifixit",
@@ -46,12 +46,52 @@
   ],
   "items": [
     {
-      "id": "f739a08a9486",
+      "id": "98ccdd7056c6",
       "source": "hackaday",
-      "title": "Making a 100 year old Airplane with 21st Century Technology",
-      "url": "https://hackaday.com/2026/12/22/making-a-100-year-old-airplane-with-21st-century-technology/",
-      "date": "2026-12-22T12:00:13.000Z",
-      "excerpt": "The years between World War One and World War Two saw some of the greatest advances in aviation. This Golden Age of Aviation saw airships, the beginnings of commercial aviation, …read more"
+      "title": "A Flying Whale, Some Strings Attached",
+      "url": "https://hackaday.com/2026/12/23/a-flying-whale-some-strings-attached/",
+      "date": "2026-12-23T12:00:20.000Z",
+      "excerpt": "We expect animatronics to be machines that normally fit on the workbench, or at least beside the bench, but [uzupan] created a slick, sinuous cetacean 3.5 meters long. It’s mostly …read more"
+    },
+    {
+      "id": "ac0291b8eabe",
+      "source": "hackaday",
+      "title": "Crashing the Bird Feeder Party",
+      "url": "https://hackaday.com/2026/12/23/crashing-the-bird-feeder-party/",
+      "date": "2026-12-23T09:00:31.000Z",
+      "excerpt": "In an effort to supply birds with the most palatable selection of bird seeds, [Georg] wants to know the bird visitors to his house (translated). He adapted a 3D printed …read more"
+    },
+    {
+      "id": "2c4a7af60833",
+      "source": "hackaday",
+      "title": "Writing to MiniDiscs From Your Browser in 2026",
+      "url": "https://hackaday.com/2026/12/22/writing-to-minidiscs-from-your-browser-in-2026/",
+      "date": "2026-12-23T06:00:29.000Z",
+      "excerpt": "The popularity of the MiniDisc recording format peaked between 1995 and 2005, although Sony actually didn’t stop producing new media until February of 2025. But the format still enjoys a …read more"
+    },
+    {
+      "id": "ff9922cb210e",
+      "source": "hackaday",
+      "title": "Chemical Identification by ATR-FTIR",
+      "url": "https://hackaday.com/2026/12/22/chemical-identification-by-atr-ftir/",
+      "date": "2026-12-23T03:00:47.000Z",
+      "excerpt": "[The Signal Path] showcases an unassuming device that provides both Raman spectroscopy and ATR-FTIR (attenuated total reflectance–Fourier transform infrared) spectroscopy. It isn’t inexpensive, but these devices may be as close …read more"
+    },
+    {
+      "id": "bfdb8d800240",
+      "source": "hackaday",
+      "title": "A Singing Fruit Fly",
+      "url": "https://hackaday.com/2026/12/22/a-singing-fruit-fly/",
+      "date": "2026-12-23T00:00:51.000Z",
+      "excerpt": "Ever wonder what the world would be like if pigs could actually fly, and fruit flies could really sing? We get to have a glimpse of the latter, thanks to …read more"
+    },
+    {
+      "id": "58398d8b3154",
+      "source": "hackaday",
+      "title": "Tomy Tutor Transfer: a Bitbanged Serial Port in TMS9995 Assembly",
+      "url": "https://hackaday.com/2026/12/22/tomy-tutor-transfer-a-bitbanged-serial-port-in-tms9995-assembly/",
+      "date": "2026-12-22T21:00:43.000Z",
+      "excerpt": "The Tomy Tutor was an interesting home computer from the early 1980s, being one of the few to feature a Texas Instruments MPU. Similar to the TMS9900-based TI-99/4A it features …read more"
     },
     {
       "id": "7f23f916c9f2",
@@ -60,46 +100,6 @@
       "url": "https://www.halteobsolescence.org/durabilite-appareils-obsolescence/",
       "date": "2026-12-22T10:01:24.000Z",
       "excerpt": "10 ans après la création du délit d'obsolescence programmée, nos appareils vivent-ils enfin plus vieux ? C'est la question à laquelle répond notre toute première étude d'évaluation d'impact réalisée en 2026. Réalisée par le cabinet…"
-    },
-    {
-      "id": "e3405a01ee82",
-      "source": "hackaday",
-      "title": "Bicycle Provides Power for Thresher",
-      "url": "https://hackaday.com/2026/12/22/bicycle-provides-power-for-thresher/",
-      "date": "2026-12-22T09:00:32.000Z",
-      "excerpt": "For the bulk of human history, most people spent a large portion of their time finding and preparing food or producing textiles from plants. Even after the agricultural revolution, a …read more"
-    },
-    {
-      "id": "47bd1f375972",
-      "source": "hackaday",
-      "title": "Used Motor Oil Is not an Ideal Fuel, But It Works",
-      "url": "https://hackaday.com/2026/12/21/used-motor-oil-is-not-an-ideal-fuel-but-it-works/",
-      "date": "2026-12-22T06:00:01.000Z",
-      "excerpt": "Diesel fuel is made of oil. Motor oil is oil. Can you run a diesel car on motor oil? That seems like one of those silly questions you get from …read more"
-    },
-    {
-      "id": "9abb57d564ee",
-      "source": "hackaday",
-      "title": "Making a Sub-250 Gram Long-Range Flying Wing Drone",
-      "url": "https://hackaday.com/2026/12/21/making-a-sub-250-gram-long-range-flying-wing-drone/",
-      "date": "2026-12-22T03:00:33.000Z",
-      "excerpt": "There are many ways to build flying drones, each with its own advantages and limitations. For [Adam Hajek] the goal was to make a light-weight, long-range and ideally very cheap …read more"
-    },
-    {
-      "id": "89e4e47c442e",
-      "source": "hackaday",
-      "title": "Sony Camera’s Security Features Lacking",
-      "url": "https://hackaday.com/2026/12/21/sony-cameras-security-features-lacking/",
-      "date": "2026-12-22T00:00:47.000Z",
-      "excerpt": "The Coalition for Content Provenance and Authenticity (C2PA) is a recent industry initiative c. 2021 that has the aim of allowing the consumers of various types of media to verify …read more"
-    },
-    {
-      "id": "29adf8b5c085",
-      "source": "hackaday",
-      "title": "3D Printing the FDM Version of Wax Audio Cylinders",
-      "url": "https://hackaday.com/2026/12/21/3d-printing-the-fdm-version-of-wax-audio-cylinders/",
-      "date": "2026-12-21T21:00:20.000Z",
-      "excerpt": "Before the era of flat disc shellac and vinyl records, the go-to format for audio recording and playback involved phonograph cylinders, as invented by [Thomas Edison] in the late 19th …read more"
     },
     {
       "id": "854db63cad47",
@@ -116,6 +116,14 @@
       "url": "https://www.youtube.com/watch?v=MW3AwPTs7WM",
       "date": "2026-12-21T07:52:06.000Z",
       "excerpt": "Rediffusion de la Session \"En Direct\" de la chaîne Électro-Bidouilleur du Dimanche 20 Décembre 2026. Merci à tous les participants, et meilleurs voeux pour la période des Fêtes! Les fichiers pertinents aux vidéos (code source, schémas…"
+    },
+    {
+      "id": "42e48d53913e",
+      "source": "framboise314",
+      "title": "Imprimer de l’ASA sans warping sur Prusa CORE One : préparation, réglages et astuces PrusaSlicer",
+      "url": "https://www.framboise314.fr/imprimer-asa/",
+      "date": "2026-12-20T15:02:53.000Z",
+      "excerpt": "Dans le cadre de la fabrication des pièces mécaniques de mon numériseur de films 9,5 mm, j’ai choisi de passer à l’ASA (Winkle ASA Noir Jet sur Prusa CORE One avec buse ObXidian 0,6 mm) pour sa rigidité, sa tenue thermique et son rendu…"
     },
     {
       "id": "acdf3e85f029",
@@ -276,14 +284,6 @@
       "url": "https://www.framboise314.fr/raspberry-pi-edf-tempo-api-delestage/",
       "date": "2026-11-11T14:57:37.000Z",
       "excerpt": "Avec l’option Tempo, l’année se découpe en jours bleus, blancs et rouges. Un jour rouge, le kilowattheure en heures pleines coûte plus de quatre fois le prix d’un jour bleu (0,7295 € contre 0,1654 € TTC, grille en vigueur depuis le 1er…"
-    },
-    {
-      "id": "6d447a26414b",
-      "source": "framboise314",
-      "title": "Une carte Tesla P40 de 2016 pour faire tourner un modèle de vision à la maison",
-      "url": "https://www.framboise314.fr/tesla-p40-ia-vision-maison/",
-      "date": "2026-11-03T13:50:25.000Z",
-      "excerpt": "S’offrir 24 Go de mémoire vidéo à bas prix pour faire tourner de l’IA locale, c’est la promesse alléchante des Tesla P40 d’occasion. Seulement, face à cette architecture de 2016, la grande majorité des outils modernes jettent l’éponge…"
     },
     {
       "id": "fd76caff910b",
