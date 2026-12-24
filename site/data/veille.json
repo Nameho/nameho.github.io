@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T12:14:30.446Z",
+  "updatedAt": "2026-12-24T12:22:33.461Z",
   "sources": [
     {
       "id": "ifixit",
@@ -46,52 +46,68 @@
   ],
   "items": [
     {
-      "id": "98ccdd7056c6",
+      "id": "19ba2b518887",
       "source": "hackaday",
-      "title": "A Flying Whale, Some Strings Attached",
-      "url": "https://hackaday.com/2026/12/23/a-flying-whale-some-strings-attached/",
-      "date": "2026-12-23T12:00:20.000Z",
-      "excerpt": "We expect animatronics to be machines that normally fit on the workbench, or at least beside the bench, but [uzupan] created a slick, sinuous cetacean 3.5 meters long. It’s mostly …read more"
+      "title": "The Voyager 1 Spacecraft Returns Science Data Again",
+      "url": "https://hackaday.com/2026/12/24/the-voyager-1-spacecraft-returns-science-data-again/",
+      "date": "2026-12-24T12:00:43.000Z",
+      "excerpt": "On November 14 of this year the Voyager 1 spacecraft abruptly ceased sending science and engineering data, leaving only the carrier signal as the sole sign that the spacecraft was still …read more"
     },
     {
-      "id": "ac0291b8eabe",
+      "id": "6cfd9fd0a310",
       "source": "hackaday",
-      "title": "Crashing the Bird Feeder Party",
-      "url": "https://hackaday.com/2026/12/23/crashing-the-bird-feeder-party/",
-      "date": "2026-12-23T09:00:31.000Z",
-      "excerpt": "In an effort to supply birds with the most palatable selection of bird seeds, [Georg] wants to know the bird visitors to his house (translated). He adapted a 3D printed …read more"
+      "title": "Fixture Based 3D Printing for No Supports",
+      "url": "https://hackaday.com/2026/12/24/fixture-based-3d-printing-for-no-supports/",
+      "date": "2026-12-24T09:00:07.000Z",
+      "excerpt": "One of the worst elements of traditional FDM 3D printing are the supports. Of course, the best way to get rid of this issue is to design around it and …read more"
     },
     {
-      "id": "2c4a7af60833",
+      "id": "2b57a1507007",
       "source": "hackaday",
-      "title": "Writing to MiniDiscs From Your Browser in 2026",
-      "url": "https://hackaday.com/2026/12/22/writing-to-minidiscs-from-your-browser-in-2026/",
-      "date": "2026-12-23T06:00:29.000Z",
-      "excerpt": "The popularity of the MiniDisc recording format peaked between 1995 and 2005, although Sony actually didn’t stop producing new media until February of 2025. But the format still enjoys a …read more"
+      "title": "Merry Christmascene!",
+      "url": "https://hackaday.com/2026/12/23/merry-christmascene/",
+      "date": "2026-12-24T06:00:38.000Z",
+      "excerpt": "Christmascene is what you get when chemists from the International Iberian Nanotechnology Laboratory (INL), in Portugal, Empa in Switzerland, TU Dresden, and the Max Planck Institute of Microstructure Physics in …read more"
     },
     {
-      "id": "ff9922cb210e",
+      "id": "de753aa91052",
       "source": "hackaday",
-      "title": "Chemical Identification by ATR-FTIR",
-      "url": "https://hackaday.com/2026/12/22/chemical-identification-by-atr-ftir/",
-      "date": "2026-12-23T03:00:47.000Z",
-      "excerpt": "[The Signal Path] showcases an unassuming device that provides both Raman spectroscopy and ATR-FTIR (attenuated total reflectance–Fourier transform infrared) spectroscopy. It isn’t inexpensive, but these devices may be as close …read more"
+      "title": "How Animal Cells Encode Their Position in the Body",
+      "url": "https://hackaday.com/2026/12/23/how-animal-cells-encode-their-position-in-the-body/",
+      "date": "2026-12-24T03:00:48.000Z",
+      "excerpt": "During the development of an animal from a single cell into a conglomeration of many cell and tissue types, there are a number of mechanisms in play that orchestrate the …read more"
     },
     {
-      "id": "bfdb8d800240",
+      "id": "d9db997a450f",
       "source": "hackaday",
-      "title": "A Singing Fruit Fly",
-      "url": "https://hackaday.com/2026/12/22/a-singing-fruit-fly/",
-      "date": "2026-12-23T00:00:51.000Z",
-      "excerpt": "Ever wonder what the world would be like if pigs could actually fly, and fruit flies could really sing? We get to have a glimpse of the latter, thanks to …read more"
+      "title": "Overengineering a Router to Show off to Friends",
+      "url": "https://hackaday.com/2026/12/23/overengineering-a-router-to-show-off-to-friends/",
+      "date": "2026-12-24T00:00:07.000Z",
+      "excerpt": "Routers are one of the most important aspects of home networking. Concerned by that the aging Google WiFi router would become unsupported [Made By Dennis] decided to get a new …read more"
     },
     {
-      "id": "58398d8b3154",
+      "id": "f5f2f43e6fb2",
       "source": "hackaday",
-      "title": "Tomy Tutor Transfer: a Bitbanged Serial Port in TMS9995 Assembly",
-      "url": "https://hackaday.com/2026/12/22/tomy-tutor-transfer-a-bitbanged-serial-port-in-tms9995-assembly/",
-      "date": "2026-12-22T21:00:43.000Z",
-      "excerpt": "The Tomy Tutor was an interesting home computer from the early 1980s, being one of the few to feature a Texas Instruments MPU. Similar to the TMS9900-based TI-99/4A it features …read more"
+      "title": "The Pregnancy Test Actually IS Positive for DOOM This Time",
+      "url": "https://hackaday.com/2026/12/23/the-pregnancy-test-actually-is-positive-for-doom-this-time/",
+      "date": "2026-12-23T21:00:20.000Z",
+      "excerpt": "Some time ago there was an (in)famous hack where DOOM was supposedly running on a pregnancy test– but relied on a bit of a brain transplant, which led to [atc1441] …read more"
+    },
+    {
+      "id": "02756fc41149",
+      "source": "ifixit",
+      "title": "Bipartisan Freedom to Fix Act Introduced in the US House of Representatives",
+      "url": "https://www.ifixit.com/News/121504/bipartisan-freedom-to-fix-act-introduced-in-the-us-house-of-representatives",
+      "date": "2026-12-23T20:10:04.000Z",
+      "excerpt": "Yesterday, Reps. Marie Gluesenkamp Perez (D-WA) and Thomas Massie (R-KY) introduced the Freedom to Fix Act. The bipartisan bill would let you bypass digital locks to fix your stuff. It…"
+    },
+    {
+      "id": "94ef2726d841",
+      "source": "ifixit",
+      "title": "You Can Now Ask iFixit for Repair Help in ChatGPT",
+      "url": "https://www.ifixit.com/News/121458/you-can-now-ask-ifixit-for-repair-help-in-chatgpt",
+      "date": "2026-12-23T17:35:56.000Z",
+      "excerpt": "When you open your new gadget on Christmas, you’ll have a new resource to help you figure out how to install the batteries. We’ve natively integrated iFixit into ChatGPT, so…"
     },
     {
       "id": "7f23f916c9f2",
@@ -212,22 +228,6 @@
       "url": "https://www.ifixit.com/News/121204/philips-wants-this-ultrasound-manual-off-ifixit-were-keeping-it-up",
       "date": "2026-12-10T22:43:59.000Z",
       "excerpt": "How do you move the cursor on a machine that lets a cardiologist see inside an artery? With a trackball. And if the one on the Philips Volcano s5i starts…"
-    },
-    {
-      "id": "a8709a89c1cb",
-      "source": "ifixit",
-      "title": "Pimax Dream Air vs. Bigscreen Beyond: Inside the Headsets",
-      "url": "https://www.youtube.com/watch?v=p6FGqIQe8BI",
-      "date": "2026-12-10T21:44:56.000Z",
-      "excerpt": ""
-    },
-    {
-      "id": "5fa3a7139d03",
-      "source": "ifixit",
-      "title": "Introducing Workbench: Take Better Care of Your Stuff",
-      "url": "https://www.ifixit.com/News/120899/introducing-workbench-take-better-care-of-your-stuff",
-      "date": "2026-12-10T13:30:00.000Z",
-      "excerpt": "My friend Don’s Starbucks Barista used to greet him every morning with a whistle and a shot of espresso. One morning it gave a sad little hiss. Then a click.…"
     },
     {
       "id": "3194ab93c1b9",
