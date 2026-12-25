@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T12:22:33.461Z",
+  "updatedAt": "2026-12-25T12:08:31.286Z",
   "sources": [
     {
       "id": "ifixit",
@@ -46,52 +46,68 @@
   ],
   "items": [
     {
-      "id": "19ba2b518887",
+      "id": "ea16a10526c1",
       "source": "hackaday",
-      "title": "The Voyager 1 Spacecraft Returns Science Data Again",
-      "url": "https://hackaday.com/2026/12/24/the-voyager-1-spacecraft-returns-science-data-again/",
-      "date": "2026-12-24T12:00:43.000Z",
-      "excerpt": "On November 14 of this year the Voyager 1 spacecraft abruptly ceased sending science and engineering data, leaving only the carrier signal as the sole sign that the spacecraft was still …read more"
+      "title": "MASS-ively Skeumorphic Interface Makes Digital Music Fun Again",
+      "url": "https://hackaday.com/2026/12/25/mass-ively-skeumorphic-interface-makes-digital-music-fun-again/",
+      "date": "2026-12-25T12:00:48.000Z",
+      "excerpt": "There’s been an uptick in nostalgia for physical media lately, but what do you do if you already digitized and dumped all your old CDs years ago? If you miss …read more"
     },
     {
-      "id": "6cfd9fd0a310",
+      "id": "90c329994b10",
       "source": "hackaday",
-      "title": "Fixture Based 3D Printing for No Supports",
-      "url": "https://hackaday.com/2026/12/24/fixture-based-3d-printing-for-no-supports/",
-      "date": "2026-12-24T09:00:07.000Z",
-      "excerpt": "One of the worst elements of traditional FDM 3D printing are the supports. Of course, the best way to get rid of this issue is to design around it and …read more"
+      "title": "Experimental Demonstration of Electron–Photon Entanglement",
+      "url": "https://hackaday.com/2026/12/25/experimental-demonstration-of-electron-photon-entanglement/",
+      "date": "2026-12-25T09:00:01.000Z",
+      "excerpt": "In the world of transmission electron microscopy (TEM) beams of electrons are used to image an ultra-thin sample, which allows said sample’s structures to be captured in incredible levels of …read more"
     },
     {
-      "id": "2b57a1507007",
-      "source": "hackaday",
-      "title": "Merry Christmascene!",
-      "url": "https://hackaday.com/2026/12/23/merry-christmascene/",
-      "date": "2026-12-24T06:00:38.000Z",
-      "excerpt": "Christmascene is what you get when chemists from the International Iberian Nanotechnology Laboratory (INL), in Portugal, Empa in Switzerland, TU Dresden, and the Max Planck Institute of Microstructure Physics in …read more"
+      "id": "8b7a3a8a5ba3",
+      "source": "learnrepair",
+      "title": "Learn Electronics Christmas Bloopers Outtakes Special 2026 Funny Out Takes",
+      "url": "https://www.youtube.com/watch?v=M9844PRRahg",
+      "date": "2026-12-25T07:30:11.000Z",
+      "excerpt": "This is becoming something of a tradition now - The Christmas outtakes video! Have a laugh and some Christmas cheer from me. Merry Christmas Everyone AliExpress homepage or use the exclusive discount codes below. ✨ Save extra with my…"
     },
     {
-      "id": "de753aa91052",
+      "id": "b932e29e6c5f",
       "source": "hackaday",
-      "title": "How Animal Cells Encode Their Position in the Body",
-      "url": "https://hackaday.com/2026/12/23/how-animal-cells-encode-their-position-in-the-body/",
-      "date": "2026-12-24T03:00:48.000Z",
-      "excerpt": "During the development of an animal from a single cell into a conglomeration of many cell and tissue types, there are a number of mechanisms in play that orchestrate the …read more"
+      "title": "Clamshell iBook G3 Gets Display Upgrade",
+      "url": "https://hackaday.com/2026/12/24/clamshell-ibook-g3-gets-display-upgrade/",
+      "date": "2026-12-25T06:00:03.000Z",
+      "excerpt": "Believe it or not, there was a time when consumer electronics from different brands were distinct in design and capability. Unlike the “black rectangle” era we’re currently in, the 90s …read more"
     },
     {
-      "id": "d9db997a450f",
+      "id": "564c25badd8d",
       "source": "hackaday",
-      "title": "Overengineering a Router to Show off to Friends",
-      "url": "https://hackaday.com/2026/12/23/overengineering-a-router-to-show-off-to-friends/",
-      "date": "2026-12-24T00:00:07.000Z",
-      "excerpt": "Routers are one of the most important aspects of home networking. Concerned by that the aging Google WiFi router would become unsupported [Made By Dennis] decided to get a new …read more"
+      "title": "Extracting Time From Broadcast TV",
+      "url": "https://hackaday.com/2026/12/24/extracting-time-from-broadcast-tv/",
+      "date": "2026-12-25T03:00:25.000Z",
+      "excerpt": "Clocks and time are so ubiquitous in society and human existence that we often take for granted the amount of effort that goes into coordinating a worldwide time standard. From …read more"
     },
     {
-      "id": "f5f2f43e6fb2",
+      "id": "60aecf074655",
       "source": "hackaday",
-      "title": "The Pregnancy Test Actually IS Positive for DOOM This Time",
-      "url": "https://hackaday.com/2026/12/23/the-pregnancy-test-actually-is-positive-for-doom-this-time/",
-      "date": "2026-12-23T21:00:20.000Z",
-      "excerpt": "Some time ago there was an (in)famous hack where DOOM was supposedly running on a pregnancy test– but relied on a bit of a brain transplant, which led to [atc1441] …read more"
+      "title": "C-Portify: USB-B Replacement That Fits",
+      "url": "https://hackaday.com/2026/12/24/c-portify-usb-b-replacement-that-fits/",
+      "date": "2026-12-25T00:00:03.000Z",
+      "excerpt": "We probably all have a handful of devices sitting around with that old USB-B port on them. For a good while it was the de facto way to connect to …read more"
+    },
+    {
+      "id": "fa3bb2c6a22c",
+      "source": "hackaday",
+      "title": "One of the Last CRT Televisions, Modded with European SCART Flair",
+      "url": "https://hackaday.com/2026/12/24/one-of-the-last-crt-televisions-modded-with-european-scart-flair/",
+      "date": "2026-12-24T21:00:10.000Z",
+      "excerpt": "Man pointing to CRT TV that has been modified for RGB video signals. \" data-image-caption=\"\" data-large-file=\" /> There were a few years there in the mid-2000’s where display technology straddled a line. Rudimentary LCD televisions were…"
+    },
+    {
+      "id": "0488aa946841",
+      "source": "learnrepair",
+      "title": "Best DIY Electronics Test Gear Projects : Which Ones I Built Do I Use The Most?",
+      "url": "https://www.youtube.com/watch?v=60arL7c2PxE",
+      "date": "2026-12-24T16:54:26.000Z",
+      "excerpt": "i recently remade and updated some five year old videos looking at what test and soldering equipment I use now compared to way back then. Over the years I have built a variety of DIY test gear projects. Let's look at the ones I use most…"
     },
     {
       "id": "02756fc41149",
@@ -174,14 +190,6 @@
       "excerpt": "La Commission européenne a fait paraître aujourd'hui sa proposition de texte sur l’économie circulaire, le “Circular Economy Act”. L’association HOP – Halte à l'Obsolescence Programmée formule un avis mitigé, et alerte quant au risque de…"
     },
     {
-      "id": "a58a5aa868b2",
-      "source": "learnrepair",
-      "title": "I have two JBL MPX1200 Amplifiers To Repair",
-      "url": "https://www.youtube.com/watch?v=ARyYSu4DDrM",
-      "date": "2026-12-15T16:41:26.000Z",
-      "excerpt": "I have two identical amplifiers, but both have different faults. Can I fix either of them? Schematic is here AliExpress coupons US ONLY 👉Click or enter the search code [AY43BR] on AliExpress homepage or use the exclusive discount codes…"
-    },
-    {
       "id": "b85b32de278f",
       "source": "ifixit",
       "title": "We Took Apart Snap’s AR Glasses. Here’s What Broke.",
@@ -212,14 +220,6 @@
       "url": "https://www.halteobsolescence.org/freins-reparabilite/",
       "date": "2026-12-14T10:30:30.000Z",
       "excerpt": "Alors que plus de 90 % des Français·es ont une bonne image de la réparation, seul un tiers déclare y avoir spontanément recours. Quels sont les freins à la réparation ? HOP décrypte. L’article Les freins à la réparation : état des lieux…"
-    },
-    {
-      "id": "2fd3438c3fe4",
-      "source": "learnrepair",
-      "title": "TEC 26-12-13",
-      "url": "https://www.youtube.com/watch?v=F3MzS-R6aiM",
-      "date": "2026-12-13T19:07:00.000Z",
-      "excerpt": "LER And Friends - 13th of December 2026. We'll stream on the first sunday every month, starting at 17:00 GMT."
     },
     {
       "id": "b9134ac08570",
