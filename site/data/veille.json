@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T12:08:31.286Z",
+  "updatedAt": "2026-12-26T11:38:13.867Z",
   "sources": [
     {
       "id": "ifixit",
@@ -46,20 +46,52 @@
   ],
   "items": [
     {
-      "id": "ea16a10526c1",
+      "id": "1c1a09573e12",
       "source": "hackaday",
-      "title": "MASS-ively Skeumorphic Interface Makes Digital Music Fun Again",
-      "url": "https://hackaday.com/2026/12/25/mass-ively-skeumorphic-interface-makes-digital-music-fun-again/",
-      "date": "2026-12-25T12:00:48.000Z",
-      "excerpt": "There’s been an uptick in nostalgia for physical media lately, but what do you do if you already digitized and dumped all your old CDs years ago? If you miss …read more"
+      "title": "Investigating the Purpose of Vertical Pupils in Nocturnal Mammals",
+      "url": "https://hackaday.com/2026/12/26/investigating-the-purpose-of-vertical-pupils-in-nocturnal-mammals/",
+      "date": "2026-12-26T09:00:32.000Z",
+      "excerpt": "Although the pupil is often glossed over when considering eyes in animal species, it forms a crucial aspect of its functioning. In particular its shape would seem to be an …read more"
     },
     {
-      "id": "90c329994b10",
+      "id": "687bdc186a5f",
       "source": "hackaday",
-      "title": "Experimental Demonstration of Electron–Photon Entanglement",
-      "url": "https://hackaday.com/2026/12/25/experimental-demonstration-of-electron-photon-entanglement/",
-      "date": "2026-12-25T09:00:01.000Z",
-      "excerpt": "In the world of transmission electron microscopy (TEM) beams of electrons are used to image an ultra-thin sample, which allows said sample’s structures to be captured in incredible levels of …read more"
+      "title": "Sunset Vibes with a Camper Van Night Light",
+      "url": "https://hackaday.com/2026/12/25/sunset-vibes-with-a-camper-van-night-light/",
+      "date": "2026-12-26T06:00:00.000Z",
+      "excerpt": "We love projects that incorporate 3D printing, addressable LEDs, microcontrollers and are open-source. [Sentouka008] has created a beautiful project that is “farming aura” as the cool kids might say. This …read more"
+    },
+    {
+      "id": "45fa982aa0ff",
+      "source": "hackaday",
+      "title": "WeAreAllScrewed Is the Fallout Simulator You Wish We Didn’t Need",
+      "url": "https://hackaday.com/2026/12/25/weareallscrewed-is-the-fallout-simulator-you-wish-we-didnt-need/",
+      "date": "2026-12-26T03:00:00.000Z",
+      "excerpt": "Have you ever wondered what would happen if a nuke went off near you? The math behind calculating the blast damage and fallout is pretty trivial for modern hardware, to …read more"
+    },
+    {
+      "id": "bf9bb21ec262",
+      "source": "hackaday",
+      "title": "ESP8266 DNS Blocker Makes a Hash of Ads",
+      "url": "https://hackaday.com/2026/12/25/esp8266-dns-blocker-makes-a-hash-of-ads/",
+      "date": "2026-12-26T00:00:00.000Z",
+      "excerpt": "There’s a certain sense that everything we used to do on the original Rasbperry Pi can now be accomplished on modern microcontrollers. That apparently holds true for the pi-Hole style …read more"
+    },
+    {
+      "id": "fd0a2015c899",
+      "source": "hackaday",
+      "title": "It’s a Christmas E-ink Bauble Miracle!",
+      "url": "https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/",
+      "date": "2026-12-25T21:00:07.000Z",
+      "excerpt": "[Carl Bugeja] was on the quest to make a Christmas bauble for his wife, an avid bauble collector. What unfolded next on the journey was nothing short of a series …read more"
+    },
+    {
+      "id": "3db37331e0a8",
+      "source": "hackaday",
+      "title": "The Curiosity Rover Becomes Longest Operating Mars Surface Mission",
+      "url": "https://hackaday.com/2026/12/25/the-curiosity-rover-becomes-longest-operating-mars-surface-mission/",
+      "date": "2026-12-25T18:00:25.000Z",
+      "excerpt": "Although the Perseverance rover has stolen much of the limelight the past years as it trundled over the surface of Mars alongside its Ingenuity helicopter buddy, the Curiosity rover is still going strong …read more"
     },
     {
       "id": "8b7a3a8a5ba3",
@@ -68,38 +100,6 @@
       "url": "https://www.youtube.com/watch?v=M9844PRRahg",
       "date": "2026-12-25T07:30:11.000Z",
       "excerpt": "This is becoming something of a tradition now - The Christmas outtakes video! Have a laugh and some Christmas cheer from me. Merry Christmas Everyone AliExpress homepage or use the exclusive discount codes below. ✨ Save extra with my…"
-    },
-    {
-      "id": "b932e29e6c5f",
-      "source": "hackaday",
-      "title": "Clamshell iBook G3 Gets Display Upgrade",
-      "url": "https://hackaday.com/2026/12/24/clamshell-ibook-g3-gets-display-upgrade/",
-      "date": "2026-12-25T06:00:03.000Z",
-      "excerpt": "Believe it or not, there was a time when consumer electronics from different brands were distinct in design and capability. Unlike the “black rectangle” era we’re currently in, the 90s …read more"
-    },
-    {
-      "id": "564c25badd8d",
-      "source": "hackaday",
-      "title": "Extracting Time From Broadcast TV",
-      "url": "https://hackaday.com/2026/12/24/extracting-time-from-broadcast-tv/",
-      "date": "2026-12-25T03:00:25.000Z",
-      "excerpt": "Clocks and time are so ubiquitous in society and human existence that we often take for granted the amount of effort that goes into coordinating a worldwide time standard. From …read more"
-    },
-    {
-      "id": "60aecf074655",
-      "source": "hackaday",
-      "title": "C-Portify: USB-B Replacement That Fits",
-      "url": "https://hackaday.com/2026/12/24/c-portify-usb-b-replacement-that-fits/",
-      "date": "2026-12-25T00:00:03.000Z",
-      "excerpt": "We probably all have a handful of devices sitting around with that old USB-B port on them. For a good while it was the de facto way to connect to …read more"
-    },
-    {
-      "id": "fa3bb2c6a22c",
-      "source": "hackaday",
-      "title": "One of the Last CRT Televisions, Modded with European SCART Flair",
-      "url": "https://hackaday.com/2026/12/24/one-of-the-last-crt-televisions-modded-with-european-scart-flair/",
-      "date": "2026-12-24T21:00:10.000Z",
-      "excerpt": "Man pointing to CRT TV that has been modified for RGB video signals. \" data-image-caption=\"\" data-large-file=\" /> There were a few years there in the mid-2000’s where display technology straddled a line. Rudimentary LCD televisions were…"
     },
     {
       "id": "0488aa946841",
