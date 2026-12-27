@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T11:38:13.867Z",
+  "updatedAt": "2026-12-27T11:45:04.535Z",
   "sources": [
     {
       "id": "ifixit",
@@ -46,52 +46,60 @@
   ],
   "items": [
     {
-      "id": "1c1a09573e12",
+      "id": "95e0d9a13490",
       "source": "hackaday",
-      "title": "Investigating the Purpose of Vertical Pupils in Nocturnal Mammals",
-      "url": "https://hackaday.com/2026/12/26/investigating-the-purpose-of-vertical-pupils-in-nocturnal-mammals/",
-      "date": "2026-12-26T09:00:32.000Z",
-      "excerpt": "Although the pupil is often glossed over when considering eyes in animal species, it forms a crucial aspect of its functioning. In particular its shape would seem to be an …read more"
+      "title": "Emulating the Fairchild F8 processor with an AVR",
+      "url": "https://hackaday.com/2026/12/27/emulating-the-fairchild-f8-processor-with-an-avr/",
+      "date": "2026-12-27T09:10:16.000Z",
+      "excerpt": "After recently pulling a Racal RA1792 HF Receiver out of storage, [Andrew Holme] was dismayed to discover that the memory backup battery had done what those batteries tend to do, …read more"
     },
     {
-      "id": "687bdc186a5f",
+      "id": "cc8c6fd73d86",
       "source": "hackaday",
-      "title": "Sunset Vibes with a Camper Van Night Light",
-      "url": "https://hackaday.com/2026/12/25/sunset-vibes-with-a-camper-van-night-light/",
-      "date": "2026-12-26T06:00:00.000Z",
-      "excerpt": "We love projects that incorporate 3D printing, addressable LEDs, microcontrollers and are open-source. [Sentouka008] has created a beautiful project that is “farming aura” as the cool kids might say. This …read more"
+      "title": "Portable 64 is Getting Real Hardware",
+      "url": "https://hackaday.com/2026/12/26/portable-64-is-getting-real-hardware/",
+      "date": "2026-12-27T06:00:29.000Z",
+      "excerpt": "About a year ago [Kevin Noki] built what he envisioned a laptop version of a Commodore 64 (Portable 64) might have looked like back in the 1980s. Since it needed …read more"
     },
     {
-      "id": "45fa982aa0ff",
+      "id": "ac670afbe714",
       "source": "hackaday",
-      "title": "WeAreAllScrewed Is the Fallout Simulator You Wish We Didn’t Need",
-      "url": "https://hackaday.com/2026/12/25/weareallscrewed-is-the-fallout-simulator-you-wish-we-didnt-need/",
-      "date": "2026-12-26T03:00:00.000Z",
-      "excerpt": "Have you ever wondered what would happen if a nuke went off near you? The math behind calculating the blast damage and fallout is pretty trivial for modern hardware, to …read more"
+      "title": "Almighty Magnet Leads The Field",
+      "url": "https://hackaday.com/2026/12/26/almighty-magnet-leads-the-field/",
+      "date": "2026-12-27T03:00:41.000Z",
+      "excerpt": "Artist’s impression of Starburst-1 Credit: Portal Space Systems \" data-large-file=\" /> Zenno Astronautics are putting a new spin on satellite attitude control systems with their Almighty Magnet, the latest in their series of orbital…"
     },
     {
-      "id": "bf9bb21ec262",
+      "id": "c3cd37a67a73",
       "source": "hackaday",
-      "title": "ESP8266 DNS Blocker Makes a Hash of Ads",
-      "url": "https://hackaday.com/2026/12/25/esp8266-dns-blocker-makes-a-hash-of-ads/",
-      "date": "2026-12-26T00:00:00.000Z",
-      "excerpt": "There’s a certain sense that everything we used to do on the original Rasbperry Pi can now be accomplished on modern microcontrollers. That apparently holds true for the pi-Hole style …read more"
+      "title": "Vape breathes New Life as Metronome",
+      "url": "https://hackaday.com/2026/12/26/vape-breathes-new-life-as-metronome/",
+      "date": "2026-12-27T00:00:23.000Z",
+      "excerpt": "To a hardware hackers delight, microcontrollers, displays and batteries are available for free if you look in the right places. For [fernangus], a vapes board, display, battery and USB-C charging …read more"
     },
     {
-      "id": "fd0a2015c899",
+      "id": "ca572e2aec6e",
       "source": "hackaday",
-      "title": "It’s a Christmas E-ink Bauble Miracle!",
-      "url": "https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/",
-      "date": "2026-12-25T21:00:07.000Z",
-      "excerpt": "[Carl Bugeja] was on the quest to make a Christmas bauble for his wife, an avid bauble collector. What unfolded next on the journey was nothing short of a series …read more"
+      "title": "Open Source, Modern Vehicle Tracking",
+      "url": "https://hackaday.com/2026/12/26/open-source-modern-vehicle-tracking/",
+      "date": "2026-12-26T21:00:22.000Z",
+      "excerpt": "The ESP32 first released around a decade ago, unleashing an avalanche of low-power, wireless-enabled hacks and projects that would have been expensive, complicated, or impractical without such a microcontroller. But, …read more"
     },
     {
-      "id": "3db37331e0a8",
+      "id": "37dfcfdaa283",
       "source": "hackaday",
-      "title": "The Curiosity Rover Becomes Longest Operating Mars Surface Mission",
-      "url": "https://hackaday.com/2026/12/25/the-curiosity-rover-becomes-longest-operating-mars-surface-mission/",
-      "date": "2026-12-25T18:00:25.000Z",
-      "excerpt": "Although the Perseverance rover has stolen much of the limelight the past years as it trundled over the surface of Mars alongside its Ingenuity helicopter buddy, the Curiosity rover is still going strong …read more"
+      "title": "Excuse Me While I Boot My Font",
+      "url": "https://hackaday.com/2026/12/26/excuse-me-while-i-boot-my-font/",
+      "date": "2026-12-26T18:00:07.000Z",
+      "excerpt": "Want a portable Unix-like OS? You could download Shellvetica, which, as the name suggests, is only a font. As you might expect, there are some limitations. You can’t type Enter, …read more"
+    },
+    {
+      "id": "f28c9f52157e",
+      "source": "ifixit",
+      "title": "Your First Year With Every Gift Under the Tree",
+      "url": "https://www.ifixit.com/News/121479/your-first-year-with-every-gift-under-the-tree",
+      "date": "2026-12-26T13:30:00.000Z",
+      "excerpt": "Christmas is over, so you’re likely the proud owner of at least one new gadget. I’m sure that you’d like to sit back with your new stuff and enjoy the…"
     },
     {
       "id": "8b7a3a8a5ba3",
@@ -220,14 +228,6 @@
       "url": "https://www.halteobsolescence.org/freins-reparabilite/",
       "date": "2026-12-14T10:30:30.000Z",
       "excerpt": "Alors que plus de 90 % des Français·es ont une bonne image de la réparation, seul un tiers déclare y avoir spontanément recours. Quels sont les freins à la réparation ? HOP décrypte. L’article Les freins à la réparation : état des lieux…"
-    },
-    {
-      "id": "b9134ac08570",
-      "source": "ifixit",
-      "title": "Philips Wants This Ultrasound Manual Off iFixit. We’re Keeping It Up.",
-      "url": "https://www.ifixit.com/News/121204/philips-wants-this-ultrasound-manual-off-ifixit-were-keeping-it-up",
-      "date": "2026-12-10T22:43:59.000Z",
-      "excerpt": "How do you move the cursor on a machine that lets a cardiologist see inside an artery? With a trackball. And if the one on the Philips Volcano s5i starts…"
     },
     {
       "id": "3194ab93c1b9",
