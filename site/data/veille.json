@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T11:45:04.535Z",
+  "updatedAt": "2026-12-28T14:09:29.767Z",
   "sources": [
     {
       "id": "ifixit",
@@ -46,52 +46,60 @@
   ],
   "items": [
     {
-      "id": "95e0d9a13490",
+      "id": "7054a6012340",
       "source": "hackaday",
-      "title": "Emulating the Fairchild F8 processor with an AVR",
-      "url": "https://hackaday.com/2026/12/27/emulating-the-fairchild-f8-processor-with-an-avr/",
-      "date": "2026-12-27T09:10:16.000Z",
-      "excerpt": "After recently pulling a Racal RA1792 HF Receiver out of storage, [Andrew Holme] was dismayed to discover that the memory backup battery had done what those batteries tend to do, …read more"
+      "title": "The Cube Collective Is Listening",
+      "url": "https://hackaday.com/2026/12/28/the-cube-collective-is-listening/",
+      "date": "2026-12-28T12:00:44.000Z",
+      "excerpt": "A cube with a complex, glowing surface, sits in the corner of the room. Listening, thinking, patiently analysing. It powers up its mmWave radar, detects a human – and turns …read more"
     },
     {
-      "id": "cc8c6fd73d86",
+      "id": "12f57a43fe92",
       "source": "hackaday",
-      "title": "Portable 64 is Getting Real Hardware",
-      "url": "https://hackaday.com/2026/12/26/portable-64-is-getting-real-hardware/",
-      "date": "2026-12-27T06:00:29.000Z",
-      "excerpt": "About a year ago [Kevin Noki] built what he envisioned a laptop version of a Commodore 64 (Portable 64) might have looked like back in the 1980s. Since it needed …read more"
+      "title": "Reverse-Engineering an Ultra-Optimized Panel Voltage Meter",
+      "url": "https://hackaday.com/2026/12/28/reverse-engineering-an-ultra-optimized-panel-voltage-meter/",
+      "date": "2026-12-28T09:00:35.000Z",
+      "excerpt": "Although panel voltage meters do not seem like such an exciting component in general, the round, 22 mm voltage display that [Big Clive] had recently in for a teardown and …read more"
     },
     {
-      "id": "ac670afbe714",
+      "id": "aed02cad5f76",
       "source": "hackaday",
-      "title": "Almighty Magnet Leads The Field",
-      "url": "https://hackaday.com/2026/12/26/almighty-magnet-leads-the-field/",
-      "date": "2026-12-27T03:00:41.000Z",
-      "excerpt": "Artist’s impression of Starburst-1 Credit: Portal Space Systems \" data-large-file=\" /> Zenno Astronautics are putting a new spin on satellite attitude control systems with their Almighty Magnet, the latest in their series of orbital…"
+      "title": "Floptini: USB Floppy Controller on a Pico 2",
+      "url": "https://hackaday.com/2026/12/27/floptini-usb-floppy-controller-on-a-pico-2/",
+      "date": "2026-12-28T06:00:33.000Z",
+      "excerpt": "The Floptini project by [Andrew Lynch] promises to be not just a way to connect typical 34-pin Shugart floppy disk drives via USB to PCs as a mass-storage device, but …read more"
     },
     {
-      "id": "c3cd37a67a73",
+      "id": "552d8657e627",
       "source": "hackaday",
-      "title": "Vape breathes New Life as Metronome",
-      "url": "https://hackaday.com/2026/12/26/vape-breathes-new-life-as-metronome/",
-      "date": "2026-12-27T00:00:23.000Z",
-      "excerpt": "To a hardware hackers delight, microcontrollers, displays and batteries are available for free if you look in the right places. For [fernangus], a vapes board, display, battery and USB-C charging …read more"
+      "title": "Hackaday Links: December 27, 2026",
+      "url": "https://hackaday.com/2026/12/27/hackaday-links-december-27-2026/",
+      "date": "2026-12-28T03:00:31.000Z",
+      "excerpt": "If you’ve found yourself thinking that what they’re charging for storage these days is highway robbery, you may be more right than you realized: A group of well-organized thieves has …read more"
     },
     {
-      "id": "ca572e2aec6e",
+      "id": "c208428f77a5",
       "source": "hackaday",
-      "title": "Open Source, Modern Vehicle Tracking",
-      "url": "https://hackaday.com/2026/12/26/open-source-modern-vehicle-tracking/",
-      "date": "2026-12-26T21:00:22.000Z",
-      "excerpt": "The ESP32 first released around a decade ago, unleashing an avalanche of low-power, wireless-enabled hacks and projects that would have been expensive, complicated, or impractical without such a microcontroller. But, …read more"
+      "title": "Watching the Geminids By Radio",
+      "url": "https://hackaday.com/2026/12/27/watching-the-geminids-by-radio/",
+      "date": "2026-12-28T00:00:11.000Z",
+      "excerpt": "Radio waves reflect off of a lot of things. Sometimes that’s to our detriment, like trying to get good WiFi coverage in a big house or receive accurate GPS signals …read more"
     },
     {
-      "id": "37dfcfdaa283",
+      "id": "bb4c5dbb1b65",
       "source": "hackaday",
-      "title": "Excuse Me While I Boot My Font",
-      "url": "https://hackaday.com/2026/12/26/excuse-me-while-i-boot-my-font/",
-      "date": "2026-12-26T18:00:07.000Z",
-      "excerpt": "Want a portable Unix-like OS? You could download Shellvetica, which, as the name suggests, is only a font. As you might expect, there are some limitations. You can’t type Enter, …read more"
+      "title": "Hidden in the Noise: DIY Motorcycle IMU Learnings",
+      "url": "https://hackaday.com/2026/12/27/hidden-in-the-noise-diy-motorcycle-imu-learnings/",
+      "date": "2026-12-27T21:00:17.000Z",
+      "excerpt": "It’s well known that modern cars and motorcycles incorporate inertial measurement units (IMUs) — these precise near real-time measurements allow the vehicles computer to assist with traction control, braking, power …read more"
+    },
+    {
+      "id": "620fc3ecd6ee",
+      "source": "learnrepair",
+      "title": "An Electronics Hobbyists Christmas Gifts, Component Kits, Tools, What Did Santa Send?",
+      "url": "https://www.youtube.com/watch?v=T-CJwa7jPxA",
+      "date": "2026-12-27T19:06:22.000Z",
+      "excerpt": "What did Santa send me this year? Let's take a look Storage bags Ultra Thin Knives Conformal Coating HDMI Capture USB Ports Phono RCA Connectors 400V Capacitors Tactile Switches Darlington Transistor Kit Voltage Regulators IC Kit New Year…"
     },
     {
       "id": "f28c9f52157e",
@@ -180,14 +188,6 @@
       "url": "https://www.youtube.com/watch?v=MDp3X5CyMkM",
       "date": "2026-12-18T01:40:13.000Z",
       "excerpt": ""
-    },
-    {
-      "id": "959955b3c649",
-      "source": "learnrepair",
-      "title": "I have two JBL MPX1200 Amplifiers To Repair PART TWO",
-      "url": "https://www.youtube.com/watch?v=tcdXUH5_UwU",
-      "date": "2026-12-17T15:58:18.000Z",
-      "excerpt": "I have two identical amplifiers, but both have different faults. Can I fix either of them? here is part two of this repair Schematic is here Part one here AliExpress coupons US ONLY 👉Click or enter the search code [AY43BR] on AliExpress…"
     },
     {
       "id": "ea3551b841c8",
