@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T14:09:29.767Z",
+  "updatedAt": "2026-12-29T13:28:20.123Z",
   "sources": [
     {
       "id": "ifixit",
@@ -46,52 +46,52 @@
   ],
   "items": [
     {
-      "id": "7054a6012340",
+      "id": "a73cfe51e60f",
       "source": "hackaday",
-      "title": "The Cube Collective Is Listening",
-      "url": "https://hackaday.com/2026/12/28/the-cube-collective-is-listening/",
-      "date": "2026-12-28T12:00:44.000Z",
-      "excerpt": "A cube with a complex, glowing surface, sits in the corner of the room. Listening, thinking, patiently analysing. It powers up its mmWave radar, detects a human – and turns …read more"
+      "title": "A Muon was Detected to Ring This Bell",
+      "url": "https://hackaday.com/2026/12/29/a-muon-was-detected-to-ring-this-bell/",
+      "date": "2026-12-29T12:00:56.000Z",
+      "excerpt": "Partaking in the awe of the enormity of the universe, this year [Sean Hodgins] wanted to decorate the Christmas tree with as close to real stars as possible. Detecting particles …read more"
     },
     {
-      "id": "12f57a43fe92",
+      "id": "48321bc7eee4",
       "source": "hackaday",
-      "title": "Reverse-Engineering an Ultra-Optimized Panel Voltage Meter",
-      "url": "https://hackaday.com/2026/12/28/reverse-engineering-an-ultra-optimized-panel-voltage-meter/",
-      "date": "2026-12-28T09:00:35.000Z",
-      "excerpt": "Although panel voltage meters do not seem like such an exciting component in general, the round, 22 mm voltage display that [Big Clive] had recently in for a teardown and …read more"
+      "title": "Windows on ARM? Try ’98 on Apple Silicon",
+      "url": "https://hackaday.com/2026/12/29/windows-on-arm-try-98-on-apple-silicon/",
+      "date": "2026-12-29T09:00:47.000Z",
+      "excerpt": "Windows hasn’t always been totally stuck on x86 — both Windows CE and NT for Workstations were ported to several different architectures– but Windows 98 absolutely was. [Andreas Horvath] decided …read more"
     },
     {
-      "id": "aed02cad5f76",
+      "id": "0f441695c5b1",
       "source": "hackaday",
-      "title": "Floptini: USB Floppy Controller on a Pico 2",
-      "url": "https://hackaday.com/2026/12/27/floptini-usb-floppy-controller-on-a-pico-2/",
-      "date": "2026-12-28T06:00:33.000Z",
-      "excerpt": "The Floptini project by [Andrew Lynch] promises to be not just a way to connect typical 34-pin Shugart floppy disk drives via USB to PCs as a mass-storage device, but …read more"
+      "title": "DIY Drone Blaster from Microwave Oven Parts",
+      "url": "https://hackaday.com/2026/12/28/diy-drone-blaster-from-microwave-oven-parts/",
+      "date": "2026-12-29T06:00:42.000Z",
+      "excerpt": "This microwave drone weapon is firmly in the “Don’t Try This At Home” category, however it is very educational. It’s not [Tech Ingredients] first venture into directive energy devices. This …read more"
     },
     {
-      "id": "552d8657e627",
+      "id": "0a63e367b26d",
       "source": "hackaday",
-      "title": "Hackaday Links: December 27, 2026",
-      "url": "https://hackaday.com/2026/12/27/hackaday-links-december-27-2026/",
-      "date": "2026-12-28T03:00:31.000Z",
-      "excerpt": "If you’ve found yourself thinking that what they’re charging for storage these days is highway robbery, you may be more right than you realized: A group of well-organized thieves has …read more"
+      "title": "Measuring 20-Nanometer Displacements with an Opto-Interrupter",
+      "url": "https://hackaday.com/2026/12/28/measuring-20-nanometer-displacements-with-an-opto-interrupter/",
+      "date": "2026-12-29T03:00:50.000Z",
+      "excerpt": "The hardest part of making a highly precise displacement sensor isn’t getting the raw precision – a sensitive ADC makes that easy – but eliminating enough error to make that …read more"
     },
     {
-      "id": "c208428f77a5",
+      "id": "ecc2b3ce8b2f",
       "source": "hackaday",
-      "title": "Watching the Geminids By Radio",
-      "url": "https://hackaday.com/2026/12/27/watching-the-geminids-by-radio/",
-      "date": "2026-12-28T00:00:11.000Z",
-      "excerpt": "Radio waves reflect off of a lot of things. Sometimes that’s to our detriment, like trying to get good WiFi coverage in a big house or receive accurate GPS signals …read more"
+      "title": "40c3: Liberating Distance Measurement on the ESP32-C3",
+      "url": "https://hackaday.com/2026/12/28/40c3-liberating-distance-measurement-on-the-esp32-c3/",
+      "date": "2026-12-29T00:00:01.000Z",
+      "excerpt": "The 40th Chaos Communication Congress (40c3) is on, and interesting talks are starting to roll in. On day one, [Daniel von Kirschten] and [maxdos] dropped their work on the closed-source …read more"
     },
     {
-      "id": "bb4c5dbb1b65",
+      "id": "61fc651d0c42",
       "source": "hackaday",
-      "title": "Hidden in the Noise: DIY Motorcycle IMU Learnings",
-      "url": "https://hackaday.com/2026/12/27/hidden-in-the-noise-diy-motorcycle-imu-learnings/",
-      "date": "2026-12-27T21:00:17.000Z",
-      "excerpt": "It’s well known that modern cars and motorcycles incorporate inertial measurement units (IMUs) — these precise near real-time measurements allow the vehicles computer to assist with traction control, braking, power …read more"
+      "title": "Firing a Marx Generator with a Laser-Triggered Spark Gap",
+      "url": "https://hackaday.com/2026/12/28/firing-a-marx-generator-with-a-laser-triggered-spark-gap/",
+      "date": "2026-12-28T21:00:10.000Z",
+      "excerpt": "To control the discharge of the extremely high voltages it uses to induce fusion reactions, Sandia National Laboratory’s Z machine uses laser-triggered spark gaps: a powerful laser pulse focused between …read more"
     },
     {
       "id": "620fc3ecd6ee",
