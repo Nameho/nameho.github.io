@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T13:28:20.123Z",
+  "updatedAt": "2026-12-30T12:46:47.450Z",
   "sources": [
     {
       "id": "ifixit",
@@ -46,52 +46,60 @@
   ],
   "items": [
     {
-      "id": "a73cfe51e60f",
+      "id": "d4e40a56eba3",
       "source": "hackaday",
-      "title": "A Muon was Detected to Ring This Bell",
-      "url": "https://hackaday.com/2026/12/29/a-muon-was-detected-to-ring-this-bell/",
-      "date": "2026-12-29T12:00:56.000Z",
-      "excerpt": "Partaking in the awe of the enormity of the universe, this year [Sean Hodgins] wanted to decorate the Christmas tree with as close to real stars as possible. Detecting particles …read more"
+      "title": "Make a Mini-Mechanic Manikin",
+      "url": "https://hackaday.com/2026/12/30/make-a-mini-mechanic-manikin/",
+      "date": "2026-12-30T12:00:47.000Z",
+      "excerpt": "It’s the morning after the day before, a new 3D printer appeared under the tree, and everything looks like a 3D printer project. If you have younglings who like robots …read more"
     },
     {
-      "id": "48321bc7eee4",
+      "id": "f2446eafd714",
       "source": "hackaday",
-      "title": "Windows on ARM? Try ’98 on Apple Silicon",
-      "url": "https://hackaday.com/2026/12/29/windows-on-arm-try-98-on-apple-silicon/",
-      "date": "2026-12-29T09:00:47.000Z",
-      "excerpt": "Windows hasn’t always been totally stuck on x86 — both Windows CE and NT for Workstations were ported to several different architectures– but Windows 98 absolutely was. [Andreas Horvath] decided …read more"
+      "title": "NES/SNES Controllers Can Work on Apple II, No Hardware Mods Needed",
+      "url": "https://hackaday.com/2026/12/30/nes-snes-controllers-can-work-on-apple-ii-no-hardware-mods-needed/",
+      "date": "2026-12-30T09:00:48.000Z",
+      "excerpt": "The Apple II design was very flexible, and people with a deeper knowledge of what happens under the hood can pull off some surprising tricks. For example, making unmodified Nintendo …read more"
     },
     {
-      "id": "0f441695c5b1",
+      "id": "cab90b6b4c8c",
       "source": "hackaday",
-      "title": "DIY Drone Blaster from Microwave Oven Parts",
-      "url": "https://hackaday.com/2026/12/28/diy-drone-blaster-from-microwave-oven-parts/",
-      "date": "2026-12-29T06:00:42.000Z",
-      "excerpt": "This microwave drone weapon is firmly in the “Don’t Try This At Home” category, however it is very educational. It’s not [Tech Ingredients] first venture into directive energy devices. This …read more"
+      "title": "Read Hackaday on RetroCampus BBS",
+      "url": "https://hackaday.com/2026/12/29/read-hackaday-on-retrocampus-bbs/",
+      "date": "2026-12-30T06:00:27.000Z",
+      "excerpt": "This isn’t new but possibly overlooked and just plain retro fun — Hackaday appears as one of the options under the “International News” section of the RetroCampus BBS. You can …read more"
     },
     {
-      "id": "0a63e367b26d",
+      "id": "df41d04510e5",
       "source": "hackaday",
-      "title": "Measuring 20-Nanometer Displacements with an Opto-Interrupter",
-      "url": "https://hackaday.com/2026/12/28/measuring-20-nanometer-displacements-with-an-opto-interrupter/",
-      "date": "2026-12-29T03:00:50.000Z",
-      "excerpt": "The hardest part of making a highly precise displacement sensor isn’t getting the raw precision – a sensitive ADC makes that easy – but eliminating enough error to make that …read more"
+      "title": "Analog Robot Tracks, Gathers Light",
+      "url": "https://hackaday.com/2026/12/29/analog-robot-tracks-gathers-light/",
+      "date": "2026-12-30T03:00:12.000Z",
+      "excerpt": "Microcontrollers have gotten extremely easy to program in use over the past few decades. What once took specialized equipment and knowledge in the past is now generally just a few …read more"
     },
     {
-      "id": "ecc2b3ce8b2f",
+      "id": "5672cbe4c513",
       "source": "hackaday",
-      "title": "40c3: Liberating Distance Measurement on the ESP32-C3",
-      "url": "https://hackaday.com/2026/12/28/40c3-liberating-distance-measurement-on-the-esp32-c3/",
-      "date": "2026-12-29T00:00:01.000Z",
-      "excerpt": "The 40th Chaos Communication Congress (40c3) is on, and interesting talks are starting to roll in. On day one, [Daniel von Kirschten] and [maxdos] dropped their work on the closed-source …read more"
+      "title": "40c3: Key Knowledge in Lockpicking",
+      "url": "https://hackaday.com/2026/12/29/40c3-key-knowledge-in-lockpicking/",
+      "date": "2026-12-30T00:00:03.000Z",
+      "excerpt": "[Cameron], [mh], and [Ray] took us on a three-stop tour of the current state of the art in lockpicking, and if you’re pick-curious, you should absolutely give this talk a …read more"
     },
     {
-      "id": "61fc651d0c42",
+      "id": "37cdce14ce99",
       "source": "hackaday",
-      "title": "Firing a Marx Generator with a Laser-Triggered Spark Gap",
-      "url": "https://hackaday.com/2026/12/28/firing-a-marx-generator-with-a-laser-triggered-spark-gap/",
-      "date": "2026-12-28T21:00:10.000Z",
-      "excerpt": "To control the discharge of the extremely high voltages it uses to induce fusion reactions, Sandia National Laboratory’s Z machine uses laser-triggered spark gaps: a powerful laser pulse focused between …read more"
+      "title": "How To Detect Microwave Popcorn Pops Reliably",
+      "url": "https://hackaday.com/2026/12/29/how-to-detect-microwave-popcorn-pops-reliably/",
+      "date": "2026-12-29T21:00:08.000Z",
+      "excerpt": "The key to an ideal batch of microwave popcorn is knowing when to stop; the idea is to get the process as complete as possible without a risk of overheating. …read more"
+    },
+    {
+      "id": "e1f857c2213e",
+      "source": "learnrepair",
+      "title": "An Unusual Repair : I sometimes get some odd jobs brought into the workshop",
+      "url": "https://www.youtube.com/watch?v=yv7Xy0sg4gM",
+      "date": "2026-12-29T17:26:07.000Z",
+      "excerpt": "I havew a couple of 'easy' jobs in the workshop - one of them is an unusual item from a local bar. Aliexpress coupons US ONLY 👉Click or enter the search code [AY43BR] on AliExpress homepage or use the exclusive discount codes below. ✨…"
     },
     {
       "id": "620fc3ecd6ee",
@@ -172,14 +180,6 @@
       "url": "https://www.framboise314.fr/imprimer-asa/",
       "date": "2026-12-20T15:02:53.000Z",
       "excerpt": "Dans le cadre de la fabrication des pièces mécaniques de mon numériseur de films 9,5 mm, j’ai choisi de passer à l’ASA (Winkle ASA Noir Jet sur Prusa CORE One avec buse ObXidian 0,6 mm) pour sa rigidité, sa tenue thermique et son rendu…"
-    },
-    {
-      "id": "acdf3e85f029",
-      "source": "learnrepair",
-      "title": "DAS Action 12A Active Speaker Clipping / Audio cuts off at high power",
-      "url": "https://www.youtube.com/watch?v=TFLCh-63oJY",
-      "date": "2026-12-19T19:22:25.000Z",
-      "excerpt": "This active speaker works well, until you turn it up loud AliExpress Discount coupons US ONLY 👉Click or enter the search code [AY43BR] on AliExpress homepage or use the exclusive discount codes below. ✨ Save extra with my exclusive code…"
     },
     {
       "id": "2f4849dce6a1",
