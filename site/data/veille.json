@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T12:46:47.450Z",
+  "updatedAt": "2026-12-31T13:01:16.219Z",
   "sources": [
     {
       "id": "ifixit",
@@ -46,52 +46,60 @@
   ],
   "items": [
     {
-      "id": "d4e40a56eba3",
+      "id": "2640e1c75faf",
       "source": "hackaday",
-      "title": "Make a Mini-Mechanic Manikin",
-      "url": "https://hackaday.com/2026/12/30/make-a-mini-mechanic-manikin/",
-      "date": "2026-12-30T12:00:47.000Z",
-      "excerpt": "It’s the morning after the day before, a new 3D printer appeared under the tree, and everything looks like a 3D printer project. If you have younglings who like robots …read more"
+      "title": "Found on a CD: The Source For Microsoft Windows 3.1",
+      "url": "https://hackaday.com/2026/12/31/found-on-a-cd-the-source-for-microsoft-windows-3-1/",
+      "date": "2026-12-31T12:00:01.000Z",
+      "excerpt": "Over Christmas, the source code for Microsoft Windows 3.1 was put up as a torrent on archive.org by a user called [cysjunk]. It’s purported to be the version shipped with …read more"
     },
     {
-      "id": "f2446eafd714",
-      "source": "hackaday",
-      "title": "NES/SNES Controllers Can Work on Apple II, No Hardware Mods Needed",
-      "url": "https://hackaday.com/2026/12/30/nes-snes-controllers-can-work-on-apple-ii-no-hardware-mods-needed/",
-      "date": "2026-12-30T09:00:48.000Z",
-      "excerpt": "The Apple II design was very flexible, and people with a deeper knowledge of what happens under the hood can pull off some surprising tricks. For example, making unmodified Nintendo …read more"
+      "id": "529e89b58099",
+      "source": "learnrepair",
+      "title": "Learn Electronics Repair New Year Bloopers Out Takes Remember never take yourself too Seriously!",
+      "url": "https://www.youtube.com/watch?v=2H5nLmbJiIM",
+      "date": "2026-12-31T11:44:43.000Z",
+      "excerpt": "Here is another tradition. The New Year Learn Electronics Repair bloopers! Even funnier than the Christmas Bloopers. Enjoy! AliExpress homepage or use the exclusive discount codes below. ✨ Save extra with my exclusive code (UP TO 14%…"
     },
     {
-      "id": "cab90b6b4c8c",
+      "id": "4c1b9fa60dce",
       "source": "hackaday",
-      "title": "Read Hackaday on RetroCampus BBS",
-      "url": "https://hackaday.com/2026/12/29/read-hackaday-on-retrocampus-bbs/",
-      "date": "2026-12-30T06:00:27.000Z",
-      "excerpt": "This isn’t new but possibly overlooked and just plain retro fun — Hackaday appears as one of the options under the “International News” section of the RetroCampus BBS. You can …read more"
+      "title": "The Morris Worm Source Code Surfaces",
+      "url": "https://hackaday.com/2026/12/31/the-morris-worm-source-code-surfaces/",
+      "date": "2026-12-31T09:00:12.000Z",
+      "excerpt": "These days, a malicious piece of software isn’t earth-shattering news. But in 1988, [Robert Morris] made big news. His self-replicating “worm” was made for less-than-nefarious purposes. It was to measure …read more"
     },
     {
-      "id": "df41d04510e5",
+      "id": "5ebf15ea5d12",
       "source": "hackaday",
-      "title": "Analog Robot Tracks, Gathers Light",
-      "url": "https://hackaday.com/2026/12/29/analog-robot-tracks-gathers-light/",
-      "date": "2026-12-30T03:00:12.000Z",
-      "excerpt": "Microcontrollers have gotten extremely easy to program in use over the past few decades. What once took specialized equipment and knowledge in the past is now generally just a few …read more"
+      "title": "Unboxing and Booting an Untouched, Nearly-Unknown PC From 1983",
+      "url": "https://hackaday.com/2026/12/30/unboxing-and-booting-an-untouched-nearly-unknown-pc-from-1983/",
+      "date": "2026-12-31T06:00:55.000Z",
+      "excerpt": "[Tech Tangents] has a real treat: a close look at the DOT personal computer by Computer Devices, Inc (CDI), including unboxing and booting up a completely unused one from 1983, …read more"
     },
     {
-      "id": "5672cbe4c513",
+      "id": "f44146527105",
       "source": "hackaday",
-      "title": "40c3: Key Knowledge in Lockpicking",
-      "url": "https://hackaday.com/2026/12/29/40c3-key-knowledge-in-lockpicking/",
-      "date": "2026-12-30T00:00:03.000Z",
-      "excerpt": "[Cameron], [mh], and [Ray] took us on a three-stop tour of the current state of the art in lockpicking, and if you’re pick-curious, you should absolutely give this talk a …read more"
+      "title": "FLOSS Weekly Episode 887: The Fractured Whiteboard",
+      "url": "https://hackaday.com/2026/12/30/floss-weekly-episode-887-the-fractured-whiteboard/",
+      "date": "2026-12-31T03:00:45.000Z",
+      "excerpt": "This week Jonathan chats with Lukas Niessen about ArchUnitTS, ArchUnitPython, and what unit testing does for a codebase. And why is a security company developing a set of Unit Testing …read more"
     },
     {
-      "id": "37cdce14ce99",
+      "id": "b17655aeefe9",
       "source": "hackaday",
-      "title": "How To Detect Microwave Popcorn Pops Reliably",
-      "url": "https://hackaday.com/2026/12/29/how-to-detect-microwave-popcorn-pops-reliably/",
-      "date": "2026-12-29T21:00:08.000Z",
-      "excerpt": "The key to an ideal batch of microwave popcorn is knowing when to stop; the idea is to get the process as complete as possible without a risk of overheating. …read more"
+      "title": "FPGA Tetris Does It All Without a CPU",
+      "url": "https://hackaday.com/2026/12/30/fpga-tetris-does-it-all-without-a-cpu/",
+      "date": "2026-12-31T00:00:21.000Z",
+      "excerpt": "Most video games exist as code running on some sort of processor, but the original Pong was implemented entirely in hardwired digital logic. [Dilshan]’s Tetris on a field-programmable gate array …read more"
+    },
+    {
+      "id": "29c0592ee403",
+      "source": "hackaday",
+      "title": "Can You Imagine a More Exciting PS2 Game Than Windows NT?",
+      "url": "https://hackaday.com/2026/12/30/can-you-imagine-a-more-exciting-ps2-game-than-windows-nt/",
+      "date": "2026-12-30T21:00:37.000Z",
+      "excerpt": "Despite decades-long grumbling about the “win-tel monopoly”, Windows isn’t wedded entirely to the x86 architecture — or if it is, they’re in something of an open marriage. Long before Windows-on-ARM …read more"
     },
     {
       "id": "e1f857c2213e",
@@ -156,14 +164,6 @@
       "url": "https://www.halteobsolescence.org/durabilite-appareils-obsolescence/",
       "date": "2026-12-22T10:01:24.000Z",
       "excerpt": "10 ans après la création du délit d'obsolescence programmée, nos appareils vivent-ils enfin plus vieux ? C'est la question à laquelle répond notre toute première étude d'évaluation d'impact réalisée en 2026. Réalisée par le cabinet…"
-    },
-    {
-      "id": "854db63cad47",
-      "source": "learnrepair",
-      "title": "My Friend Bought A Vintage 1980s Roland D70 Synthesizer For €10 : But Was This A Bargain?",
-      "url": "https://www.youtube.com/watch?v=tWuGbzigIf0",
-      "date": "2026-12-21T19:11:16.000Z",
-      "excerpt": "Detlef and myself were are the flea market and he found a Roland D70 keyboard for €10 and he didn't even have to haggle! But he did not expect what he found inside. Is this even repairable? AliExpress Coupons US ONLY 👉Click or enter the…"
     },
     {
       "id": "356298235d90",
