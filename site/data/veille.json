@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T13:01:16.219Z",
+  "updatedAt": "2027-01-01T13:36:15.638Z",
   "sources": [
     {
       "id": "ifixit",
@@ -46,12 +46,52 @@
   ],
   "items": [
     {
-      "id": "2640e1c75faf",
+      "id": "23a64bedbdb7",
       "source": "hackaday",
-      "title": "Found on a CD: The Source For Microsoft Windows 3.1",
-      "url": "https://hackaday.com/2026/12/31/found-on-a-cd-the-source-for-microsoft-windows-3-1/",
-      "date": "2026-12-31T12:00:01.000Z",
-      "excerpt": "Over Christmas, the source code for Microsoft Windows 3.1 was put up as a torrent on archive.org by a user called [cysjunk]. It’s purported to be the version shipped with …read more"
+      "title": "Nanopositioner Precisely Slides to the Right, Slides to the Left",
+      "url": "https://hackaday.com/2027/01/01/nanopositioner-precisely-slides-to-the-right-slides-to-the-left/",
+      "date": "2027-01-01T12:00:55.000Z",
+      "excerpt": "[Edwin En-Te Hwu] and collaborators noticed the growing applications that require devices with nanoscale resolution and long working distances, so they made a 3D printable, open source XYZ nanopositioner. Measuring …read more"
+    },
+    {
+      "id": "eecce8ace725",
+      "source": "hackaday",
+      "title": "Blendy, CAD for Android",
+      "url": "https://hackaday.com/2027/01/01/blendy-cad-for-android/",
+      "date": "2027-01-01T09:00:28.000Z",
+      "excerpt": "Running CAD on Android is one of those things that you don’t often do, and doesn’t sound entirely sane. However sometimes it’s very handy, which is where [Filip Polasik]’s free …read more"
+    },
+    {
+      "id": "2d71731e7b79",
+      "source": "hackaday",
+      "title": "DIY E-Paper Clamshell Typer",
+      "url": "https://hackaday.com/2026/12/31/diy-e-paper-clamshell-typer/",
+      "date": "2027-01-01T06:00:44.000Z",
+      "excerpt": "What has a 4.26 inch e-paper display, ESP32-S3 brain, 40 key mechanical keyboard and a 3D printed clamshell design? This Tiny E-Ink Typer that [HVT Lab] designed and built. What …read more"
+    },
+    {
+      "id": "bc4621760e10",
+      "source": "hackaday",
+      "title": "Nanobots On The Brain",
+      "url": "https://hackaday.com/2026/12/31/nanobots-on-the-brain/",
+      "date": "2027-01-01T03:00:27.000Z",
+      "excerpt": "Normally our brains do not want bits of the outside world wandering into them. For this reason brains are wrapped in a sturdy shell of bone, thickness dependent on the …read more"
+    },
+    {
+      "id": "ea8af26e8fd4",
+      "source": "hackaday",
+      "title": "A Look Inside the ESP32-S3’s Multi-Die Package",
+      "url": "https://hackaday.com/2026/12/31/a-look-inside-the-esp32-s3s-multi-die-package/",
+      "date": "2027-01-01T00:00:51.000Z",
+      "excerpt": "With Espressif’s ESP32-S3 MCU being one of the most cost-effective ways to add significant processing power as well as Wi-Fi and Bluetooth LE functionality to a project, it’s little wonder …read more"
+    },
+    {
+      "id": "7423c1d7ff8f",
+      "source": "hackaday",
+      "title": "Hey Claude, Make This Abandoned Hardware Useful Again",
+      "url": "https://hackaday.com/2026/12/31/hey-claude-make-this-abandoned-hardware-useful-again/",
+      "date": "2026-12-31T21:00:40.000Z",
+      "excerpt": "It’s nice to see tools actually being put to a productive use, like AIs helping make old, abandoned IoT hardware run again. [Joe Rice-Jones] rounds up a bunch of examples …read more"
     },
     {
       "id": "529e89b58099",
@@ -62,52 +102,12 @@
       "excerpt": "Here is another tradition. The New Year Learn Electronics Repair bloopers! Even funnier than the Christmas Bloopers. Enjoy! AliExpress homepage or use the exclusive discount codes below. ✨ Save extra with my exclusive code (UP TO 14%…"
     },
     {
-      "id": "4c1b9fa60dce",
-      "source": "hackaday",
-      "title": "The Morris Worm Source Code Surfaces",
-      "url": "https://hackaday.com/2026/12/31/the-morris-worm-source-code-surfaces/",
-      "date": "2026-12-31T09:00:12.000Z",
-      "excerpt": "These days, a malicious piece of software isn’t earth-shattering news. But in 1988, [Robert Morris] made big news. His self-replicating “worm” was made for less-than-nefarious purposes. It was to measure …read more"
-    },
-    {
-      "id": "5ebf15ea5d12",
-      "source": "hackaday",
-      "title": "Unboxing and Booting an Untouched, Nearly-Unknown PC From 1983",
-      "url": "https://hackaday.com/2026/12/30/unboxing-and-booting-an-untouched-nearly-unknown-pc-from-1983/",
-      "date": "2026-12-31T06:00:55.000Z",
-      "excerpt": "[Tech Tangents] has a real treat: a close look at the DOT personal computer by Computer Devices, Inc (CDI), including unboxing and booting up a completely unused one from 1983, …read more"
-    },
-    {
-      "id": "f44146527105",
-      "source": "hackaday",
-      "title": "FLOSS Weekly Episode 887: The Fractured Whiteboard",
-      "url": "https://hackaday.com/2026/12/30/floss-weekly-episode-887-the-fractured-whiteboard/",
-      "date": "2026-12-31T03:00:45.000Z",
-      "excerpt": "This week Jonathan chats with Lukas Niessen about ArchUnitTS, ArchUnitPython, and what unit testing does for a codebase. And why is a security company developing a set of Unit Testing …read more"
-    },
-    {
-      "id": "b17655aeefe9",
-      "source": "hackaday",
-      "title": "FPGA Tetris Does It All Without a CPU",
-      "url": "https://hackaday.com/2026/12/30/fpga-tetris-does-it-all-without-a-cpu/",
-      "date": "2026-12-31T00:00:21.000Z",
-      "excerpt": "Most video games exist as code running on some sort of processor, but the original Pong was implemented entirely in hardwired digital logic. [Dilshan]’s Tetris on a field-programmable gate array …read more"
-    },
-    {
-      "id": "29c0592ee403",
-      "source": "hackaday",
-      "title": "Can You Imagine a More Exciting PS2 Game Than Windows NT?",
-      "url": "https://hackaday.com/2026/12/30/can-you-imagine-a-more-exciting-ps2-game-than-windows-nt/",
-      "date": "2026-12-30T21:00:37.000Z",
-      "excerpt": "Despite decades-long grumbling about the “win-tel monopoly”, Windows isn’t wedded entirely to the x86 architecture — or if it is, they’re in something of an open marriage. Long before Windows-on-ARM …read more"
-    },
-    {
       "id": "e1f857c2213e",
       "source": "learnrepair",
       "title": "An Unusual Repair : I sometimes get some odd jobs brought into the workshop",
       "url": "https://www.youtube.com/watch?v=yv7Xy0sg4gM",
       "date": "2026-12-29T17:26:07.000Z",
-      "excerpt": "I havew a couple of 'easy' jobs in the workshop - one of them is an unusual item from a local bar. Aliexpress coupons US ONLY 👉Click or enter the search code [AY43BR] on AliExpress homepage or use the exclusive discount codes below. ✨…"
+      "excerpt": "I havew a couple of 'easy' jobs in the workshop - one of them is an unusual item from a local bar. Aliexpress coupons ALIEXPRESS DISCOUNT CODES NEW CUSTOMERS 👉Click on the link or enter search code [AY5B1E] on the AliExpress homepage $5…"
     },
     {
       "id": "620fc3ecd6ee",
