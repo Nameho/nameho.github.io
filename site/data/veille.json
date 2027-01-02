@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T13:36:15.638Z",
+  "updatedAt": "2027-01-02T12:08:57.194Z",
   "sources": [
     {
       "id": "ifixit",
@@ -46,52 +46,60 @@
   ],
   "items": [
     {
-      "id": "23a64bedbdb7",
+      "id": "af5c33458d24",
       "source": "hackaday",
-      "title": "Nanopositioner Precisely Slides to the Right, Slides to the Left",
-      "url": "https://hackaday.com/2027/01/01/nanopositioner-precisely-slides-to-the-right-slides-to-the-left/",
-      "date": "2027-01-01T12:00:55.000Z",
-      "excerpt": "[Edwin En-Te Hwu] and collaborators noticed the growing applications that require devices with nanoscale resolution and long working distances, so they made a 3D printable, open source XYZ nanopositioner. Measuring …read more"
+      "title": "Click Companion to Satisfy the Mechanical Itch on the Go",
+      "url": "https://hackaday.com/2027/01/02/click-companion-to-satisfy-the-mechanical-itch-on-the-go/",
+      "date": "2027-01-02T12:00:00.000Z",
+      "excerpt": "There’s not much more satisfying than the good ole’ click from a mechanical keyboard. Ever had an itch to bring the keyboard with you? Probably not, but why not just …read more"
     },
     {
-      "id": "eecce8ace725",
+      "id": "9553576c8353",
       "source": "hackaday",
-      "title": "Blendy, CAD for Android",
-      "url": "https://hackaday.com/2027/01/01/blendy-cad-for-android/",
-      "date": "2027-01-01T09:00:28.000Z",
-      "excerpt": "Running CAD on Android is one of those things that you don’t often do, and doesn’t sound entirely sane. However sometimes it’s very handy, which is where [Filip Polasik]’s free …read more"
+      "title": "Open Source DIY Smart Candle",
+      "url": "https://hackaday.com/2027/01/02/open-source-diy-smart-candle/",
+      "date": "2027-01-02T09:00:59.000Z",
+      "excerpt": "There is no shortage of LED candle options, but what if you want to control one via your Home Assistant? [Localized Tech] set out to solve this problem. [Localized Tech] …read more"
     },
     {
-      "id": "2d71731e7b79",
+      "id": "4de8c7afb62a",
       "source": "hackaday",
-      "title": "DIY E-Paper Clamshell Typer",
-      "url": "https://hackaday.com/2026/12/31/diy-e-paper-clamshell-typer/",
-      "date": "2027-01-01T06:00:44.000Z",
-      "excerpt": "What has a 4.26 inch e-paper display, ESP32-S3 brain, 40 key mechanical keyboard and a 3D printed clamshell design? This Tiny E-Ink Typer that [HVT Lab] designed and built. What …read more"
+      "title": "Eight Bits, Eight CPUs, One Mini-Mainframe",
+      "url": "https://hackaday.com/2027/01/01/eight-bits-eight-cpus-one-mini-mainframe/",
+      "date": "2027-01-02T06:00:28.000Z",
+      "excerpt": "Back in the day, mainframes were, generally speaking, huge, expensive, mutli-user machines that took up whole server rooms. There’d be a processor in one cabinet, storage in another, and so …read more"
     },
     {
-      "id": "bc4621760e10",
+      "id": "885ce793d9cc",
       "source": "hackaday",
-      "title": "Nanobots On The Brain",
-      "url": "https://hackaday.com/2026/12/31/nanobots-on-the-brain/",
-      "date": "2027-01-01T03:00:27.000Z",
-      "excerpt": "Normally our brains do not want bits of the outside world wandering into them. For this reason brains are wrapped in a sturdy shell of bone, thickness dependent on the …read more"
+      "title": "Passively Detecting Airplanes with Weather Radar",
+      "url": "https://hackaday.com/2027/01/01/passively-detecting-airplanes-with-weather-radar/",
+      "date": "2027-01-02T03:00:56.000Z",
+      "excerpt": "The great thing about passive radar is its versatility: it can use almost any radio signal, from television broadcasts to cell stations to GPS signals, even, as in [Alex Beal]’s …read more"
     },
     {
-      "id": "ea8af26e8fd4",
+      "id": "ace45460dd04",
       "source": "hackaday",
-      "title": "A Look Inside the ESP32-S3’s Multi-Die Package",
-      "url": "https://hackaday.com/2026/12/31/a-look-inside-the-esp32-s3s-multi-die-package/",
-      "date": "2027-01-01T00:00:51.000Z",
-      "excerpt": "With Espressif’s ESP32-S3 MCU being one of the most cost-effective ways to add significant processing power as well as Wi-Fi and Bluetooth LE functionality to a project, it’s little wonder …read more"
+      "title": "Old School No Code Animated LED Sign",
+      "url": "https://hackaday.com/2027/01/01/old-school-no-code-animated-led-sign/",
+      "date": "2027-01-02T00:00:21.000Z",
+      "excerpt": "Do you like soldering piles of through hole components? Do you scoff at using modern microcontrollers for every project? Do you like LEDs? If you answered yes to any of …read more"
     },
     {
-      "id": "7423c1d7ff8f",
+      "id": "f723aa762d3d",
       "source": "hackaday",
-      "title": "Hey Claude, Make This Abandoned Hardware Useful Again",
-      "url": "https://hackaday.com/2026/12/31/hey-claude-make-this-abandoned-hardware-useful-again/",
-      "date": "2026-12-31T21:00:40.000Z",
-      "excerpt": "It’s nice to see tools actually being put to a productive use, like AIs helping make old, abandoned IoT hardware run again. [Joe Rice-Jones] rounds up a bunch of examples …read more"
+      "title": "HENON – A CubeSat In Harm’s Way",
+      "url": "https://hackaday.com/2027/01/01/henon-a-cubesat-in-harms-way/",
+      "date": "2027-01-01T21:00:20.000Z",
+      "excerpt": "HENON’s xenon thruster under test \" data-large-file=\" /> We usually see CubeSats as minimalist satellites that get taken along for a ride, but the European Space Agency’s HENON is one that will strike out on its own. A …read more"
+    },
+    {
+      "id": "b324147dbfdc",
+      "source": "learnrepair",
+      "title": "TEC 27-01-01",
+      "url": "https://www.youtube.com/watch?v=WzkjiVCFfk8",
+      "date": "2027-01-01T19:00:50.000Z",
+      "excerpt": "LER And Friends - 1st of January 2027. We'll stream on the first sunday every month, starting at 17:00 GMT."
     },
     {
       "id": "529e89b58099",
@@ -132,14 +140,6 @@
       "url": "https://www.youtube.com/watch?v=M9844PRRahg",
       "date": "2026-12-25T07:30:11.000Z",
       "excerpt": "This is becoming something of a tradition now - The Christmas outtakes video! Have a laugh and some Christmas cheer from me. Merry Christmas Everyone AliExpress homepage or use the exclusive discount codes below. ✨ Save extra with my…"
-    },
-    {
-      "id": "0488aa946841",
-      "source": "learnrepair",
-      "title": "Best DIY Electronics Test Gear Projects : Which Ones I Built Do I Use The Most?",
-      "url": "https://www.youtube.com/watch?v=60arL7c2PxE",
-      "date": "2026-12-24T16:54:26.000Z",
-      "excerpt": "i recently remade and updated some five year old videos looking at what test and soldering equipment I use now compared to way back then. Over the years I have built a variety of DIY test gear projects. Let's look at the ones I use most…"
     },
     {
       "id": "02756fc41149",
